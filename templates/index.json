@@ -1,0 +1,1303 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "custom_liquid_BBkmPd": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "<style>\n@media (min-width: 600px) and (max-width: 3000px) {\n    /* CSS styles for screens between 600px and 2000px */\nsection#shopify-section-template--16371738706006__multicolumn_niAKQA{\ndisplay : none;}\n\n}\nsection#shopify-section-template--16371738706006__multicolumn_niAKQA{\nbackground: url(/cdn/shop/files/Mask_group.webp?v=1726754926) no-repeat center center;\n        background-size: cover;\n        margin: 0 0 50px;\n        max-width: none;\n        padding: 50px 20px;\nmargin-top : 40px;\n}\n\n@media (min-width: 100px) and (max-width: 599px) {\n    /* CSS styles for screens between 100px and 599px */\nsection#shopify-section-template--16371738706006__a50b3130-5413-4297-9b05-d1498d5a2f13 {\n    display: none;\n}\n\n}\n\n</style>",
+        "color_scheme": "background-1",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "6b65752c-a1a0-4951-8932-e93b54ca890c": {
+      "type": "text-with-icon",
+      "blocks": {
+        "template--18586367754560__6b65752c-a1a0-4951-8932-e93b54ca890c-168457162164d60fef-0": {
+          "type": "text-with-icon",
+          "settings": {
+            "svg_icon": "",
+            "custom_icon": "",
+            "heading": "C",
+            "heading_size": "heading--small",
+            "content": ""
+          }
+        },
+        "template--18586367754560__6b65752c-a1a0-4951-8932-e93b54ca890c-168457162164d60fef-1": {
+          "type": "text-with-icon",
+          "disabled": true,
+          "settings": {
+            "svg_icon": "",
+            "custom_icon": "",
+            "heading": "Online Returns Policy",
+            "heading_size": "heading--small",
+            "content": ""
+          }
+        },
+        "template--18586367754560__6b65752c-a1a0-4951-8932-e93b54ca890c-168457162164d60fef-2": {
+          "type": "text-with-icon",
+          "disabled": true,
+          "settings": {
+            "svg_icon": "",
+            "custom_icon": "",
+            "heading": "Fast Shipping",
+            "heading_size": "heading--small",
+            "content": ""
+          }
+        },
+        "template--18586367754560__6b65752c-a1a0-4951-8932-e93b54ca890c-168457162164d60fef-3": {
+          "type": "text-with-icon",
+          "disabled": true,
+          "settings": {
+            "svg_icon": "",
+            "custom_icon": "",
+            "heading": "Interest Free Finance",
+            "heading_size": "heading--small",
+            "content": ""
+          }
+        },
+        "50be1b48-1aa1-4e21-ae9b-64015b3c7387": {
+          "type": "text-with-icon",
+          "disabled": true,
+          "settings": {
+            "svg_icon": "",
+            "custom_icon": "",
+            "heading": "Support 24/7",
+            "heading_size": "heading--small",
+            "content": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--18586367754560__6b65752c-a1a0-4951-8932-e93b54ca890c-168457162164d60fef-0",
+        "template--18586367754560__6b65752c-a1a0-4951-8932-e93b54ca890c-168457162164d60fef-1",
+        "template--18586367754560__6b65752c-a1a0-4951-8932-e93b54ca890c-168457162164d60fef-2",
+        "template--18586367754560__6b65752c-a1a0-4951-8932-e93b54ca890c-168457162164d60fef-3",
+        "50be1b48-1aa1-4e21-ae9b-64015b3c7387"
+      ],
+      "custom_css": [
+        "@media (min-width: 1401px) {/* Your styles here */ .text-with-icons, .text-with-icons__list {display: flex; justify-content: space-between; gap: 50px; align-items: center; align-content: space-between; flex-wrap: nowrap; margin-left: 15px; }}"
+      ],
+      "settings": {
+        "fullwidth": false,
+        "section_background": "#f4791f",
+        "heading": "Testimonial",
+        "heading_color": "#f4791f",
+        "heading_size_range": 3,
+        "description": "",
+        "title_color": "#f4791f",
+        "text_color": "#f4791f",
+        "prev_next_button_background": "#f4791f",
+        "prev_next_button_color": "#282828"
+      }
+    },
+    "a89320bf-6b91-4efc-bb19-3905c832510d": {
+      "type": "collection-2",
+      "blocks": {
+        "372e1e90-4cbf-4476-9924-284d87db3377": {
+          "type": "collection",
+          "settings": {
+            "collection": "stihl",
+            "enable_name-collection": false,
+            "featured_image": "shopify://shop_images/picture_1.jpg",
+            "highlight": false,
+            "sub_title": "",
+            "sub_color": "#282828",
+            "heading_color": "#000000",
+            "highlight_color": "#f4791f",
+            "heading": "<span>Check</span><br> <i> Stihl Equipment</i> <span></span>",
+            "heading_size_range": 4,
+            "des_collection": "We have a large inventory",
+            "des_color": "#000000",
+            "heading_2": "shop now",
+            "button_style": "normal",
+            "button_background": "#000000",
+            "button_text_color": "#ffffff",
+            "overlay": "#000000",
+            "overlay_opacity": 1,
+            "link": "",
+            "text_align": "right",
+            "text_position": "bottom"
+          }
+        },
+        "d2387b74-a7f1-412c-9c24-8d16f4497389": {
+          "type": "collection-2-row",
+          "settings": {
+            "collection": "walker",
+            "enable_name-collection1": true,
+            "featured_image": "shopify://shop_images/1_86eb2fdd-de24-4137-b568-deee0b57152c.png",
+            "sub_title": "Walker Equipment",
+            "highlight_color": "#282828",
+            "heading": "stay <br> <i> in </i> sight",
+            "des_collection": "",
+            "heading_2": "Shop now",
+            "link_1": "",
+            "button_style": "link",
+            "button_background": "rgba(0,0,0,0)",
+            "button_text_color": "#000000",
+            "text_align": "right",
+            "collection2": "scag",
+            "enable_name-collection2": false,
+            "featured_image2": "shopify://shop_images/3_0a889753-0e53-4b82-8eee-52dc6210cc8f.png",
+            "sub_title2": "Scag Equipment",
+            "highlight_color_2": "#282828",
+            "heading2": "find<br> <i> your </i> fast",
+            "des_collection2": "",
+            "heading_2_2": "best deal",
+            "link_2": "https://power-equipment-plus-1.myshopify.com/collections/scag",
+            "button_style2": "round",
+            "button_background-2": "#f4a51c",
+            "button_text_color-2": "#f5f5f5",
+            "text_align2": "right",
+            "sub_color": "#9e9e9e",
+            "heading_color": "#282828",
+            "des_color": "#282828",
+            "text_color": "#000000",
+            "overlay": "#000000",
+            "overlay_opacity": 1
+          }
+        },
+        "b278c402-e2b5-4c55-acbb-8799b0fe2201": {
+          "type": "collection-2-row",
+          "settings": {
+            "collection": "toro",
+            "enable_name-collection1": false,
+            "featured_image": "shopify://shop_images/2_049d4031-1858-41d9-b89d-997fbfae5ea1.png",
+            "sub_title": "Toro Equipment",
+            "highlight_color": "#da273f",
+            "heading": "<span>View Our</span> <br> Inventory",
+            "des_collection": "",
+            "heading_2": "shop now",
+            "link_1": "https://power-equipment-plus-1.myshopify.com/collections/toro",
+            "button_style": "link",
+            "button_background": "rgba(0,0,0,0)",
+            "button_text_color": "#000000",
+            "text_align": "right",
+            "collection2": "wright",
+            "enable_name-collection2": false,
+            "featured_image2": "shopify://shop_images/4_62fe8c2d-010b-4e1e-a69a-d5259ce5c9d9.png",
+            "sub_title2": "Wright Equipment",
+            "highlight_color_2": "#6f8ec1",
+            "heading2": "<i> View  </i><br> <span>All</span> Equipment",
+            "des_collection2": "",
+            "heading_2_2": "shop now",
+            "link_2": "https://power-equipment-plus-1.myshopify.com/collections/wright",
+            "button_style2": "link",
+            "button_background-2": "rgba(0,0,0,0)",
+            "button_text_color-2": "#282828",
+            "text_align2": "right",
+            "sub_color": "#9e9e9e",
+            "heading_color": "#282828",
+            "des_color": "#282828",
+            "text_color": "#282828",
+            "overlay": "#000000",
+            "overlay_opacity": 1
+          }
+        }
+      },
+      "block_order": [
+        "372e1e90-4cbf-4476-9924-284d87db3377",
+        "d2387b74-a7f1-412c-9c24-8d16f4497389",
+        "b278c402-e2b5-4c55-acbb-8799b0fe2201"
+      ],
+      "custom_css": [
+        "@media (min-width: 200px) and (max-width: 800px) {.rte > :first-child, .text-container > :first-child {background: #ffffffb3; padding: 20px; }}",
+        "span.btn-flip.heading {display: none;}"
+      ],
+      "settings": {
+        "fullwidth": true,
+        "gap": true,
+        "section_background": "#ffffff",
+        "heading_color": "#282828",
+        "text_color": "#282828",
+        "bg_text": "#000000",
+        "button_background": "#de2a2a",
+        "button_text_color": "#ffffff",
+        "color_btn_hover": "#000000",
+        "heading": "",
+        "heading_size_range": 3,
+        "description": "",
+        "description_size": "heading--xsmall",
+        "btn_text": "",
+        "btn_link": "",
+        "padding_top": 32,
+        "padding_bottom": 72
+      }
+    },
+    "multicolumn_niAKQA": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_z8jdkf": {
+          "type": "column",
+          "settings": {
+            "caption": "",
+            "title": "In-Stock Inventory",
+            "heading_size_range": 2,
+            "text": "",
+            "link_label": "Shop now",
+            "link": "https://power-equipment-plus-1.myshopify.com/collections/all"
+          }
+        },
+        "column_Wtg6DD": {
+          "type": "column",
+          "settings": {
+            "caption": "",
+            "title": "Rental Equipment",
+            "heading_size_range": 2,
+            "text": "",
+            "link_label": "Rent Now",
+            "link": "#"
+          }
+        },
+        "column_j3H3rT": {
+          "type": "column",
+          "settings": {
+            "caption": "",
+            "title": "Service Department",
+            "heading_size_range": 2,
+            "text": "",
+            "link_label": "Book Your Service",
+            "link": "https://power-equipment-plus-1.myshopify.com/pages/service"
+          }
+        },
+        "column_rz4z6j": {
+          "type": "column",
+          "disabled": true,
+          "settings": {
+            "caption": "",
+            "title": "Parts Finder",
+            "heading_size_range": 2,
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. </p>",
+            "link_label": "learn more",
+            "link": "#"
+          }
+        }
+      },
+      "block_order": [
+        "column_z8jdkf",
+        "column_Wtg6DD",
+        "column_j3H3rT",
+        "column_rz4z6j"
+      ],
+      "custom_css": [
+        "h3 {color: white;}",
+        "p {color: #f4f4f4;}",
+        "h3.heading.h2 {margin-right: 10px; margin-left: 10px;}",
+        "@media (min-width: 100px) and (max-width: 599px) {.multicolumn-card__info {padding: 2.5rem 10px; } .multicolumn-list:not(.slider) {padding-left: 0px; padding-right: 0px; }}"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 1,
+        "enable_border": true,
+        "column_alignment": "center",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "background-1",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 80,
+        "button_background": "#ffffff",
+        "button_text_color": "#000000"
+      }
+    },
+    "5f9ee671-a135-414d-8350-e7bc9d63f3ec": {
+      "type": "testimonial",
+      "blocks": {
+        "template--19198451384640__5f9ee671-a135-414d-8350-e7bc9d63f3ec-1685607832f5d4fe8f-0": {
+          "type": "testimonial",
+          "settings": {
+            "heading": "Great staff\n<br>\n<span class=\"stars\">★★★★★</span>",
+            "content": "What a great staff and a great asset to this community.  Incredibly competent and talented mechanics and technicians.  Always taken care of with impeccable attention to detail.",
+            "author": "Jill Zebrowski",
+            "job": "2 months ago"
+          }
+        },
+        "802f0155-43ff-4ba0-b509-8f58a90e9996": {
+          "type": "testimonial",
+          "settings": {
+            "heading": "Great service\n<br>\n<span class=\"stars\">★★★★★</span>",
+            "content": "We worked with Steve and he was so friendly and full of information! I wouldn’t go anywhere else for a new mower!",
+            "author": "Emma Cornacchio",
+            "job": "6 months ago"
+          }
+        },
+        "398a22b4-c66c-4db2-b9fc-2278ea2733d7": {
+          "type": "testimonial",
+          "settings": {
+            "heading": "Friendly staff\n<br>\n<span class=\"stars\">★★★★★</span>",
+            "content": "I buy all my Stihl tools here. Staff is always friendly, knowledgeable and happy to help. Fair price and equipment comes ready to use.",
+            "author": "William Jacobs",
+            "job": "a year ago"
+          }
+        }
+      },
+      "block_order": [
+        "template--19198451384640__5f9ee671-a135-414d-8350-e7bc9d63f3ec-1685607832f5d4fe8f-0",
+        "802f0155-43ff-4ba0-b509-8f58a90e9996",
+        "398a22b4-c66c-4db2-b9fc-2278ea2733d7"
+      ],
+      "custom_css": [
+        ".ap-listtestimonial {padding-top: 10px; padding-bottom: 30px;}",
+        "img.header_image {width: 50%; margin-top: 20px !important;}",
+        "span.stars {color: #f5ab02; letter-spacing: 5px;}"
+      ],
+      "settings": {
+        "fullwidth": false,
+        "testimonial_type": "type-2",
+        "testimonial_position": "right",
+        "show_nav": true,
+        "bg_testimonial": "shopify://shop_images/download_3fb828c9-e51f-4911-9594-dc0b0738ec61.webp",
+        "section_background": "#ffffff",
+        "heading": "",
+        "heading_color": "#282828",
+        "star_image": "shopify://shop_images/4.8_2.png",
+        "description": "Based on <u>41 reviews</u>",
+        "description_size": "",
+        "text_color": "#282828",
+        "prev_next_button_background": "#ffffff",
+        "prev_next_button_color": "#282828",
+        "caption": "Our Mission",
+        "heading_1": "Image with text",
+        "header_color": "",
+        "heading_size_range": 1,
+        "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+        "svg_icon": "",
+        "box_content": "More than 350 brands available",
+        "button": "Image with text",
+        "button_background": "",
+        "button_color": "#000000",
+        "number_column": 3
+      }
+    },
+    "testimonial_e7h9YV": {
+      "type": "testimonial",
+      "blocks": {
+        "testimonial_9KdHFw": {
+          "type": "testimonial",
+          "settings": {
+            "heading": "Great staff\n<br>\n<span class=\"stars\">★★★★★</span>",
+            "content": "What a great staff and a great asset to this community.  Incredibly competent and talented mechanics and technicians.  Always taken care of with impeccable attention to detail.",
+            "author": "Jill Zebrowski",
+            "job": "2 months ago"
+          }
+        },
+        "testimonial_dqeEVJ": {
+          "type": "testimonial",
+          "settings": {
+            "heading": "Great service\n<br>\n<span class=\"stars\">★★★★★</span>",
+            "content": "We worked with Steve and he was so friendly and full of information! I wouldn’t go anywhere else for a new mower!",
+            "author": "Emma Cornacchio",
+            "job": "6 months ago"
+          }
+        },
+        "testimonial_GWf9c9": {
+          "type": "testimonial",
+          "settings": {
+            "heading": "Friendly staff\n<br>\n<span class=\"stars\">★★★★★</span>",
+            "content": "I buy all my Stihl tools here. Staff is always friendly, knowledgeable and happy to help. Fair price and equipment comes ready to use.",
+            "author": "William Jacobs",
+            "job": "a year ago"
+          }
+        }
+      },
+      "block_order": [
+        "testimonial_9KdHFw",
+        "testimonial_dqeEVJ",
+        "testimonial_GWf9c9"
+      ],
+      "custom_css": [
+        "img.header_image {width: 50%;}"
+      ],
+      "settings": {
+        "fullwidth": false,
+        "testimonial_type": "type-1",
+        "testimonial_position": "right",
+        "show_nav": true,
+        "bg_testimonial": "shopify://shop_images/download_3fb828c9-e51f-4911-9594-dc0b0738ec61.webp",
+        "section_background": "#ffffff",
+        "heading": "",
+        "heading_color": "#282828",
+        "star_image": "shopify://shop_images/4.8_2.png",
+        "description": "Based on <u>41 reviews</u>",
+        "description_size": "",
+        "text_color": "#282828",
+        "prev_next_button_background": "#ffffff",
+        "prev_next_button_color": "#282828",
+        "caption": "Our Mission",
+        "heading_1": "Image with text",
+        "header_color": "",
+        "heading_size_range": 1,
+        "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+        "svg_icon": "",
+        "box_content": "More than 350 brands available",
+        "button": "Image with text",
+        "button_background": "",
+        "button_color": "#000000",
+        "number_column": 3
+      }
+    },
+    "d1888a9d-12c9-4a8e-a380-31d26ec787b0": {
+      "type": "ap-collectionlist",
+      "blocks": {
+        "template--19198451384640__d1888a9d-12c9-4a8e-a380-31d26ec787b0-16854383006d412052-0": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "frontpage",
+            "featured_image": "shopify://shop_images/1_ecbe7f15-f607-48c8-8e79-1467cdda8d3b.png",
+            "highlight": true,
+            "heading_color": "#282828",
+            "heading": "Zero-Turn Mower",
+            "heading_size_range": 3,
+            "heading_2": "",
+            "heading_2_size": "heading--xsmall",
+            "text_color": "#282828",
+            "overlay": "#000000",
+            "overlay_opacity": 1,
+            "link": "https://power-equipment-plus-1.myshopify.com/collections/all?sort_by=title-ascending&filter.p.product_type=Zero+Turn+Mower&filter.v.price.gte=0&filter.v.price.lte=60845"
+          }
+        },
+        "template--19198451384640__d1888a9d-12c9-4a8e-a380-31d26ec787b0-16854383006d412052-1": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "road-bikes",
+            "featured_image": "shopify://shop_images/4_72eb573d-860b-40b1-b2c9-415a52580c97.png",
+            "highlight": true,
+            "heading_color": "#282828",
+            "heading": "Snow Blowers",
+            "heading_size_range": 3,
+            "heading_2": "",
+            "heading_2_size": "heading--xsmall",
+            "text_color": "#282828",
+            "overlay": "#000000",
+            "overlay_opacity": 1,
+            "link": "https://power-equipment-plus-1.myshopify.com/collections/all?sort_by=title-ascending&filter.p.product_type=Snow+Blowers&filter.v.price.gte=0&filter.v.price.lte=60845"
+          }
+        },
+        "template--19198451384640__d1888a9d-12c9-4a8e-a380-31d26ec787b0-16854383006d412052-2": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "electric-bikes",
+            "featured_image": "shopify://shop_images/chainsaw.png",
+            "highlight": true,
+            "heading_color": "#282828",
+            "heading": "Chainsaws",
+            "heading_size_range": 3,
+            "heading_2": "",
+            "heading_2_size": "heading--xsmall",
+            "text_color": "#282828",
+            "overlay": "#000000",
+            "overlay_opacity": 1,
+            "link": "https://power-equipment-plus-1.myshopify.com/collections/all?sort_by=title-ascending&filter.p.product_type=Chainsaws&filter.v.price.gte=0&filter.v.price.lte=60845"
+          }
+        },
+        "74406456-2c05-4b6c-b9df-7e508697d25c": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "commuter-urban-bikes",
+            "featured_image": "shopify://shop_images/2_16106658-7bda-4a65-86ff-975fbe031717.png",
+            "highlight": true,
+            "heading_color": "#282828",
+            "heading": "Walk-Behind Mowers",
+            "heading_size_range": 3,
+            "heading_2": "",
+            "heading_2_size": "heading--xsmall",
+            "text_color": "#282828",
+            "overlay": "#000000",
+            "overlay_opacity": 1,
+            "link": "https://power-equipment-plus-1.myshopify.com/collections/all?sort_by=title-ascending&filter.p.product_type=Walk-Behind+Mowers&filter.v.price.gte=0&filter.v.price.lte=60845"
+          }
+        },
+        "9f238ab7-7406-4037-8052-e86e865ebeac": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "commuter-urban-bikes",
+            "featured_image": "shopify://shop_images/7_a6078899-e4d9-4595-a8ac-f2d311e95e22.png",
+            "highlight": true,
+            "heading_color": "#282828",
+            "heading": "Compact Loader",
+            "heading_size_range": 3,
+            "heading_2": "",
+            "heading_2_size": "heading--xsmall",
+            "text_color": "#282828",
+            "overlay": "#000000",
+            "overlay_opacity": 1,
+            "link": "https://power-equipment-plus-1.myshopify.com/collections/all?sort_by=title-ascending&filter.p.product_type=Compact+Loader&filter.v.price.gte=0&filter.v.price.lte=60845"
+          }
+        },
+        "c8c1f2a3-82a7-4d8e-9dc2-c743cc3c2284": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "stihl",
+            "featured_image": "shopify://shop_images/a20a4ccb-69ff-4eb1-9829-21db36c1b62c.png",
+            "highlight": true,
+            "heading_color": "#282828",
+            "heading": "Weed Trimmers",
+            "heading_size_range": 3,
+            "heading_2": "",
+            "heading_2_size": "heading--xsmall",
+            "text_color": "#282828",
+            "overlay": "#000000",
+            "overlay_opacity": 1,
+            "link": "https://power-equipment-plus-1.myshopify.com/collections/all?sort_by=title-ascending&filter.p.product_type=Weed+Trimmers&filter.v.price.gte=0&filter.v.price.lte=60845"
+          }
+        }
+      },
+      "block_order": [
+        "template--19198451384640__d1888a9d-12c9-4a8e-a380-31d26ec787b0-16854383006d412052-0",
+        "template--19198451384640__d1888a9d-12c9-4a8e-a380-31d26ec787b0-16854383006d412052-1",
+        "template--19198451384640__d1888a9d-12c9-4a8e-a380-31d26ec787b0-16854383006d412052-2",
+        "74406456-2c05-4b6c-b9df-7e508697d25c",
+        "9f238ab7-7406-4037-8052-e86e865ebeac",
+        "c8c1f2a3-82a7-4d8e-9dc2-c743cc3c2284"
+      ],
+      "custom_css": [
+        ".heading.h3 {margin-top: 40px !important;}",
+        "h3.heading.h3 {margin-top: -80px !important;}"
+      ],
+      "settings": {
+        "section_background": "#ffffff",
+        "heading_color": "#282828",
+        "text_color": "#282828",
+        "heading": "Pick Your Category",
+        "heading_size_range": 3,
+        "description": "",
+        "description_size": "heading--small"
+      }
+    },
+    "e0f40581-7bb9-41ac-a12f-d197072d0263": {
+      "type": "videowithtext",
+      "blocks": {
+        "template--19198451384640__e0f40581-7bb9-41ac-a12f-d197072d0263-168544168247c1dbbc-1": {
+          "type": "ap-imagetextblock",
+          "settings": {
+            "heading_1": "OUR MISSION",
+            "heading1_size": "heading--small",
+            "heading_2": "Welcome To Power Equipment Plus",
+            "heading2_size": 3,
+            "text": "<p>Power Equipment Plus, with locations in East Hampton, Southampton, Mattituck, East Meadow and Bay Shore, is Long Island and the North & South Forks’ complete sales, service, and rental equipment centers. Our mission is to provide you with the tools you need to grow your business and consistently deliver for your customers.</p><p></p><ul><li>Serving Contractors, homeowners, for more than 25 years.</li><li>High-quality Tools, Trusted Brands</li><li>Sales, rentals, parts and service</li></ul>",
+            "button_label": "explore more",
+            "link1": "shopify://pages/about-us",
+            "navigation_text": "Shop"
+          }
+        }
+      },
+      "block_order": [
+        "template--19198451384640__e0f40581-7bb9-41ac-a12f-d197072d0263-168544168247c1dbbc-1"
+      ],
+      "custom_css": [
+        "@media (max-width: 540px) {.ap-imagewithtext__content {text-align: left; }}",
+        ".video-wrapper__poster-content.content-box.content-box--large.content-box--text-center {display: none;}"
+      ],
+      "settings": {
+        "heading_color": "#282828",
+        "background-image": "shopify://shop_images/download_3fb828c9-e51f-4911-9594-dc0b0738ec61.webp",
+        "gradient_accent_2": "",
+        "text_color": "#282828",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "#282828",
+        "accent_background": "#ffffff",
+        "cover_image": "shopify://shop_images/3a51d8f8-0bbc-4365-a389-0407dcfe9bed.jpg",
+        "video_url": "",
+        "image_position": "right",
+        "enable_accent_background": true,
+        "overlap_image": false,
+        "enable_countdown": false,
+        "time_picker": "23:00",
+        "date_picker": "30-12-2225",
+        "accent_background_opacity": 100,
+        "autoplay_duration": 8,
+        "navigation_size": "heading--small",
+        "margin_top": 0,
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "a50b3130-5413-4297-9b05-d1498d5a2f13": {
+      "type": "multicolumn",
+      "blocks": {
+        "template--19198451384640__a50b3130-5413-4297-9b05-d1498d5a2f13-1685527603b7be2d6b-1": {
+          "type": "column",
+          "settings": {
+            "caption": "",
+            "title": "In-Stock Inventory",
+            "heading_size_range": 2,
+            "text": "",
+            "link_label": "Shop now",
+            "link": "https://power-equipment-plus-1.myshopify.com/collections/all"
+          }
+        },
+        "column_dgTmwC": {
+          "type": "column",
+          "settings": {
+            "caption": "",
+            "title": "Rental Equipment",
+            "heading_size_range": 2,
+            "text": "",
+            "link_label": "Rent Now",
+            "link": "#"
+          }
+        },
+        "column_PkmEJ6": {
+          "type": "column",
+          "settings": {
+            "caption": "",
+            "title": "Service Department",
+            "heading_size_range": 2,
+            "text": "",
+            "link_label": "Book Your Service",
+            "link": "https://power-equipment-plus-1.myshopify.com/pages/service"
+          }
+        },
+        "template--19198451384640__a50b3130-5413-4297-9b05-d1498d5a2f13-1685527603b7be2d6b-0": {
+          "type": "column",
+          "disabled": true,
+          "settings": {
+            "caption": "",
+            "title": "Parts Finder",
+            "heading_size_range": 2,
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. </p>",
+            "link_label": "learn more",
+            "link": "#"
+          }
+        }
+      },
+      "block_order": [
+        "template--19198451384640__a50b3130-5413-4297-9b05-d1498d5a2f13-1685527603b7be2d6b-1",
+        "column_dgTmwC",
+        "column_PkmEJ6",
+        "template--19198451384640__a50b3130-5413-4297-9b05-d1498d5a2f13-1685527603b7be2d6b-0"
+      ],
+      "custom_css": [
+        "h3 {color: white;}",
+        "p {color: #f4f4f4;}",
+        "h3.heading.h2 {margin-right: 50px; margin-left: 50px;}"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "enable_border": true,
+        "column_alignment": "center",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "background-1",
+        "columns_mobile": "2",
+        "swipe_on_mobile": true,
+        "padding_top": 36,
+        "padding_bottom": 80,
+        "button_background": "#ffffff",
+        "button_text_color": "#000000"
+      }
+    },
+    "97b7dd6b-a2ad-4972-8ad6-cf1e86e4f8e4": {
+      "type": "advanced-content",
+      "blocks": {
+        "product_Vyyeap": {
+          "type": "product",
+          "settings": {
+            "collection": "best-sellers",
+            "limit": 10,
+            "products_per_row": 4,
+            "products_per_row_mobile": 2,
+            "products_per_row_tablet": 4,
+            "products_per_row_desktop": 4
+          }
+        }
+      },
+      "block_order": [
+        "product_Vyyeap"
+      ],
+      "custom_css": [
+        "@media only screen and (min-width: 1024px) {/* Add your desktop-specific styles here */ .imagetextbox-advanced, a.button.btn-base {margin-left: -27px; margin-right: 27px; }}"
+      ],
+      "settings": {
+        "section_background": "#ffffff",
+        "heading_color": "#282828",
+        "text_color": "#282828",
+        "color_a": "#282828",
+        "color_a_hover": "#282828",
+        "prev_next_button_background": "#ffffff",
+        "prev_next_button_color": "#282828",
+        "tab_heading": "BEST SELLERS - MOWERS",
+        "tab_heading_size": 2,
+        "tab_description": "",
+        "tab_name_size": "text--nomal",
+        "button_label": "View all"
+      }
+    },
+    "ap_collectionlist_MTaDrz": {
+      "type": "ap-collectionlist",
+      "blocks": {
+        "featured_collection_aqPkyy": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "walker",
+            "featured_image": "shopify://shop_images/walker_1.png",
+            "highlight": false,
+            "heading_color": "#282828",
+            "heading": "",
+            "heading_size_range": 4,
+            "heading_2": "",
+            "heading_2_size": "heading--xsmall",
+            "text_color": "#282828",
+            "overlay": "#000000",
+            "overlay_opacity": 1,
+            "link": ""
+          }
+        },
+        "featured_collection_nK36xc": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "toro",
+            "featured_image": "shopify://shop_images/6_5cd8b168-ddb1-4561-8b52-ce9629d9fb14.png",
+            "highlight": false,
+            "heading_color": "#282828",
+            "heading": "",
+            "heading_size_range": 4,
+            "heading_2": "",
+            "heading_2_size": "heading--xsmall",
+            "text_color": "#282828",
+            "overlay": "#000000",
+            "overlay_opacity": 1,
+            "link": ""
+          }
+        },
+        "featured_collection_ac44Hq": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "scag",
+            "featured_image": "shopify://shop_images/4_dd8cadf7-d875-40ce-ba16-e3790cef7440.png",
+            "highlight": false,
+            "heading_color": "#282828",
+            "heading": "",
+            "heading_size_range": 4,
+            "heading_2": "",
+            "heading_2_size": "heading--xsmall",
+            "text_color": "#282828",
+            "overlay": "#000000",
+            "overlay_opacity": 1,
+            "link": ""
+          }
+        },
+        "featured_collection_AfnVPi": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "wright",
+            "featured_image": "shopify://shop_images/9.png",
+            "highlight": false,
+            "heading_color": "#282828",
+            "heading": "",
+            "heading_size_range": 4,
+            "heading_2": "",
+            "heading_2_size": "heading--xsmall",
+            "text_color": "#282828",
+            "overlay": "#000000",
+            "overlay_opacity": 1,
+            "link": ""
+          }
+        },
+        "featured_collection_7pDiFh": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "exmark",
+            "featured_image": "shopify://shop_images/1_d77cac77-a76d-4c4d-83ca-ef24e095d6e6.png",
+            "highlight": false,
+            "heading_color": "#282828",
+            "heading": "",
+            "heading_size_range": 4,
+            "heading_2": "",
+            "heading_2_size": "heading--xsmall",
+            "text_color": "#282828",
+            "overlay": "#000000",
+            "overlay_opacity": 1,
+            "link": ""
+          }
+        },
+        "featured_collection_rPwLQg": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "stihl",
+            "featured_image": "shopify://shop_images/2_1a35034d-4ae5-4e04-8741-bed578cbab45.png",
+            "highlight": false,
+            "heading_color": "#282828",
+            "heading": "",
+            "heading_size_range": 4,
+            "heading_2": "",
+            "heading_2_size": "heading--xsmall",
+            "text_color": "#282828",
+            "overlay": "#000000",
+            "overlay_opacity": 1,
+            "link": ""
+          }
+        },
+        "featured_collection_nbHn6N": {
+          "type": "featured_collection",
+          "disabled": true,
+          "settings": {
+            "collection": "echo",
+            "featured_image": "shopify://shop_images/2_30642524-959c-4429-82d5-1e7df8aa3f17.png",
+            "highlight": false,
+            "heading_color": "#282828",
+            "heading": "",
+            "heading_size_range": 4,
+            "heading_2": "",
+            "heading_2_size": "heading--xsmall",
+            "text_color": "#282828",
+            "overlay": "#000000",
+            "overlay_opacity": 1,
+            "link": ""
+          }
+        },
+        "featured_collection_yHm47R": {
+          "type": "featured_collection",
+          "disabled": true,
+          "settings": {
+            "collection": "redmax",
+            "featured_image": "shopify://shop_images/5_6ae76542-f607-400b-b3d5-0ed8c4d3c6d5.png",
+            "highlight": false,
+            "heading_color": "#282828",
+            "heading": "",
+            "heading_size_range": 4,
+            "heading_2": "",
+            "heading_2_size": "heading--xsmall",
+            "text_color": "#282828",
+            "overlay": "#000000",
+            "overlay_opacity": 1,
+            "link": ""
+          }
+        },
+        "featured_collection_nnW3WW": {
+          "type": "featured_collection",
+          "disabled": true,
+          "settings": {
+            "collection": "billy-goat",
+            "featured_image": "shopify://shop_images/1_0e29bf1e-d551-4384-b6bb-cbccc924a343.png",
+            "highlight": false,
+            "heading_color": "#282828",
+            "heading": "",
+            "heading_size_range": 4,
+            "heading_2": "",
+            "heading_2_size": "heading--xsmall",
+            "text_color": "#282828",
+            "overlay": "#000000",
+            "overlay_opacity": 1,
+            "link": ""
+          }
+        },
+        "featured_collection_eip8h3": {
+          "type": "featured_collection",
+          "disabled": true,
+          "settings": {
+            "collection": "",
+            "featured_image": "shopify://shop_images/1_8a1cf161-5be4-4a86-85f0-eb715c217090.png",
+            "highlight": false,
+            "heading_color": "#282828",
+            "heading": "",
+            "heading_size_range": 4,
+            "heading_2": "",
+            "heading_2_size": "heading--xsmall",
+            "text_color": "#282828",
+            "overlay": "#000000",
+            "overlay_opacity": 1,
+            "link": ""
+          }
+        },
+        "featured_collection_37kLE6": {
+          "type": "featured_collection",
+          "disabled": true,
+          "settings": {
+            "collection": "",
+            "featured_image": "shopify://shop_images/2_caf200cf-b0f1-4d8d-a1ef-e93655543693.png",
+            "highlight": false,
+            "heading_color": "#282828",
+            "heading": "",
+            "heading_size_range": 4,
+            "heading_2": "",
+            "heading_2_size": "heading--xsmall",
+            "text_color": "#282828",
+            "overlay": "#000000",
+            "overlay_opacity": 1,
+            "link": ""
+          }
+        },
+        "featured_collection_zAKWEp": {
+          "type": "featured_collection",
+          "disabled": true,
+          "settings": {
+            "collection": "",
+            "featured_image": "shopify://shop_images/3_e587b8a7-3b67-4d42-b887-43b61de278cf.png",
+            "highlight": false,
+            "heading_color": "#282828",
+            "heading": "",
+            "heading_size_range": 4,
+            "heading_2": "",
+            "heading_2_size": "heading--xsmall",
+            "text_color": "#282828",
+            "overlay": "#000000",
+            "overlay_opacity": 1,
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "featured_collection_aqPkyy",
+        "featured_collection_nK36xc",
+        "featured_collection_ac44Hq",
+        "featured_collection_AfnVPi",
+        "featured_collection_7pDiFh",
+        "featured_collection_rPwLQg",
+        "featured_collection_nbHn6N",
+        "featured_collection_yHm47R",
+        "featured_collection_nnW3WW",
+        "featured_collection_eip8h3",
+        "featured_collection_37kLE6",
+        "featured_collection_zAKWEp"
+      ],
+      "custom_css": [
+        "@media (min-width: 1200px) {.list-collection--column {margin: 50px 0px; grid-template-columns: repeat(6, 1fr) !important; }}",
+        "p.heading.h4 {display: none;}",
+        "@media (max-width: 540px) {.list-collection--column {margin-top: 20px; grid-template-columns: repeat(2, 1fr) !important; } .list-collection--column .list-collections__item {background: white; border: 1px solid #e8e8e8; padding: 10px !important; }}",
+        ".list-collection--column .list-collections__item {border: 1px solid #e8e8e8; padding: 10px; background: white;}"
+      ],
+      "settings": {
+        "section_background": "#f5f5f5",
+        "heading_color": "#282828",
+        "text_color": "#282828",
+        "heading": "Select Your Brand To Get Started",
+        "heading_size_range": 1,
+        "description": "Click the brand to see availability",
+        "description_size": "heading--xsmall"
+      }
+    },
+    "ap_collectionlist_mDfEXk": {
+      "type": "ap-collectionlist",
+      "blocks": {
+        "featured_collection_fyjhpq": {
+          "type": "featured_collection",
+          "disabled": true,
+          "settings": {
+            "collection": "walker",
+            "featured_image": "shopify://shop_images/8_37068ac8-baf5-4dd8-a633-9177b4bb5b7b.png",
+            "highlight": false,
+            "heading_color": "#282828",
+            "heading": "",
+            "heading_size_range": 4,
+            "heading_2": "",
+            "heading_2_size": "heading--xsmall",
+            "text_color": "#282828",
+            "overlay": "#000000",
+            "overlay_opacity": 1,
+            "link": ""
+          }
+        },
+        "featured_collection_JYNDxq": {
+          "type": "featured_collection",
+          "disabled": true,
+          "settings": {
+            "collection": "toro",
+            "featured_image": "shopify://shop_images/6_5cd8b168-ddb1-4561-8b52-ce9629d9fb14.png",
+            "highlight": false,
+            "heading_color": "#282828",
+            "heading": "",
+            "heading_size_range": 4,
+            "heading_2": "",
+            "heading_2_size": "heading--xsmall",
+            "text_color": "#282828",
+            "overlay": "#000000",
+            "overlay_opacity": 1,
+            "link": ""
+          }
+        },
+        "featured_collection_7cXKMK": {
+          "type": "featured_collection",
+          "disabled": true,
+          "settings": {
+            "collection": "wright",
+            "featured_image": "shopify://shop_images/9.png",
+            "highlight": false,
+            "heading_color": "#282828",
+            "heading": "",
+            "heading_size_range": 4,
+            "heading_2": "",
+            "heading_2_size": "heading--xsmall",
+            "text_color": "#282828",
+            "overlay": "#000000",
+            "overlay_opacity": 1,
+            "link": ""
+          }
+        },
+        "featured_collection_zgg6nm": {
+          "type": "featured_collection",
+          "disabled": true,
+          "settings": {
+            "collection": "scag",
+            "featured_image": "shopify://shop_images/4_dd8cadf7-d875-40ce-ba16-e3790cef7440.png",
+            "highlight": false,
+            "heading_color": "#282828",
+            "heading": "",
+            "heading_size_range": 4,
+            "heading_2": "",
+            "heading_2_size": "heading--xsmall",
+            "text_color": "#282828",
+            "overlay": "#000000",
+            "overlay_opacity": 1,
+            "link": ""
+          }
+        },
+        "featured_collection_3NaiHJ": {
+          "type": "featured_collection",
+          "disabled": true,
+          "settings": {
+            "collection": "exmark",
+            "featured_image": "shopify://shop_images/1_d77cac77-a76d-4c4d-83ca-ef24e095d6e6.png",
+            "highlight": false,
+            "heading_color": "#282828",
+            "heading": "",
+            "heading_size_range": 4,
+            "heading_2": "",
+            "heading_2_size": "heading--xsmall",
+            "text_color": "#282828",
+            "overlay": "#000000",
+            "overlay_opacity": 1,
+            "link": ""
+          }
+        },
+        "featured_collection_zFL94D": {
+          "type": "featured_collection",
+          "disabled": true,
+          "settings": {
+            "collection": "stihl",
+            "featured_image": "shopify://shop_images/2_1a35034d-4ae5-4e04-8741-bed578cbab45.png",
+            "highlight": false,
+            "heading_color": "#282828",
+            "heading": "",
+            "heading_size_range": 4,
+            "heading_2": "",
+            "heading_2_size": "heading--xsmall",
+            "text_color": "#282828",
+            "overlay": "#000000",
+            "overlay_opacity": 1,
+            "link": ""
+          }
+        },
+        "featured_collection_pqLJQK": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "echo",
+            "featured_image": "shopify://shop_images/2_30642524-959c-4429-82d5-1e7df8aa3f17.png",
+            "highlight": false,
+            "heading_color": "#282828",
+            "heading": "",
+            "heading_size_range": 4,
+            "heading_2": "",
+            "heading_2_size": "heading--xsmall",
+            "text_color": "#282828",
+            "overlay": "#000000",
+            "overlay_opacity": 1,
+            "link": ""
+          }
+        },
+        "featured_collection_fMNKwj": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "redmax",
+            "featured_image": "shopify://shop_images/5_6ae76542-f607-400b-b3d5-0ed8c4d3c6d5.png",
+            "highlight": false,
+            "heading_color": "#282828",
+            "heading": "",
+            "heading_size_range": 4,
+            "heading_2": "",
+            "heading_2_size": "heading--xsmall",
+            "text_color": "#282828",
+            "overlay": "#000000",
+            "overlay_opacity": 1,
+            "link": ""
+          }
+        },
+        "featured_collection_znnQH7": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "billy-goat",
+            "featured_image": "shopify://shop_images/1_0e29bf1e-d551-4384-b6bb-cbccc924a343.png",
+            "highlight": false,
+            "heading_color": "#282828",
+            "heading": "",
+            "heading_size_range": 4,
+            "heading_2": "",
+            "heading_2_size": "heading--xsmall",
+            "text_color": "#282828",
+            "overlay": "#000000",
+            "overlay_opacity": 1,
+            "link": ""
+          }
+        },
+        "featured_collection_cF3iXT": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "",
+            "featured_image": "shopify://shop_images/1_8a1cf161-5be4-4a86-85f0-eb715c217090.png",
+            "highlight": false,
+            "heading_color": "#282828",
+            "heading": "",
+            "heading_size_range": 4,
+            "heading_2": "",
+            "heading_2_size": "heading--xsmall",
+            "text_color": "#282828",
+            "overlay": "#000000",
+            "overlay_opacity": 1,
+            "link": ""
+          }
+        },
+        "featured_collection_yKXVA4": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "",
+            "featured_image": "shopify://shop_images/kawasaki.png",
+            "highlight": false,
+            "heading_color": "#282828",
+            "heading": "",
+            "heading_size_range": 4,
+            "heading_2": "",
+            "heading_2_size": "heading--xsmall",
+            "text_color": "#282828",
+            "overlay": "#000000",
+            "overlay_opacity": 1,
+            "link": ""
+          }
+        },
+        "featured_collection_rnPq6g": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "",
+            "featured_image": "shopify://shop_images/3_e587b8a7-3b67-4d42-b887-43b61de278cf.png",
+            "highlight": false,
+            "heading_color": "#282828",
+            "heading": "",
+            "heading_size_range": 4,
+            "heading_2": "",
+            "heading_2_size": "heading--xsmall",
+            "text_color": "#282828",
+            "overlay": "#000000",
+            "overlay_opacity": 1,
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "featured_collection_fyjhpq",
+        "featured_collection_JYNDxq",
+        "featured_collection_7cXKMK",
+        "featured_collection_zgg6nm",
+        "featured_collection_3NaiHJ",
+        "featured_collection_zFL94D",
+        "featured_collection_pqLJQK",
+        "featured_collection_fMNKwj",
+        "featured_collection_znnQH7",
+        "featured_collection_cF3iXT",
+        "featured_collection_yKXVA4",
+        "featured_collection_rnPq6g"
+      ],
+      "custom_css": [
+        "@media (min-width: 1200px) {.list-collection--column {margin: 50px 0px; grid-template-columns: repeat(6, 1fr) !important; }}",
+        "p.heading.h4 {display: none;}",
+        "@media (max-width: 540px) {.list-collection--column {margin-top: 20px; grid-template-columns: repeat(2, 1fr) !important; } .list-collection--column .list-collections__item {background: white; border: 1px solid #e8e8e8; padding: 10px !important; }}",
+        ".list-collection--column .list-collections__item {border: 1px solid #e8e8e8; padding: 10px; background: white;}"
+      ],
+      "settings": {
+        "section_background": "#f5f5f5",
+        "heading_color": "#282828",
+        "text_color": "#282828",
+        "heading": "",
+        "heading_size_range": 1,
+        "description": "",
+        "description_size": "heading--xsmall"
+      }
+    },
+    "9b514810-8933-4085-9c98-671237c55670": {
+      "type": "newsletter",
+      "blocks": {
+        "template--19198451384640__9b514810-8933-4085-9c98-671237c55670-16856081703d951578-0": {
+          "type": "heading",
+          "settings": {
+            "heading": "stay updated",
+            "heading_size_range": 1
+          }
+        },
+        "template--19198451384640__9b514810-8933-4085-9c98-671237c55670-16856081703d951578-1": {
+          "type": "paragraph",
+          "settings": {
+            "text": "Exclusive offers, news and contents feeding your passion. <br>No spam, just POWER EQUIPMENT PLUS!",
+            "content_size": "heading--large"
+          }
+        },
+        "template--19198451384640__9b514810-8933-4085-9c98-671237c55670-16856081703d951578-2": {
+          "type": "email_form",
+          "settings": {}
+        },
+        "da74caf7-bfa2-4390-9e30-dffeb84809f8": {
+          "type": "description",
+          "settings": {
+            "description": "* By subscribing you agree to receive communications from us."
+          }
+        }
+      },
+      "block_order": [
+        "template--19198451384640__9b514810-8933-4085-9c98-671237c55670-16856081703d951578-0",
+        "template--19198451384640__9b514810-8933-4085-9c98-671237c55670-16856081703d951578-1",
+        "template--19198451384640__9b514810-8933-4085-9c98-671237c55670-16856081703d951578-2",
+        "da74caf7-bfa2-4390-9e30-dffeb84809f8"
+      ],
+      "custom_css": [
+        "@media only screen and (max-width: 767px) {/* Add your mobile-specific styles here */ h3.heading.heading_newsletter.h1 {padding-top: 50px; }}"
+      ],
+      "settings": {
+        "section_background": "#282828",
+        "heading_color": "#f4791f",
+        "text_color": "#f5f5f5",
+        "button_background": "#f4791f",
+        "button_color": "#282828"
+      }
+    },
+    "custom_liquid_XLLWcK": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "<style>\n@media (min-width: 450px) and (max-width: 1050px) {\n  /* Your styles here */\n.list-collections--highlight .list-collections__item-image-wrapper:before {\n background: none;\n}\nsection#shopify-section-template--16371738706006__d1888a9d-12c9-4a8e-a380-31d26ec787b0 {\n    margin: 50px 0px;\n}\n.list-collections--highlight:hover .list-collections__item-image-wrapper::before{\nbackground: none;\n}\n\n}\n\n@media (min-width: 1100px) and (max-width: 3000px) {\nsection#shopify-section-template--16371738706006__ap_collectionlist_mDfEXk {\n    margin-top: -70px;\n}\nsection#shopify-section-template--16371738706006__d1888a9d-12c9-4a8e-a380-31d26ec787b0 {\n    margin-top: 90px ;\n}\n.list-collections__item-list {\n    display: grid;\n    align-items: center;\n}\n}\n\n@media (min-width: 200px) and (max-width: 500px) {\nsection#shopify-section-template--16371738706006__ap_collectionlist_MTaDrz .section__color-wrapper {\n    padding: 0px 0px 20px 0px;\n}\n.heading-description.heading--xsmall {\n    width: 100%;\n}\n}\n\n@media (min-width: 501px) and (max-width: 1100px) {\nsection#shopify-section-template--16371738706006__ap_collectionlist_MTaDrz .section__color-wrapper {\n    padding: 30px 0px 30px 0px;\n}\n}\n.section__header {\n    padding-top: 50px;\n    flex-direction: column;\n}\n\n@media (max-width: 576px) {\nsection#shopify-section-template--16371738706006__d1888a9d-12c9-4a8e-a380-31d26ec787b0  .section__header {\n    align-items: center !important;\n  }\n  h3.heading.h3 {\n    width: 100%;\n  }\n}\n</style>",
+        "color_scheme": "background-1",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    }
+  },
+  "order": [
+    "custom_liquid_BBkmPd",
+    "6b65752c-a1a0-4951-8932-e93b54ca890c",
+    "a89320bf-6b91-4efc-bb19-3905c832510d",
+    "multicolumn_niAKQA",
+    "5f9ee671-a135-414d-8350-e7bc9d63f3ec",
+    "testimonial_e7h9YV",
+    "d1888a9d-12c9-4a8e-a380-31d26ec787b0",
+    "e0f40581-7bb9-41ac-a12f-d197072d0263",
+    "a50b3130-5413-4297-9b05-d1498d5a2f13",
+    "97b7dd6b-a2ad-4972-8ad6-cf1e86e4f8e4",
+    "ap_collectionlist_MTaDrz",
+    "ap_collectionlist_mDfEXk",
+    "9b514810-8933-4085-9c98-671237c55670",
+    "custom_liquid_XLLWcK"
+  ]
+}

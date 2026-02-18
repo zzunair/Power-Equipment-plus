@@ -1,0 +1,111 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "custom_liquid_NVxxCb": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "",
+        "color_scheme": "background-1",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "main": {
+      "type": "main-article",
+      "blocks": {
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "featured_image": {
+          "type": "featured_image",
+          "settings": {
+            "image_height": "adapt"
+          }
+        },
+        "content": {
+          "type": "content",
+          "settings": {}
+        },
+        "share": {
+          "type": "share",
+          "settings": {
+            "share_label": "S  hare"
+          }
+        }
+      },
+      "block_order": [
+        "title",
+        "featured_image",
+        "content",
+        "share"
+      ],
+      "custom_css": [
+        "@media (min-width: 600px) and (max-width: 3000px) {.wp-newsletter-input {display: flex; flex-direction: column; }}"
+      ],
+      "settings": {
+        "blog_show_tags": true,
+        "blog_show_date": true,
+        "blog_show_author": true,
+        "blog_show_share": true,
+        "share_label": "Share",
+        "blog_show_comment": true,
+        "show_mail": true,
+        "heading": "Join Us",
+        "description": "A short sentence describing what someone will receive by subscribing"
+      }
+    },
+    "090045ef-2569-4302-a54d-98ef4ebdef51": {
+      "type": "featured-blog",
+      "disabled": true,
+      "settings": {
+        "fullwidth": false,
+        "blog_type": "type-2",
+        "section_background": "#ffffff",
+        "heading_color": "#282828",
+        "text_color": "#282828",
+        "color_info": "#282828",
+        "color_description": "#282828",
+        "color_btn": "#000000",
+        "color_btn_hover": "#282828",
+        "heading": "Latest Posts",
+        "heading_size_range": 2,
+        "description": "",
+        "description_size": "heading--xsmall",
+        "btn_text": "",
+        "btn_link": "",
+        "blog": "blog-rectangle",
+        "post_limit": 3,
+        "show_date": true,
+        "show_author": true,
+        "show_tag": true,
+        "show_tag_label": true,
+        "btn_blog": "",
+        "show_view_all": false
+      }
+    },
+    "custom_liquid_88bWnP": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "",
+        "color_scheme": "background-1",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    }
+  },
+  "order": [
+    "custom_liquid_NVxxCb",
+    "main",
+    "090045ef-2569-4302-a54d-98ef4ebdef51",
+    "custom_liquid_88bWnP"
+  ]
+}

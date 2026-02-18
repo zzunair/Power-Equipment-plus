@@ -1,0 +1,146 @@
+.ap-productlist-section {
+    overflow: hidden;
+    margin: 0;
+  }
+  [dir="ltr"] .ap-productlist--center .ap-productlist__inner {
+    gap: 0;
+  }
+  .product-item {
+    padding: 0;
+  }
+  .ap-productlist__inner--scroller {
+    margin: 0;
+  }
+  @media (max-width: 576px) {
+    .ap-productlist__inner--scroller {
+      grid-auto-columns: 100vw;
+    }
+  }
+  @media (min-width: 1200px) {
+    .product_countdown-item{
+      width: 33.333%;
+    }
+    .product_countdown-list{
+      width: 66.666%;
+    }
+  } 
+   @media (max-width: 1199px) {
+    .product_countdown{
+      flex-direction: column;
+    }
+   }
+
+
+  .product_countdown{
+    display: flex;
+    gap: 2rem;
+  }
+  
+ @media (min-width: 900px){
+  .list_product-item--countdown{
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+  }
+ }
+
+  .product_countdown-list .ap-productlist{
+    margin-top: 0;
+  }
+
+  /* .product-item__info{
+    display: none;
+  } */
+  .product_countdown .countdown{
+    color: #fff;
+    display: flex;
+  }
+  @media (max-width: 430px){
+    .detail-product_countdown{
+      flex-direction: column;
+    }
+    span.num{
+      font-size: 30px;
+    }
+  }
+  .detail-product_countdown{
+    background: #EB3030;
+    padding: 14px 30px;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: -2px;
+    border: 1px solid #EB3030;
+  }
+
+  .product_countdown-item .product-item{
+    margin-top: 30px;
+    border: 3px solid #EB3030;
+  }
+
+  .product_countdown-item .text-container .heading.h2:before{
+    content: "";
+    display: inline-block;
+    width: 15px;
+    height: 15px;
+    background-color: #EB3030;
+    margin-right: 8px;
+  }
+
+  @media (min-width: 1200px){
+    .product_countdown-item .text-container .heading.h2:before{
+      margin-bottom: 2rem;
+    }
+  }
+
+  .product_countdown-list .text-container .heading.h2:before{
+    content: "";
+    display: inline-block;
+    width: 15px;
+    height: 15px;
+    background-color: var(--primary);
+    margin-right: 8px;
+  }
+
+  @media (min-width: 1200px){
+    .product_countdown-list .text-container .heading.h2:before{
+      margin-bottom: 2rem;
+    }
+  }
+  
+  @media (max-width: 1199px){
+  .heading_dot {
+      display: inline-flex;
+      align-items: center;
+  }
+  }
+
+  .detail-product_countdown .word{
+    display: none;
+  }
+  .detail-product_countdown span.num:not(:first-child)::before{
+    content:":";
+  }
+
+  span.num {
+    font-size: 32px;
+    line-height: 1;
+    font-family: var(--hd-font-family);
+  }
+  span.sign{
+    font-size: 32px;
+    line-height: 1;
+    margin: 0 0.5rem;
+  } 
+  span.word {
+    font-size: 12px;
+    line-height: 18px;
+    text-transform: uppercase;
+    display: none;
+  }
+
+  .detail-product_countdown--title{
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 24px;
+  }

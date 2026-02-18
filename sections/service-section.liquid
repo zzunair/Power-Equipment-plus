@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html>
+<head>
+<!-- <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"> -->
+<style>
+  @media (max-width: 767px) {
+  /* Styles for mobile devices go here */
+.unique-imgrow {
+    display: flex;
+    flex-direction: column;
+}
+}
+
+  .unique-service-section {
+    margin-bottom: 70px;
+    margin-left: 5px;
+    width: 32%;
+    height: 230px;
+    display: flex;
+    float: left;
+  }
+
+  .unique-container {
+
+
+    border: 1px solid #000;
+    padding: 10px;
+    width: 100%;
+    margin-left: 10px;
+  }
+
+  .unique-heading {
+   
+    background-color: #D50306;
+    padding: 5px;
+    color:white;
+  }
+
+  .unique-imgdiv {
+    width: 29%;
+  }
+
+  .unique-imgrow {
+    display: flex;
+  }
+
+  .unique-btns {
+    width: 66%;
+    margin-left: 30px;
+  }
+
+  .unique-img {
+    width: 100px;
+  }
+
+  .unique-button {
+    width:100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border:1px soild #ddd;
+  }
+
+  .unique-link {
+    text-decoration: none;
+    color: white;
+    
+  }
+
+  .unique-link:hover {
+    text-decoration: none;
+    color: white;
+  }
+
+  @media only screen and (max-width: 768px) {
+    /* Adjust styles for smaller screens (mobile) */
+    .unique-service-section {
+     margin-bottom: 40px; /* Adjust as needed */
+        margin-left: auto; /* Reset margin-left */
+        margin-right: auto; /* Reset margin-right */
+        width: 100%; /* Full width */
+        height: auto; /* Let the height adjust based on content */
+        display: block; /* Reset display property */
+        float: none;
+    }
+
+    .unique-btns {
+      width: 100%; /* Make the button full-width on mobile */
+      margin-left: 0; /* Remove margin on mobile */
+    
+  padding: 05px 40px;
+ 
+
+    }
+     .unique-img {
+    width: 150px;
+  }
+  }
+</style>
+
+</head>
+<body>
+  <div class="container">
+    <div class="row">
+      {%- for block in section.blocks -%}
+      <div class="col-4 unique-service-section">
+        <div class="unique-container">
+
+
+          <h4 class="unique-heading">{{ block.settings.heading }}</h4>
+          <div class="row unique-imgrow">
+            <div class="col-4 unique-imgdiv">
+              <img src="{{ block.settings.image | img_url: 'master'}}" alt="Image" class="img-fluid unique-img">
+              <p class="price">{{ block.settings.price }}</p> <!-- Add this line to display the price -->
+            </div>
+            <div class="col-8 unique-btns">
+              <div class="d-flex flex-column">
+                <button class="unique-button unique-service-btn" onclick="window.location.href='{{ block.settings.link1}}'"> Service Details</button>
+                <button class="unique-button unique-request-btn" onclick="window.location.href='{{ block.settings.link2}}'"> Request Service</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+  <script>
+    // Add an event listener to the trigger element
+    document.querySelector('.unique-service-btn').addEventListener('click', function() {
+      // Call the onclick function for service
+      openTab('service');
+    });
+
+    // Add an event listener to the trigger element
+    document.querySelector('.unique-request-btn').addEventListener('click', function() {
+      // Call the onclick function for request
+      openTab('request');
+    });
+  </script>
+</body>
+</html>
+
+
+{% schema %}
+{
+  "name": "Service-section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "column",
+      "name": "slide",
+      "settings": [
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "Heading",
+          "default": "Heading"
+        },
+        {
+          "type": "text",
+          "id": "link1",
+          "label": "Service Details Link",
+          "default": "Service Details Link"
+        },
+        {
+          "type": "text",
+          "id": "link2",
+          "label": "Request Information Link",
+          "default": "Request Information Link"
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "text",
+          "id": "price",
+          "label": "Price",
+          "default": "$0.00"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Service-section"
+    }
+  ]
+}
+{% endschema %}
+  

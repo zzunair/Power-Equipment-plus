@@ -1,0 +1,1413 @@
+{{ 'collection-2.css' | asset_url | stylesheet_tag }}
+
+<style>
+  #shopify-section-{{ section.id }} {
+    --heading-color: {{ section.settings.heading_color | color_extract: 'red' }}, {{ section.settings.heading_color | color_extract: 'green' }}, {{ section.settings.heading_color | color_extract: 'blue' }};
+    --color-body: {{ section.settings.text_color | color_extract: 'red' }}, {{ section.settings.text_color | color_extract: 'green' }}, {{ section.settings.text_color | color_extract: 'blue' }};
+    --ap-nextap-buttonprev-background: var(--color-body);
+    --ap-nextap-buttonprev-color: var(--section-background);
+    --section-background: {{ section.settings.section_background }};
+    --section-collage-column: {{ section.settings.number_column }};
+    /* --color-btn: {{ section.settings.color_btn }}; */
+    --color-btn-hover: {{ section.settings.color_btn_hover }};
+    --primary-button-background: {{ section.settings.button_background | color_extract: 'red' }}, {{ block.settings.button_background | color_extract: 'green' }}, {{ block.settings.button_background | color_extract: 'blue' }};
+    --primary-button-text-color: {{ section.settings.button_text_color | color_extract: 'red' }}, {{ block.settings.button_text_color | color_extract: 'green' }}, {{ block.settings.button_text_color | color_extract: 'blue' }};
+    --bg-text: {{ section.settings.bg_text }};
+  }
+  {% for block in section.blocks %}
+    #block-{{ block.id }}-{{ forloop.index }} {
+      --heading-color: {{ block.settings.heading_color }};
+      --highlight-color: {{ block.settings.highlight_color }};
+      --highlight-color-2: {{ block.settings.highlight_color_2 }};
+      --sub-color: {{ block.settings.sub_color }};
+      --des-color: {{ block.settings.des_color }};
+      --color-body: {{ block.settings.text_color }};
+      --section-block-overlay: {{ block.settings.overlay | color_extract: 'red' }}, {{ block.settings.overlay | color_extract: 'green' }}, {{ block.settings.overlay | color_extract: 'blue' }};
+      --section-block-overlay-opacity: {{ block.settings.overlay_opacity | divided_by: 10.0 }};
+      --primary-button-background: {{ block.settings.button_background }};
+      --primary-button-text-color: {{ block.settings.button_text_color }}; 
+      --primary-button-background-2: {{ block.settings.button_background-2 }};
+      --primary-button-text-color-2: {{ block.settings.button_text_color-2 }}; 
+    }
+  {% endfor %}
+
+  {% if section.settings.background-image != blank %}
+  #shopify-section-{{ section.id }} {
+    background-color: #2A2A2A;
+    background-image: url({{ section.settings.background-image | image_url: width: 2000 }});
+  }
+  {% endif %}
+  .list-collections__item-info .btn_altogether,
+  .list-collections__item-info .btn-base,
+  .list-collections__item-info .collection_link,
+  .list-collections__item-info .btn_round,
+  .list-collections__item-info .btn_numeric{
+    background-color: var(--primary-button-background);
+    color: var(--primary-button-text-color);
+  }
+  .list-collections__item-info .btn_altogether,
+  .list-collections__item-info .btn-base{
+    border: 1px solid var(--primary-button-text-color)!important;
+  }
+  span.heading.button.btn_round{
+    background-color: var(--primary-button-background-2)!important;
+    color: var(--primary-button-text-color-2)!important;
+    margin-left: auto;
+  }
+  {% if section.settings.gap == true %}
+  #shopify-section-{{ section.id }} .collection-2-content,
+  #shopify-section-{{ section.id }} .collection-bot{
+      gap: 2rem!important;
+    }
+    #shopify-section-{{ section.id }} .collecton-2-row,
+    #shopify-section-{{ section.id }} .collecton-2-column{
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+  {% endif %}
+  @media screen and (min-width: 750px) {
+    #shopify-section-{{ section.id }} .collection-2 {
+      padding-top: {{ section.settings.padding_top }}px!important;
+      padding-bottom: {{ section.settings.padding_bottom }}px!important;
+    }
+  }
+</style>
+
+<section class="section section--flush collection-2">
+  <div class="section__color-wrapper {% if section.settings.fullwidth %}container-fluid{% else %}container{% endif %}">
+    <div class="vertical-breather">
+      {% if section.settings.heading != blank %}
+        <header class="section__header ">
+          <div class="text-container">
+            <h3 class="heading heading_dot h{{ section.settings.heading_size_range }}">{{ section.settings.heading }}</h3>
+            {% if section.settings.description %}
+              <div class="heading-description {{ section.settings.description_size }}">
+                {{ section.settings.description }}
+              </div>
+            {% endif %}
+          </div>
+          <div class="btn-more">
+            {% if section.settings.btn_text != blank %}
+            <a href="{{ section.settings.btn_link }}" class="button btn-base-2 btn_altogether">
+              {{ section.settings.btn_text }}
+              {% comment %} {% render 'icon-arrow-2' %}    {% endcomment %}
+            </a>
+            {% endif %}
+          </div>
+        </header>
+      {% endif %}
+      
+      <ap-collectionlist reveal-on-scroll="" class="list-collections list-collections--collage ap-object-loaded">
+        <div class="">
+      <div class="list-collections__item-list collection-2-content">
+            {% for block in section.blocks %}
+              {% case block.type %}
+
+              {%- when 'collection' -%}
+              {% liquid
+                assign _link = block.settings.collection.url
+                if block.settings.link != ''
+                  assign _link = block.settings.link
+                endif
+              %}
+              <div class="collection-1-row">
+                <a id="block-{{ block.id }}-{{ forloop.index }}" href="{{ _link }}" class="list-collections__item {% if block.settings.highlight %}list-collections__item--highlight{% endif %}  has-overlay image-zoom">
+                  <div class="list-collections__item-image-wrapper">
+                    {% if block.settings.featured_image != blank %}
+                      <img class="list-collections__item-image" reveal="" loading="lazy" 
+                        sizes="(max-width: 740px) 80vw, (max-width: 999px) 60vw, 425px"
+                        alt="" 
+                        src="{%- if block.settings.featured_image.width >= 3000 -%}{{ block.settings.featured_image | image_url: width: 3000, crop: 'center' }} 3000w,{%- endif -%}
+                          {{ block.settings.featured_image | image_url }} {{ block.settings.featured_image.width }}w"
+                        src="{{ block.settings.featured_image | image_url: width: 1500 }}"
+                        height="{{ block.settings.featured_image.height }}"
+                        width="{{ block.settings.featured_image.width }}">
+                    {% else %}
+                      <div class="list-collections__item-image">
+                        {{ 'image' | placeholder_svg_tag: 'placeholder-svg' }}
+                      </div>
+                    {% endif %}
+                  </div>
+                  <div class="list-collections__item-info text-container list-collections__item-info--{{ block.settings.text_position }}
+                  {%- if block.settings.text_align == 'left' -%}{{ 'text-start' | prepend: ' ' }}
+                  {%- elsif block.settings.text_align == 'center' -%}{{ 'text-center' | prepend: ' ' }}
+                  {%- elsif block.settings.text_align == 'right' -%}{{ 'text-end' | prepend: ' ' }}
+                  {%- endif -%}
+                  ">
+                  {% if block.settings.image != blank %}
+                    <div class="ap-logolist__item {% if section.settings.enable_border %} ap-logolist__item--border {% endif %}">
+                              <img loading="lazy" sizes="200px" class="ap-logolist__image"
+                                alt="" 
+                                src="{{ block.settings.image | image_url: block.settings.image.width }}" 
+                                srcset="{{ block.settings.image | image_url: width: 200 }} 200w, {{ block.settings.image | image_url: width: 300 }} 300w, {{ block.settings.image | image_url: width: 400 }} 400w" 
+                                width="{{ block.settings.image.width }}" height="{{ block.settings.image.height }}">
+                            </div>
+                      {% endif %}
+                  <div>
+                    {% if block.settings.sub_title != blank %}
+                    <p class="sub-title" reveal="">{{ block.settings.sub_title }}</p>
+                  {% endif %}
+
+                  <p class="heading h{{ block.settings.heading_size_range }} heading-title collection_flip" reveal="">
+                    {% if block.settings.heading != blank %}
+                      {{- block.settings.heading -}}
+                    </p>
+                  {% else %}
+                  {% if block.settings.enable_name-collection %}  
+                  {{- block.settings.collection.title | escape -}}
+                {% endif %}
+                    </p>
+                  {% endif %}
+
+                  {% if block.settings.des_collection != blank %}
+                    <p class="des-collection" reveal="">{{ block.settings.des_collection }}</p>
+                  {% endif %}
+                  </div>
+                     
+                      
+                    {% if block.settings.heading_2 != blank %}
+                      <button class="heading {{ block.settings.heading_2_size }} button 
+                      {% if block.settings.button_style == 'normal' %} btn_altogether btn-base 
+                      {% elsif block.settings.button_style == 'round' %}btn_round
+                      {% elsif block.settings.button_style == 'numeric' %}btn_numeric
+                      {% elsif block.settings.button_style == 'link' %}collection_link
+                      {% endif %}
+                     " reveal="">
+                        {{ block.settings.heading_2 }}
+
+                      </button>
+                    {% endif %}
+                    
+                    <div>
+                      {% if block.settings.link != blank %}
+                      {% assign buttonDataBack = block.settings.link %}
+                      {% assign buttonDataFront = block.settings.link %}
+                      
+                        <span class="btn-flip heading" data-back="{{ buttonDataBack }}" data-front="{{ buttonDataFront }}" reveal="">
+                          <span class="collection_count">{{- block.settings.collection.all_products_count -}}</p></span>
+                        </span>
+                      
+                      <span>{{- block.settings.collection.all_products_count -}}</p></span>
+                    {% endif %}
+                    </div>
+                    
+                    
+                      
+                  </div>
+                </a>
+              </div>
+
+              {%- when 'collection-2-row' -%}
+              {% liquid
+                assign _link = block.settings.collection.url
+                assign _link2 = block.settings.collection2.url
+                if block.settings.link != ''
+                  assign _link = block.settings.link
+                endif
+                if block.settings.link2 != ''
+                  assign _link2 = block.settings.link2
+                endif
+              %}
+              <div class="collecton-2-row">
+                <div class="collection-top">
+                  
+                  <a id="block-{{ block.id }}-{{ forloop.index }}" href="{{block.settings.collection.url}}" class="list-collections__item has-overlay image-zoom">
+                    <div class="list-collections__item-image-wrapper">
+                      {% if block.settings.featured_image != blank %}
+                        <img class="list-collections__item-image" reveal="" loading="lazy" 
+                          sizes="(max-width: 740px) 80vw, (max-width: 999px) 60vw, 425px"
+                          alt="" 
+                          src="{{ block.settings.featured_image | image_url: width: block.settings.featured_image.width }}" 
+                          srcset="{%- if block.settings.featured_image.width >= 3000 -%}{{ block.settings.featured_image | image_url: width: 3000, crop: 'center' }} 3000w,{%- endif -%}
+                            {{ block.settings.featured_image | image_url }} {{ block.settings.featured_image.width }}w"
+                          src="{{ block.settings.featured_image | image_url: width: 1500 }}"
+                          height="{{ block.settings.featured_image.height }}"
+                          width="{{ block.settings.featured_image.width }}">
+                      {% else %}
+                        <div class="list-collections__item-image">
+                          {{ 'image' | placeholder_svg_tag: 'placeholder-svg' }}
+                        </div>
+                      {% endif %}
+                    </div>
+                    <div class="list-collections__item-info text-container 
+                    {%- if block.settings.text_align == 'left' -%}{{ 'text-start' | prepend: ' ' }}
+                    {%- elsif block.settings.text_align == 'center' -%}{{ 'text-center' | prepend: ' ' }}
+                    {%- elsif block.settings.text_align == 'right' -%}{{ 'text-end' | prepend: ' ' }}
+                    {%- endif -%}
+                    ">
+                      {% if block.settings.sub_title != blank %}
+                        <p class="sub-title" reveal="">{{ block.settings.sub_title }}</p>
+                      {% endif %}
+                      
+                      
+                      <p class="heading heading-title collection_flip" reveal="">
+                        {% if block.settings.heading != blank %}
+                          {{- block.settings.heading -}}
+                        </p>
+                      {% else %}
+                      {% if block.settings.enable_name-collection1 %}  
+                      {{- block.settings.collection.title | escape -}}
+                    {% endif %}
+                        </p>
+                      {% endif %}
+
+                      {% if block.settings.des_collection != blank %}
+                        <p class="des-collection" reveal="">{{ block.settings.des_collection }}</p>
+                      {% endif %}  
+
+                      {% assign buttonDataBack = block.settings.heading_2 %}
+                      {% assign buttonDataFront = block.settings.heading_2 %}
+                      {% assign buttonDataBack = block.settings.link_1 %}
+                        {% assign buttonDataFront = block.settings.link_1 %}
+                      
+                      {% if block.settings.heading_2 != blank %}
+                        <span class="heading {{ block.settings.heading_2_size }} button 
+                        {% if block.settings.button_style == 'normal' %} btn_altogether btn-base 
+                        {% elsif block.settings.button_style == 'round' %}btn_round
+                        {% elsif block.settings.button_style == 'numeric' %}btn_numeric
+                        {% elsif block.settings.button_style == 'link' %}collection_link
+                          {% elsif block.settings.button_style == 'flip' %}link btn-base
+                        {% endif %}" data-back="{{ buttonDataBack }}" data-front="{{ buttonDataFront }}" reveal="" >
+                       
+                           {{ block.settings.heading_2 }}
+                       
+                        </span>
+                        
+                      {% endif %}
+  
+                      {% if block.settings.heading_2 != blank %}
+                      
+                    {% endif %}
+                      <div>
+                        {% assign buttonDataBack = block.settings.link_1 %}
+                        {% assign buttonDataFront = block.settings.link_1 %}
+                        {% if block.settings.link_1 != blank %}
+                          <span class="btn-flip heading" data-back="{{ buttonDataBack }}" data-front="{{ buttonDataFront }}" reveal="">
+                            <span class="collection_count">{{- block.settings.collection.all_products_count -}}</p></span>
+                          </span>
+                        {% endif %}
+                        
+                      </div>
+                      
+                      
+                    </div>
+                  </a>
+                </div>
+                <div class="collection-bot">
+                  <a id="block-{{ block.id }}-{{ forloop.index }}" href="{{block.settings.collection2.url}}" class="list-collections__item has-overlay image-zoom">
+                    <div class="list-collections__item-image-wrapper">
+                      {% if block.settings.featured_image2 != blank %}
+                        <img class="list-collections__item-image" reveal="" loading="lazy" 
+                          sizes="(max-width: 740px) 80vw, (max-width: 999px) 60vw, 425px"
+                          alt="" 
+                          src="{{ block.settings.featured_image2 | image_url: width: block.settings.featured_image2.width }}" 
+                          srcset="{%- if block.settings.featured_image2.width >= 3000 -%}{{ block.settings.featured_image2 | image_url: width: 3000, crop: 'center' }} 3000w,{%- endif -%}
+                            {{ block.settings.featured_image2 | image_url }} {{ block.settings.featured_image2.width }}w"
+                          src="{{ block.settings.featured_image2 | image_url: width: 1500 }}"
+                          height="{{ block.settings.featured_image2.height }}"
+                          width="{{ block.settings.featured_image2.width }}">
+                      {% else %}
+                        <div class="list-collections__item-image">
+                          {{ 'image' | placeholder_svg_tag: 'placeholder-svg' }}
+                        </div>
+                      {% endif %}
+                    </div>
+                    <div class="list-collections__item-info {% if block.settings.button_style2 == 'round' %} content-with-btn_round {% endif %} text-container 
+                    {%- if block.settings.text_align2 == 'left' -%}{{ 'text-start' | prepend: ' ' }}
+                    {%- elsif block.settings.text_align2 == 'center' -%}{{ 'text-center' | prepend: ' ' }}
+                    {%- elsif block.settings.text_align2 == 'right' -%}{{ 'text-end' | prepend: ' ' }}
+                    {%- endif -%}
+                    ">
+                      {% if block.settings.sub_title2 != blank %}
+                        <p class="sub-title" reveal="">{{ block.settings.sub_title2 }}</p>
+                      {% endif %}
+
+                      <p class="heading heading-title collection_flip" reveal="">
+                        {% if block.settings.heading2 != blank %}
+                          {{- block.settings.heading2 -}}
+                        </p>
+                      {% else %}
+                      {% if block.settings.enable_name-collection2 %}
+                        {{- block.settings.collection2.title | escape -}}</p>
+                    {% endif %}
+                      {% endif %}
+
+                      {% if block.settings.des_collection2 != blank %}
+                        <p class="des-collection" reveal="">{{ block.settings.des_collection2 }}</p>
+                      {% endif %}  
+                        
+                      {% if block.settings.heading_2_2 != blank %}
+                        <span class="heading {{ block.settings.heading_2_size }} button 
+                        {% if block.settings.button_style2 == 'normal' %} btn_altogether btn-base 
+                        {% elsif block.settings.button_style2 == 'round' %}btn_round
+                        {% elsif block.settings.button_style2 == 'numeric' %}btn_numeric
+                        {% elsif block.settings.button_style2 == 'link' %}collection_link
+                          {% elsif block.settings.button_style2 == 'flip' %}link btn-base
+                        {% endif %}" reveal="">
+                          {{ block.settings.heading_2_2 }}
+                        </span>
+                      {% endif %}
+                      {% assign buttonDataBack = block.settings.link_2 %}
+                      {% assign buttonDataFront = block.settings.link_2 %}
+                      {% if block.settings.link_2 != blank %}
+                        <span class="btn-flip heading" data-back="{{ buttonDataBack }}" data-front="{{ buttonDataFront }}" reveal="">
+                          <span class="collection_count">{{- block.settings.collection.all_products_count -}}</p></span>
+                        </span>
+                      {% endif %}
+                    </div>
+                  </a>
+                </div>
+              </div>
+
+              {%- when 'collection-2-column' -%}
+                {% liquid
+                  assign _link = block.settings.collection.url
+                  assign _link2 = block.settings.collection2.url
+                  if block.settings.link != ''
+                    assign _link = block.settings.link
+                  endif
+                  if block.settings.link2 != ''
+                    assign _link2 = block.settings.link2
+                  endif
+                %}
+                <div class="collecton-2-column">
+                  <div class="collection-top">
+                  <a id="block-{{ block.id }}-{{ forloop.index }}" href="https://power-equipment-plus-1.myshopify.com/collections/toro" class="list-collections__item {% if block.settings.highlight %}list-collections__item--highlight{% endif %}  has-overlay image-zoom">
+                    <div class="list-collections__item-image-wrapper">
+                      {% if block.settings.featured_image != blank %}
+                        <img class="list-collections__item-image" reveal="" loading="lazy" 
+                          sizes="(max-width: 740px) 80vw, (max-width: 999px) 60vw, 425px"
+                          alt="" 
+                          src="{%- if block.settings.featured_image.width >= 3000 -%}{{ block.settings.featured_image | image_url: width: 3000, crop: 'center' }} 3000w,{%- endif -%}
+                            {{ block.settings.featured_image | image_url }} {{ block.settings.featured_image.width }}w"
+                          src="{{ block.settings.featured_image | image_url: width: 1500 }}"
+                          height="{{ block.settings.featured_image.height }}"
+                          width="{{ block.settings.featured_image.width }}">
+                      {% else %}
+                        <div class="list-collections__item-image">
+                          {{ 'image' | placeholder_svg_tag: 'placeholder-svg' }}
+                        </div>
+                      {% endif %}
+                    </div>
+                    <div class="list-collections__item-info text-container
+                    {%- if block.settings.text_align == 'left' -%}{{ 'text-start' | prepend: ' ' }}
+                    {%- elsif block.settings.text_align == 'center' -%}{{ 'text-center' | prepend: ' ' }}
+                    {%- elsif block.settings.text_align == 'right' -%}{{ 'text-end' | prepend: ' ' }}
+                    {%- endif -%}
+                    ">
+                      {% if block.settings.sub_title != blank %}
+                        <p class="sub-title" reveal="">{{ block.settings.sub_title }}</p>
+                      {% endif %}
+  
+                      <p class="heading h{{ block.settings.heading_size_range }} heading-title collection_flip" reveal="">
+                        {% if block.settings.heading != blank %}
+                          {{- block.settings.heading -}}
+                        </p>
+                      {% else %}
+                      {% if block.settings.enable_name-collection %}  
+                      {{- block.settings.collection.title | escape -}}
+                    {% endif %}</p>
+                      {% endif %}
+  
+                      {% if block.settings.des_collection != blank %}
+                        <p class="des-collection" reveal="">{{ block.settings.des_collection }}</p>
+                      {% endif %}  
+                        
+                      {% if block.settings.heading_2 != blank %}
+                        <span class="heading {{ block.settings.heading_2_size }} link btn-base" reveal="">
+                          {{ block.settings.heading_2 }}
+                          {% render 'icon-arrow-2' %}
+                        </span>
+                      {% endif %}
+                      {% assign buttonDataBack = block.settings.link_1 %}
+                      {% assign buttonDataFront = block.settings.link_1 %}
+                      {% if block.settings.link_1 != blank %}
+                        <span class="btn-flip heading" data-back="{{ buttonDataBack }}" data-front="{{ buttonDataFront }}" reveal="">
+                          <span class="collection_count">{{- block.settings.collection.all_products_count -}}</p></span>
+                        </span>
+                      {% endif %}
+                    </div>
+                  </a>
+                    
+                  </div>
+                  <div class="collection-bot">
+                    <a id="block-{{ block.id }}-{{ forloop.index }}" href="https://power-equipment-plus-1.myshopify.com/collections/wright" class="list-collections__item has-overlay image-zoom">
+                      <div class="list-collections__item-image-wrapper">
+                        {% if block.settings.featured_image2 != blank %}
+                          <img class="list-collections__item-image" reveal="" loading="lazy" 
+                            sizes="(max-width: 740px) 80vw, (max-width: 999px) 60vw, 425px"
+                            alt="" 
+                            src="{{ block.settings.featured_image2 | image_url: width: block.settings.featured_image2.width }}" 
+                            srcset="{%- if block.settings.featured_image2.width >= 3000 -%}{{ block.settings.featured_image2 | image_url: width: 3000, crop: 'center' }} 3000w,{%- endif -%}
+                              {{ block.settings.featured_image2 | image_url }} {{ block.settings.featured_image2.width }}w"
+                            src="{{ block.settings.featured_image2 | image_url: width: 1500 }}"
+                            height="{{ block.settings.featured_image2.height }}"
+                            width="{{ block.settings.featured_image2.width }}">
+                        {% else %}
+                          <div class="list-collections__item-image">
+                            {{ 'image' | placeholder_svg_tag: 'placeholder-svg' }}
+                          </div>
+                        {% endif %}
+                      </div>
+                      <div class="list-collections__item-info text-container
+                      {%- if block.settings.text_align2 == 'left' -%}{{ 'text-start' | prepend: ' ' }}
+                      {%- elsif block.settings.text_align2 == 'center' -%}{{ 'text-center' | prepend: ' ' }}
+                      {%- elsif block.settings.text_align2 == 'right' -%}{{ 'text-end' | prepend: ' ' }}
+                      {%- endif -%}
+                      ">
+                        {% if block.settings.sub_title2 != blank %}
+                          <p class="sub-title" reveal="">{{ block.settings.sub_title2 }}</p>
+                        {% endif %}
+  
+                        <p class="heading heading-title collection_flip" reveal="">
+                          {% if block.settings.heading2 != blank %}
+                            {{- block.settings.heading2 -}}
+                          </p>
+                        {% else %}
+                        {% if block.settings.enable_name-collection2 %}  
+                          {{- block.settings.collection2.title | escape -}}</p> 
+                        {% endif %}
+                      {% endif %}
+  
+                        {% if block.settings.des_collection2 != blank %}
+                          <p class="des-collection" reveal="">{{ block.settings.des_collection2 }}</p>
+                        {% endif %}  
+                          
+                        {% if block.settings.heading_2_2 != blank %}
+                          <span class="heading link btn-base" reveal="">
+                            {{ block.settings.heading_2_2 }}
+                            {% render 'icon-arrow-2' %}
+                          </span>
+                        {% endif %}
+                        {% assign buttonDataBack = block.settings.link_2 %}
+                      {% assign buttonDataFront = block.settings.link_2 %}
+                      {% if block.settings.link_2 != blank %}
+                        <span class="btn-flip heading" data-back="{{ buttonDataBack }}" data-front="{{ buttonDataFront }}" reveal="">
+                          <span class="collection_count">{{- block.settings.collection.all_products_count -}}</p></span>
+                        </span>
+                      {% endif %}
+                      </div>
+                    </a>
+                    <a id="block-{{ block.id }}-{{ forloop.index }}" href="{{ _link }}" class="list-collections__item has-overlay image-zoom">
+                      <div class="list-collections__item-image-wrapper">
+                        {% if block.settings.featured_image3 != blank %}
+                          <img class="list-collections__item-image" reveal="" loading="lazy" 
+                            sizes="(max-width: 740px) 80vw, (max-width: 999px) 60vw, 425px"
+                            alt="" 
+                            src="{{ block.settings.featured_image3 | image_url: width: block.settings.featured_image3.width }}" 
+                            srcset="{%- if block.settings.featured_image3.width >= 3000 -%}{{ block.settings.featured_image3 | image_url: width: 3000, crop: 'center' }} 3000w,{%- endif -%}
+                              {{ block.settings.featured_image3 | image_url }} {{ block.settings.featured_image3.width }}w"
+                            src="{{ block.settings.featured_image3 | image_url: width: 1500 }}"
+                            height="{{ block.settings.featured_image3.height }}"
+                            width="{{ block.settings.featured_image3.width }}">
+                        {% else %}
+                          <div class="list-collections__item-image">
+                            {{ 'image' | placeholder_svg_tag: 'placeholder-svg' }}
+                          </div>
+                        {% endif %}
+                      </div>
+                      <div class="list-collections__item-info text-container
+                      {%- if block.settings.text_align3 == 'left' -%}{{ 'text-start' | prepend: ' ' }}
+                      {%- elsif block.settings.text_align3 == 'center' -%}{{ 'text-center' | prepend: ' ' }}
+                      {%- elsif block.settings.text_align3 == 'right' -%}{{ 'text-end' | prepend: ' ' }}
+                      {%- endif -%}
+                      ">
+                        {% if block.settings.sub_title3 != blank %}
+                          <p class="sub-title" reveal="">{{ block.settings.sub_title }}</p>
+                        {% endif %}
+  
+                        <p class="heading heading-title collection_flip" reveal="">
+                          {% if block.settings.heading3 != blank %}
+                            {{- block.settings.heading3 -}}
+                          </p>
+                        {% else %}
+                          {% if block.settings.enable_name-collection3 %}  
+                            {{- block.settings.collection3.title | escape -}}</p>
+                          {% endif %}
+                        {% endif %}
+  
+                        {% if block.settings.des_collection3 != blank %}
+                          <p class="des-collection" reveal="">{{ block.settings.des_collection }}</p>
+                        {% endif %}  
+                          
+                        {% if block.settings.heading_3_2 != blank %}
+                          <span class="heading link btn-base" reveal="">
+                            {{ block.settings.heading_3_2 }}
+                            {% render 'icon-arrow-2' %}
+                          </span>
+                        {% endif %}
+                        {% assign buttonDataBack = block.settings.link_3 %}
+                      {% assign buttonDataFront = block.settings.link_3 %}
+                      {% if block.settings.link_3 != blank %}
+                        <span class="btn-flip heading" data-back="{{ buttonDataBack }}" data-front="{{ buttonDataFront }}" reveal="">
+                          <span class="collection_count">{{- block.settings.collection.all_products_count -}}</p></span>
+                        </span>
+                      {% endif %}
+                      </div>
+                    </a>
+                  </div>
+                </div>
+              {% endcase %}
+            {% endfor %}
+          </div>
+        </div>
+      </ap-collectionlist>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "t:sections.collection-2.name",
+  "tag": "section",
+  "class": "section section-collection-2",
+  "max_blocks": 15,
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "fullwidth",
+      "label": "Full width",
+      "default": false
+    },
+    {
+      "type": "checkbox",
+      "id": "gap",
+      "label": "Gap",
+      "default": false
+    },
+    {
+      "type": "image_picker",
+      "id": "background-image",
+      "label": "t:sections.all.background-image.label"
+    },
+    {
+      "type": "color",
+      "id": "section_background",
+      "default": "#ffffff",
+      "label": "t:sections.all.section_background.label"
+    },
+    {
+      "type": "color",
+      "id": "heading_color",
+      "default": "#282828",
+      "label": "t:sections.all.heading_color.label"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "default": "#282828",
+      "label": "t:sections.all.text_color.label"
+    },
+    {
+      "type": "color",
+      "id": "bg_text",
+      "default": "#000",
+      "label": "Background Text"
+    },
+    {
+      "type": "color",
+      "id": "button_background",
+      "label": "Color button"
+    },
+    {
+          "type": "color",
+          "id": "button_text_color",
+          "default": "#000000",
+          "label": "Button text color"
+        },
+    {
+      "type": "color",
+      "id": "color_btn_hover",
+      "label": "Color Button hover"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "t:sections.all.heading.label"
+    },
+    {
+      "type": "range",
+      "id": "heading_size_range",
+      "min": 1,
+      "max": 6,
+      "step": 1,
+      "default": 1,
+      "label": "t:sections.all.heading_size_range.label"
+    },
+    {
+      "type": "textarea",
+      "id": "description",
+      "label": "t:sections.all.description.label"
+    },
+    {
+      "type": "select",
+      "id": "description_size",
+      "options": [
+        {
+          "value": "heading--xxsmall",
+          "label": "t:sections.all.description_size.options__1.label"
+        },
+        {
+          "value": "heading--xsmall",
+          "label": "t:sections.all.description_size.options__2.label"
+        },
+        {
+          "value": "heading--small",
+          "label": "t:sections.all.description_size.options__3.label"
+        },
+        {
+          "value": "",
+          "label": "t:sections.all.description_size.options__4.label"
+        },
+        {
+          "value": "heading--large",
+          "label": "t:sections.all.description_size.options__5.label"
+        }
+      ],
+      "default": "heading--xsmall",
+      "label": "t:sections.all.description_size.label"
+    },
+    {
+      "type": "text",
+      "id": "btn_text",
+      "label": "Button Text"
+    },
+    {
+      "type": "url",
+      "id": "btn_link",
+      "label": "Link"
+    },
+    {
+      "type": "header",
+      "content": "t:sections.all.padding.section_padding_heading"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_top",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_bottom",
+      "default": 36
+    }
+  ],
+  "blocks": [
+    {
+      "type": "collection",
+      "name": "Collection",
+      "settings": [
+        {
+          "type": "collection",
+          "id": "collection",
+          "label": "t:sections.all.collection.label"
+        },
+        {
+          "type":"checkbox",
+          "id":"enable_name-collection",
+          "label":"Enable name of collection",
+          "default": false
+        },
+        {
+          "type": "image_picker",
+          "id": "featured_image",
+          "label": "t:sections.all.featured_image.label"
+        },
+        {
+          "type": "checkbox",
+          "id": "highlight",
+          "default": false,
+          "label": "t:sections.all.highlight.label"
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "t:sections.all.image.label"
+        },
+        {
+          "type": "text",
+          "id": "sub_title",
+          "default": "Sub Title",
+          "label": "t:sections.all.sub_title.label"
+        },
+        {
+          "type": "color",
+          "id": "sub_color",
+          "default": "#282828",
+          "label": "t:sections.all.sub_title.label"
+        },
+        {
+          "type": "color",
+          "id": "heading_color",
+          "default": "#282828",
+          "label": "t:sections.all.heading_color.label"
+        },
+        {
+          "type": "color",
+          "id": "highlight_color",
+          "default": "#282828",
+          "label": "Heading highlight color"
+        },
+        {
+          "type": "liquid",
+          "id": "heading",
+          "label": "t:sections.all.heading.label"
+        },
+        {
+          "type": "range",
+          "id": "heading_size_range",
+          "min": 1,
+          "max": 6,
+          "step": 1,
+          "default": 4,
+          "label": "t:sections.all.heading_size_range.label"
+        },
+        {
+          "type": "text",
+          "id": "des_collection",
+          "label": "t:sections.all.des_collection.label"
+        },
+        {
+          "type": "color",
+          "id": "des_color",
+          "default": "#282828",
+          "label": "t:sections.all.des_color.label"
+        },
+        {
+          "type": "text",
+          "id": "heading_2",
+          "label": "Button text"
+        },
+        {
+          "type":"select",
+          "id":"button_style",
+          "options": [
+            {
+              "value": "normal",
+              "label": "Normal"
+            },
+            {
+              "value": "round",
+              "label": "Round"
+            },
+            {
+              "value": "numeric",
+              "label": "Numeric"
+            },
+            {
+              "value": "link",
+              "label": "Link"
+            }
+          ],
+          "default": "normal",
+          "label": "Button style"
+        },
+        {
+          "type": "color",
+          "id": "button_background",
+          "default": "#F3FF34",
+          "label": "Button background"
+        },
+        {
+          "type": "color",
+          "id": "button_text_color",
+          "default": "#000000",
+          "label": "Button text color"
+        },
+        {
+          "type": "color",
+          "id": "overlay",
+          "default": "#000000",
+          "label": "t:sections.all.overlay.label"
+        },
+        {
+          "type": "range",
+          "id": "overlay_opacity",
+          "min": 0,
+          "max": 10,
+          "step": 1,
+          "default": 1,
+          "label": "t:sections.all.overlay_opacity.label"
+        },
+        {
+          "type": "text",
+          "id": "link",
+          "label": "t:sections.all.link.label"
+        },
+        {
+          "type": "select",
+          "id": "text_align",
+          "label": "t:sections.all.text_align.label",
+          "default": "center",
+          "options": [
+            {
+              "value": "left",
+              "label": "t:sections.all.text_align.options__1.label"
+            },
+            {
+              "value": "center",
+              "label": "t:sections.all.text_align.options__2.label"
+            },
+            {
+              "value": "right",
+              "label": "t:sections.all.text_align.options__3.label"
+            }
+          ]
+        },
+        {
+          "type":"select",
+          "id":"text_position",
+          "options": [
+            {
+              "value": "top",
+              "label": "Top"
+            },
+            {
+              "value": "center",
+              "label": "Center"
+            },
+            {
+              "value": "bottom",
+              "label": "Bottom"
+            }
+          ],
+          "default": "bottom",
+          "label": "Position content"
+        }
+      ]
+    },
+    {
+      "type": "collection-2-row",
+      "name": "Collection 2 Row",
+      "settings": [
+        {
+          "type": "collection",
+          "id": "collection",
+          "label": "t:sections.all.collection.label"
+        },
+        {
+          "type":"checkbox",
+          "id":"enable_name-collection1",
+          "label":"Enable name of collection",
+          "default": false
+        },
+        {
+          "type": "image_picker",
+          "id": "featured_image",
+          "label": "t:sections.all.featured_image.label"
+        },
+        {
+          "type": "text",
+          "id": "sub_title",
+          "default": "Sub Title",
+          "label": "t:sections.all.sub_title.label"
+        },
+        {
+          "type": "color",
+          "id": "highlight_color",
+          "default": "#282828",
+          "label": "Highlight color"
+        },
+        {
+          "type": "liquid",
+          "id": "heading",
+          "label": "t:sections.all.heading.label"
+        },
+        {
+          "type": "text",
+          "id": "des_collection",
+          "label": "t:sections.all.des_collection.label"
+        },
+        {
+          "type": "text",
+          "id": "heading_2",
+          "label": "Button text"
+        },
+        {
+          "type": "text",
+          "id": "link_1",
+          "label": "t:sections.all.link.label"
+        },
+        {
+          "type":"select",
+          "id":"button_style",
+          "options": [
+            {
+              "value": "normal",
+              "label": "Normal"
+            },
+            {
+              "value": "round",
+              "label": "Round"
+            },
+            {
+              "value": "numeric",
+              "label": "Numeric"
+            },
+            {
+              "value": "link",
+              "label": "Link"
+            },
+            {
+              "value":"flip",
+              "label":"Flip"
+            }
+          ],
+          "default": "normal",
+          "label": "Button style"
+        },
+        {
+          "type": "color",
+          "id": "button_background",
+          "default": "#F3FF34",
+          "label": "Button background"
+        },
+        {
+          "type": "color",
+          "id": "button_text_color",
+          "default": "#000000",
+          "label": "Button text color"
+        },
+        {
+          "type": "select",
+          "id": "text_align",
+          "label": "t:sections.all.text_align.label",
+          "default": "center",
+          "options": [
+            {
+              "value": "left",
+              "label": "t:sections.all.text_align.options__1.label"
+            },
+            {
+              "value": "center",
+              "label": "t:sections.all.text_align.options__2.label"
+            },
+            {
+              "value": "right",
+              "label": "t:sections.all.text_align.options__3.label"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "content": "Setting Collection bot"
+        },
+        {
+          "type": "collection",
+          "id": "collection2",
+          "label": "t:sections.all.collection.label"
+        },
+        {
+          "type":"checkbox",
+          "id":"enable_name-collection2",
+          "label":"Enable name of collection",
+          "default": false
+        },
+        {
+          "type": "image_picker",
+          "id": "featured_image2",
+          "label": "t:sections.all.featured_image.label"
+        },
+        {
+          "type": "text",
+          "id": "sub_title2",
+          "default": "Sub Title",
+          "label": "t:sections.all.sub_title.label"
+        },
+        {
+          "type": "color",
+          "id": "highlight_color_2",
+          "default": "#282828",
+          "label": "Highlight color"
+        },
+        {
+          "type": "liquid",
+          "id": "heading2",
+          "label": "t:sections.all.heading.label"
+        },
+        {
+          "type": "text",
+          "id": "des_collection2",
+          "label": "t:sections.all.des_collection.label"
+        },
+        {
+          "type": "text",
+          "id": "heading_2_2",
+          "label": "Button text"
+        },
+        {
+          "type": "text",
+          "id": "link_2",
+          "label": "t:sections.all.link.label"
+        },
+        {
+          "type":"select",
+          "id":"button_style2",
+          "options": [
+            {
+              "value": "normal",
+              "label": "Normal"
+            },
+            {
+              "value": "round",
+              "label": "Round"
+            },
+            {
+              "value": "numeric",
+              "label": "Numeric"
+            },
+            {
+              "value": "link",
+              "label": "Link"
+            },
+            {
+              "value":"flip",
+              "label":"Flip"
+            }
+          ],
+          "default": "normal",
+          "label": "Button style"
+        },
+        {
+          "type": "color",
+          "id": "button_background-2",
+          "default": "#F3FF34",
+          "label": "Button background"
+        },
+        {
+          "type": "color",
+          "id": "button_text_color-2",
+          "default": "#000000",
+          "label": "Button text color"
+        },
+        {
+          "type": "select",
+          "id": "text_align2",
+          "label": "Text Align",
+          "default": "center",
+          "options": [
+            {
+              "value": "left",
+              "label": "Left"
+            },
+            {
+              "value": "center",
+              "label": "Center"
+            },
+            {
+              "value": "right",
+              "label": "Right"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "content": "Setting Color"
+        },
+        {
+          "type": "color",
+          "id": "sub_color",
+          "default": "#282828",
+          "label": "t:sections.all.sub_title.label"
+        },
+        {
+          "type": "color",
+          "id": "heading_color",
+          "default": "#282828",
+          "label": "t:sections.all.heading_color.label"
+        },
+        {
+          "type": "color",
+          "id": "des_color",
+          "default": "#282828",
+          "label": "t:sections.all.des_color.label"
+        },
+        {
+          "type": "color",
+          "id": "text_color",
+          "default": "#282828",
+          "label": "t:sections.all.text_color.label"
+        },
+        {
+          "type": "color",
+          "id": "overlay",
+          "default": "#000000",
+          "label": "t:sections.all.overlay.label"
+        },
+        {
+          "type": "range",
+          "id": "overlay_opacity",
+          "min": 0,
+          "max": 10,
+          "step": 1,
+          "default": 1,
+          "label": "t:sections.all.overlay_opacity.label"
+        }
+      ]
+    },
+    {
+      "type": "collection-2-column",
+      "name": "Collection 2 Column",
+      "settings": [
+        {
+          "type": "collection",
+          "id": "collection",
+          "label": "t:sections.all.collection.label"
+        },
+        {
+          "type":"checkbox",
+          "id":"enable_name-collection1",
+          "label":"Enable name of collection",
+          "default": false
+        },
+        {
+          "type": "image_picker",
+          "id": "featured_image",
+          "label": "t:sections.all.featured_image.label"
+        },
+        {
+          "type": "text",
+          "id": "sub_title",
+          "default": "Sub Title",
+          "label": "t:sections.all.sub_title.label"
+        },
+        {
+          "type": "liquid",
+          "id": "heading",
+          "label": "t:sections.all.heading.label"
+        },
+        {
+          "type": "text",
+          "id": "des_collection",
+          "label": "t:sections.all.des_collection.label"
+        },
+        {
+          "type": "text",
+          "id": "heading_2",
+          "label": "t:sections.all.heading_2.label"
+        },
+        {
+          "type": "text",
+          "id": "link_1",
+          "label": "t:sections.all.link.label"
+        },
+        {
+          "type": "select",
+          "id": "text_align",
+          "label": "t:sections.all.text_align.label",
+          "default": "center",
+          "options": [
+            {
+              "value": "left",
+              "label": "t:sections.all.text_align.options__1.label"
+            },
+            {
+              "value": "center",
+              "label": "t:sections.all.text_align.options__2.label"
+            },
+            {
+              "value": "right",
+              "label": "t:sections.all.text_align.options__3.label"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "content": "Setting Collection bot"
+        },
+        {
+          "type": "collection",
+          "id": "collection2",
+          "label": "t:sections.all.collection.label"
+        },
+        {
+          "type":"checkbox",
+          "id":"enable_name-collection2",
+          "label":"Enable name of collection",
+          "default": false
+        },
+        {
+          "type": "image_picker",
+          "id": "featured_image2",
+          "label": "t:sections.all.featured_image.label"
+        },
+        {
+          "type": "text",
+          "id": "sub_title2",
+          "default": "Sub Title",
+          "label": "t:sections.all.sub_title.label"
+        },
+        {
+          "type": "liquid",
+          "id": "heading2",
+          "label": "t:sections.all.heading.label"
+        },
+        {
+          "type": "text",
+          "id": "des_collection2",
+          "label": "t:sections.all.des_collection.label"
+        },
+        {
+          "type": "text",
+          "id": "heading_2_2",
+          "label": "t:sections.all.heading_2.label"
+        },
+        {
+          "type": "text",
+          "id": "link_2",
+          "label": "t:sections.all.link.label"
+        },
+        {
+          "type": "select",
+          "id": "text_align2",
+          "label": "Text Align",
+          "default": "center",
+          "options": [
+            {
+              "value": "left",
+              "label": "Left"
+            },
+            {
+              "value": "center",
+              "label": "Center"
+            },
+            {
+              "value": "right",
+              "label": "Right"
+            }
+          ]
+        },
+        {
+          "type": "collection",
+          "id": "collection3",
+          "label": "t:sections.all.collection.label"
+        },
+        {
+          "type":"checkbox",
+          "id":"enable_name-collection3",
+          "label":"Enable name of collection",
+          "default": false
+        },
+        {
+          "type": "image_picker",
+          "id": "featured_image3",
+          "label": "t:sections.all.featured_image.label"
+        },
+        {
+          "type": "text",
+          "id": "sub_title3",
+          "default": "Sub Title",
+          "label": "t:sections.all.sub_title.label"
+        },
+        {
+          "type": "liquid",
+          "id": "heading3",
+          "label": "t:sections.all.heading.label"
+        },
+        {
+          "type": "text",
+          "id": "des_collection3",
+          "label": "t:sections.all.des_collection.label"
+        },
+        {
+          "type": "text",
+          "id": "heading_3_2",
+          "label": "t:sections.all.heading_2.label"
+        },
+        {
+          "type": "text",
+          "id": "link_3",
+          "label": "t:sections.all.link.label"
+        },
+        {
+          "type": "select",
+          "id": "text_align3",
+          "label": "Text Align",
+          "default": "center",
+          "options": [
+            {
+              "value": "left",
+              "label": "Left"
+            },
+            {
+              "value": "center",
+              "label": "Center"
+            },
+            {
+              "value": "right",
+              "label": "Right"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "content": "Setting Color"
+        },
+        {
+          "type": "color",
+          "id": "sub_color",
+          "default": "#282828",
+          "label": "t:sections.all.sub_title.label"
+        },
+        {
+          "type": "color",
+          "id": "heading_color",
+          "default": "#282828",
+          "label": "t:sections.all.heading_color.label"
+        },
+        {
+          "type": "color",
+          "id": "des_color",
+          "default": "#282828",
+          "label": "t:sections.all.des_color.label"
+        },
+        {
+          "type": "color",
+          "id": "text_color",
+          "default": "#282828",
+          "label": "t:sections.all.text_color.label"
+        },
+        {
+          "type": "color",
+          "id": "overlay",
+          "default": "#000000",
+          "label": "t:sections.all.overlay.label"
+        },
+        {
+          "type": "range",
+          "id": "overlay_opacity",
+          "min": 0,
+          "max": 10,
+          "step": 1,
+          "default": 1,
+          "label": "t:sections.all.overlay_opacity.label"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Collections 2",
+      "blocks": [
+        {
+          "type": "collection"
+        },
+        {
+          "type": "collection-2-row"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

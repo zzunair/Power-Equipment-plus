@@ -1,0 +1,27 @@
+<div>
+  {% if product.collections.size > 0 %}
+  <span class="ap-productmeta__categories text--subdued text--xxsmall">
+    <p>
+      Categories:
+      <span class="ap-productmeta__categories-detail">
+        {% for collection in product.collections %}
+            {{ collection.title | link_to: collection.url }}{% unless forloop.last %},{% endunless %}
+        {% endfor %}
+      </span>
+    </p>
+  </span>
+{% endif %}
+{% if product.tags.size > 0 %}
+  <span class="ap-productmeta__tags text--subdued text--xxsmall">
+    <p>
+      Tags:
+      <span class="ap-productmeta__tags-detail">
+        {% for tag in product.tags %}
+            {% assign tag_coll = '/collections/all/' | append: tag %}
+              {{ tag | capitalize | link_to: tag_coll }}{% unless forloop.last %},{% endunless %}
+            {% endfor %}
+      </span>
+    </p>
+  </span>
+{% endif %}
+</div>

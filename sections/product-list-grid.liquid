@@ -1,0 +1,310 @@
+{{ 'ap-product-list-grid.css' | asset_url | stylesheet_tag }}
+
+<style>
+    #shopify-section-{{ section.id }} {
+      --heading-color: {{ section.settings.heading_color | color_extract: 'red' }}, {{ section.settings.heading_color | color_extract: 'green' }}, {{ section.settings.heading_color | color_extract: 'blue' }};
+      --color-body: {{ section.settings.text_color | color_extract: 'red' }}, {{ section.settings.text_color | color_extract: 'green' }}, {{ section.settings.text_color | color_extract: 'blue' }};
+
+      --primary-button-background: {{ section.settings.button_color }};
+      --primary-button-text-color: {{ section.settings.button-text_color }}
+  
+      --ap-nextap-buttonprev-background: {{ section.settings.prev_next_button_background | color_extract: 'red' }}, {{ section.settings.prev_next_button_background | color_extract: 'green' }}, {{ section.settings.prev_next_button_background | color_extract: 'blue' }};
+      --ap-nextap-buttonprev-color: {{ section.settings.prev_next_button_color | color_extract: 'red' }}, {{ section.settings.prev_next_button_color | color_extract: 'green' }}, {{ section.settings.prev_next_button_color | color_extract: 'blue' }};;
+  
+      --section-background: {{ section.settings.section_background | color_extract: 'red' }}, {{ section.settings.section_background | color_extract: 'green' }}, {{ section.settings.section_background | color_extract: 'blue' }};
+      --section-products-per-row: {{ section.settings.products_per_row }};
+    }
+  
+    @media screen and (min-width: 741px) {
+      #shopify-section-{{ section.id }} {
+        --section-products-per-row: {{ section.settings.products_per_row_mobile }};
+      }
+    }
+  
+    @media screen and (min-width: 1000px) {
+      #shopify-section-{{ section.id }} {
+        --section-products-per-row: {{ section.settings.products_per_row_tablet }}
+      }
+    }
+  
+    @media screen and (min-width: 1200px) {
+      #shopify-section-{{ section.id }} {
+        --section-products-per-row: {{ section.settings.desktop_1500 }};
+      }
+    }
+
+    @media screen and (min-width: 1500px) {
+      #shopify-section-{{ section.id }} {
+        --section-products-per-row: {{ section.settings.products_per_row_desktop }};
+      }
+    }
+    @media screen and (min-width: 750px) {
+      .ap-productlist-grid-section {
+        padding-top: {{ section.settings.padding_top }}px;
+        padding-bottom: {{ section.settings.padding_bottom }}px;
+      }
+    }
+  </style>
+  
+<section class="section ap-productlist-grid-section">
+  <div class="section__color-wrapper">
+      <div class="{%- if section.settings.fullwidth -%}container-fluid{%- else -%}container{%- endif -%}">
+        <header class="section__header ">
+            <div class="text-container">
+              <h3 class="heading h{{ section.settings.tab_heading_size }}">{{ section.settings.tab_heading }}</h3>
+              {% if section.settings.tab_description %}
+                <div class="heading-description">
+                  {{ section.settings.tab_description }}
+                </div>
+              {% endif %}
+            </div>
+            <div class="btn-more">
+              {% if section.settings.btn_text != blank %}
+              <a href="{{ section.settings.btn_link }}" class="button btn-base-2 btn_altogether">
+                {{ section.settings.btn_text }}  
+              </a>
+              {% endif %}
+            </div>
+        </header>
+        <div class="featured-collections">
+
+            <ap-productlist stagger-apparition="" class="ap-productlist ap-productlist--center ap-object-loaded">
+                <div class="scroller">
+                    <div class="ap-productlist-grid__inner ap-productlist__inner--scroller hide-scrollbar">
+                    {% liquid
+                        if section.settings.collection != blank
+                        assign limit = section.settings.limit
+                        for product in section.settings.collection.products limit: limit
+                        render 'product-grid', product: product
+                        endfor
+                      else
+                        if section.settings.collection == blank
+                          for i in (1..4)
+                            echo '<div class="product-items">'
+                              capture current
+                                cycle 1, 2, 3, 4
+                              endcapture
+                              assign img = 'product-' | append: current | placeholder_svg_tag: 'placeholder-svg'
+                              echo img
+                            echo '</div>'
+                          endfor
+                        endif
+                      endif
+                    %}
+                    </div>
+                </div>
+                {% comment %} <ap-button-nextprev class="ap-productlist__ap-nextprev hd-pocket" style="--smallest-image-aspect-ratio: 1.0">
+                    <button class="ap-productlist__arrow ap-nextap-buttonprev ap-nextap-buttonprev--prev">
+                    <span class="visually-hidden">Previous</span>
+                    <svg focusable="false" width="17" height="14" class="icon icon--nav-arrow-left  icon--direction-aware " viewBox="0 0 17 14">
+                        <path d="M17 7H2M8 1L2 7l6 6" stroke="currentColor" stroke-width="2" fill="none"></path>
+                    </svg>
+                    </button>
+                    <button class="ap-productlist__arrow ap-nextap-buttonprev ap-nextap-buttonprev--next">
+                    <span class="visually-hidden">Next</span>
+                    <svg focusable="false" width="17" height="14" class="icon icon--nav-arrow-right  icon--direction-aware " viewBox="0 0 17 14">
+                        <path d="M0 7h15M9 1l6 6-6 6" stroke="currentColor" stroke-width="2" fill="none"></path>
+                    </svg>
+                    </button>
+                </ap-button-nextprev>    {% endcomment %}
+            </ap-productlist>
+        </div>
+      </div>
+  </div>
+</section>
+
+
+{% schema %}
+{
+  "name": "Product Grid",
+  "class": "shopify-section--ap-productlist",
+  "tag": "section",
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "fullwidth",
+      "label": "t:sections.all.fullwidth.label",
+      "default": false
+    },
+    {
+      "type": "color",
+      "id": "section_background",
+      "default": "#ffffff",
+      "label": "t:sections.all.section_background.label"
+    },
+    {
+      "type": "color",
+      "id": "heading_color",
+      "default": "#282828",
+      "label": "t:sections.all.heading_color.label"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "default": "#282828",
+      "label": "t:sections.all.text_color.label"
+    },
+    {
+      "type": "color",
+      "id": "button_color",
+      "default": "#282828",
+      "label": "Button color"
+    },
+    {
+      "type": "color",
+      "id": "button-text_color",
+      "default": "#282828",
+      "label": "Button color"
+    },
+    {
+      "type": "color",
+      "id": "prev_next_button_background",
+      "default": "#FFFFFF",
+      "label": "t:sections.all.prev_next_button_background.label"
+    },
+    {
+      "type": "color",
+      "id": "prev_next_button_color",
+      "default": "#282828",
+      "label": "t:sections.all.prev_next_button_color.label"
+    },
+    {
+      "type": "range",
+      "id": "products_per_row_mobile",
+      "min": 1,
+      "max": 10,
+      "step": 1,
+      "default": 2,
+      "label": "t:sections.all.products_per_row_mobile.label"
+    },
+    {
+      "type": "range",
+      "id": "products_per_row_tablet",
+      "min": 1,
+      "max": 10,
+      "step": 1,
+      "default": 4,
+      "label": "t:sections.all.products_per_row_tablet.label"
+    },
+    {
+      "type": "range",
+      "id": "desktop_1500",
+      "min": 1,
+      "max": 10,
+      "step": 1,
+      "default": 4,
+      "label": "Desktop 1500"
+    },
+    {
+      "type": "range",
+      "id": "products_per_row_desktop",
+      "min": 1,
+      "max": 10,
+      "step": 1,
+      "default": 4,
+      "label": "t:sections.all.products_per_row_desktop.label"
+    },
+    {
+      "type": "text",
+      "id": "tab_heading",
+      "default": "Welcome to our store",
+      "label": "t:sections.all.tab_heading.label"
+    },
+    {
+      "type": "range",
+      "id": "tab_heading_size",
+      "min": 1,
+      "max": 6,
+      "step": 1,
+      "default": 2,
+      "label": "t:sections.all.tab_heading_size.label"
+    },
+    {
+      "type": "text",
+      "id": "tab_description",
+      "label": "t:sections.all.tab_description.label"
+    },
+    {
+      "type": "select",
+      "id": "tab_name_size",
+      "options": [
+        {
+          "value": "heading--xxsmall",
+          "label": "t:sections.all.tab_name_size.options__1.label"
+        },
+        {
+          "value": "heading--xsmall",
+          "label": "t:sections.all.tab_name_size.options__2.label"
+        },
+        {
+          "value": "heading--small",
+          "label": "t:sections.all.tab_name_size.options__3.label"
+        },
+        {
+          "value": "",
+          "label": "t:sections.all.tab_name_size.options__4.label"
+        },
+        {
+          "value": "heading--large",
+          "label": "t:sections.all.tab_name_size.options__5.label"
+        }
+      ],
+      "default": "",
+      "label": "t:sections.all.tab_name_size.label"
+    },
+    {
+      "type": "text",
+      "id": "btn_text",
+      "label": "Button Text"
+    },
+    {
+      "type": "url",
+      "id": "btn_link",
+      "label": "Link"
+    },
+    {
+      "id": "collection",
+      "type": "collection",
+      "label": "t:sections.all.collection.label"
+    },
+    {
+      "type": "range",
+      "id": "limit",
+      "min": 1,
+      "max": 10,
+      "step": 1,
+      "default": 10,
+      "label": "t:sections.all.limit.label"
+    },
+    {
+      "type": "header",
+      "content": "t:sections.all.padding.section_padding_heading"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_top",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_bottom",
+      "default": 36
+    }
+  ],
+  "presets": [
+    {
+      "name": "Product Grid"
+    }
+  ]
+}
+{% endschema %}

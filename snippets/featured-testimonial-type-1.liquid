@@ -1,0 +1,150 @@
+<div class="section__color-wrapper ">
+        <div class="{%- if section.settings.fullwidth -%}container-fluid{%- else -%}container{%- endif -%}">
+          <div class="row testimonial_container--{{ section.settings.testimonial_position }}">
+            
+          <ap-listtestimonial reveal-on-scroll="" class="ap-listtestimonial ap-listtestimonial--content ap-object-loaded">
+        
+                <div class="ap-listtestimonial__wrapper testimonial_container-1">
+                    <div class="text-container" >
+                        <p class="header_comment">{{ section.settings.heading }}</p>
+                        <img class="header_image" loading="lazy" sizes="50vw" alt="" loading="lazy" 
+                              src="{{ section.settings.star_image | image_url: width: 400 }}" 
+                              width="{{ section.settings.star_image.width }}" height="{{ section.settings.star_image.height }}">
+                        <p class="header_desc">{{ section.settings.description }}</p>
+                    </div>
+                    {% for block in section.blocks %}
+                        <ap-testimonialitem id="block-{{ block.id }}" class="testimonial testimonial_evaluate" {% if forloop.index != 1 %}hidden=""{% endif %}>
+                            {% if block.settings.img_icon != blank %}
+                                <img class="testimonial__icon" loading="lazy" 
+                                  sizes="(max-width: 740px) 80vw, (max-width: 999px) 60vw, 425px"
+                                  alt="" 
+                                  src="{{ block.settings.img_icon | image_url: width: block.settings.img_icon.width }}" 
+                                  srcset="
+                                    {%- if block.settings.img_icon.width >= 3000 -%}{{ block.settings.img_icon | image_url: width: 3000, crop: 'center' }} 3000w,{%- endif -%}
+                                    {{ block.settings.img_icon | image_url }} {{ block.settings.img_icon.width }}w"
+                                  src="{{ block.settings.img_icon | image_url: width: 1500 }}"
+                                  height="{{ block.settings.img_icon.height }}"
+                                  ap-revealvisibility=""
+                                  width="{{ block.settings.img_icon.width }}">
+                            {% endif %}
+                            <ap-blockquote class="testimonial__content ap-blockquote">
+                              <ap-splitlines class="testimonial-title" ap-revealvisibility="">
+                                    {{ block.settings.heading }}
+                                </ap-splitlines>
+                                <ap-splitlines class="testimonial-content" ap-revealvisibility="">
+                                   <p> {{ block.settings.content }}</p>
+                                </ap-splitlines>
+                            </ap-blockquote>
+                            <div class="testimonial-name-job">
+                              <p ap-revealvisibility="" class="testimonial__author">{{ block.settings.author }}</p>
+                              <div class="testimonial__job">{{ block.settings.job }}</div>
+                            </div>
+                        </ap-testimonialitem>
+                    {% endfor %}
+                    {% if section.settings.show_nav %}
+                    <div class="ap-listtestimonial__nav">
+                        <ap-button-nextprev class="ap-listtestimonial__ap-button-nextprev ap-button-nextprev ap-button-nextprev--row hd-phone">
+                            <button class="ap-listtestimonial__arrow ap-nextap-buttonprev ap-nextap-buttonprev--prev">
+                                <span class="visually-hidden">Previous</span>
+                                <svg width="7" height="10" viewBox="0 0 7 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M5.25999 8.53021L1.73999 5.00021L5.25999 1.47021" stroke="#292D32" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                            </button>
+                        </ap-button-nextprev>
+            
+                        <ap-pagedots class="ap-listtestimonial__dots dots-nav">
+                            <button class="dots-nav__item tap-area" ap-currentaria="true">
+                                <span class="visually-hidden">Go to slide 1</span>
+                            </button>
+                            <button class="dots-nav__item tap-area" ap-currentaria="false">
+                                <span class="visually-hidden">Go to slide 2</span>
+                            </button>
+                            <button class="dots-nav__item tap-area" ap-currentaria="false">
+                                <span class="visually-hidden">Go to slide 3</span>
+                            </button>
+                        </ap-pagedots>
+                        <ap-button-nextprev class="ap-listtestimonial__ap-button-nextprev ap-button-nextprev ap-button-nextprev--row hd-phone">
+            
+                            <button class="ap-listtestimonial__arrow ap-nextap-buttonprev ap-nextap-buttonprev--next">
+                                <span class="visually-hidden">Next</span>
+                                <svg width="7" height="10" viewBox="0 0 7 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M1.73999 8.53021L5.25999 5.00021L1.73999 1.47021" stroke="#292D32" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                            </button>
+                        </ap-button-nextprev>
+                    </div>
+                    {% endif %}
+                </div>
+                
+            </ap-listtestimonial>
+            <ap-collectionlist reveal-on-scroll="" class="testimonial-collection">
+              <a id="block-{{ section.id }}-{{ forloop.index }}" href="{{ _link }}" class="list-collections__item has-overlay image-zoom">
+                {% comment %} <div class="list-collections__item-image-wrapper">
+                  {% if section.settings.featured_image != blank %}
+                    <img class="list-collections__item-image" reveal="" loading="lazy" 
+                      sizes="(max-width: 740px) 80vw, (max-width: 999px) 60vw, 425px"
+                      alt="" 
+                      src="{{ section.settings.featured_image | image_url: width: section.settings.featured_image.width }}" 
+                      srcset="{%- if section.settings.featured_image.width >= 195 -%}{{ section.settings.featured_image | image_url: width: 195, crop: 'center' }} 195w,{%- endif -%}
+                        {%- if section.settings.featured_image.width >= 330 -%}{{ section.settings.featured_image | image_url: width: 330, crop: 'center' }} 330w,{%- endif -%}
+                        {%- if section.settings.featured_image.width >= 535 -%}{{ section.settings.featured_image | image_url: width: 1000, crop: 'center' }} 1000w,{%- endif -%}
+                        {%- if section.settings.featured_image.width >= 750 -%}{{ section.settings.featured_image | image_url: width: 1000, crop: 'center' }} 1000w,{%- endif -%}
+                        {%- if section.settings.featured_image.width >= 1000 -%}{{ section.settings.featured_image | image_url: width: 1000, crop: 'center' }} 1000w,{%- endif -%}
+                        {%- if section.settings.featured_image.width >= 1500 -%}{{ section.settings.featured_image | image_url: width: 1500 }} 1500w,{%- endif -%}
+                        {%- if section.settings.featured_image.width >= 3000 -%}{{ section.settings.featured_image | image_url: width: 3000, crop: 'center' }} 3000w,{%- endif -%}
+                        {{ section.settings.featured_image | image_url }} {{ section.settings.featured_image.width }}w"
+                      src="{{ section.settings.featured_image | image_url: width: 1500 }}"
+                      height="{{ section.settings.featured_image.height }}"
+                      width="{{ section.settings.featured_image.width }}">
+                  {% endif %}
+                </div> {% endcomment %}
+                <div class="list-collections__item-info  text-container">
+                    <div class="ap-imagewithtext__text-wrapper caption_testimonial" reveal="">
+                        {{ section.settings.caption }}
+                      </div>
+                    <p class="heading h{{ section.settings.heading_size_range }} testimonial_heading" reveal="">
+                    {% if section.settings.heading_1 != blank %}
+                      {{- section.settings.heading_1 -}}
+                    </p>
+                    {% endif %}
+                    
+                  
+                  <div class="ap-imagewithtext__text-wrapper" reveal="">
+                    {{ section.settings.text }}
+                  </div>
+                  <div class="box_bottom">
+                    <div class="icon-box-wrapper">
+                      {% render 'icons', svg_icon: section.settings.svg_icon %}
+                      <span class="icon-box-content">{{ section.settings.box_content }}</span>
+                    </div>
+                    {% if section.settings.button != blank %}
+                    <span class="button btn-base-2 btn_altogether" reveal="">{{ section.settings.button }}</span>
+                    {% endif %}
+                  </div>
+                  
+                </div>
+              </a>
+            </ap-collectionlist>
+          </div>
+      </div>
+    </div>
+    <style>
+      ap-collectionlist.testimonial-collection.ap-object-loaded {
+    display: none;
+}
+.testimonial_container-1 {
+    display: grid !important;
+    width: 90%;
+    background: none;
+    padding: 20px 40px 0px 0px;
+}
+    span.stars {
+  color: #f5ab02;
+  letter-spacing: 5px;
+}
+      .ap-listtestimonial {
+    padding-bottom: 2rem;
+    margin-bottom: 40px;
+        padding-top: 0;
+}
+    </style>

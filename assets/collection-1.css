@@ -1,0 +1,25 @@
+.collection-1 .vertical-breather {
+  padding: 0;
+}
+.shopify-section--collection-1 {
+  margin: 0;
+}
+p.heading.h3 {
+  text-transform: uppercase;
+  font-size: 40px;
+  line-height: 1;
+  letter-spacing: 0;
+}
+@media (max-width: 991px) {
+  p.heading.h3 {
+    font-size: 28px;
+  }
+}
+@media (max-width: 767px) {
+  .list-collections--collage .list-collections__item-list {
+    flex-wrap: wrap;
+  }
+  .list-collections__item {
+    width: 100%;
+  }
+}

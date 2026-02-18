@@ -1,0 +1,21 @@
+.ap-productlist-section {
+  overflow: hidden;
+  margin: 0;
+}
+[dir="ltr"] .ap-productlist--center .ap-productlist__inner {
+  gap: 0;
+}
+.product-item {
+  padding: 0;
+}
+.ap-productlist__inner--scroller {
+  margin: 0;
+}
+@media (max-width: 576px) {
+  .ap-productlist__inner--scroller {
+    grid-auto-columns: 100vw;
+  }
+}
+
+
+  

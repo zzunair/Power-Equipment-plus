@@ -1,0 +1,25 @@
+h2.heading.heading--large {
+  font-size: 200px;
+  width: max-content;
+  line-height: 180px;
+  text-transform: uppercase;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.rich-text .content-box {
+  width: 100%;
+  position: relative;
+  min-height: 180px;
+  overflow: hidden;
+}
+.section-rich-text {
+  margin: 0;
+}
+
+.rich-text__buttons .button:hover {
+  background: black!important;
+}
+section#shopify-section-template--16371738771542__5b45737a-b1c0-4d55-8a6c-91d4d2ad6ddf {
+    background: url('https://cdn.shopify.com/s/files/1/0612/8540/0662/files/download_3fb828c9-e51f-4911-9594-dc0b0738ec61.webp?v=1726749662');
+}

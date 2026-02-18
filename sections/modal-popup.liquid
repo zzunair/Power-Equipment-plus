@@ -1,0 +1,74 @@
+<div class="modal">
+  <div class="modal-overlay"></div>
+  <div class="modal-content">
+    <button class="modal-close">&times;</button>
+    <h2>{{ section.settings.title }}</h2>
+    {{ section.settings.content }}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Modal Popup",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Modal Title"
+    },
+    {
+      "type": "richtext",
+      "id": "content",
+      "label": "Modal Content"
+    }
+  ]
+}
+{% endschema %}
+
+<style>
+  .modal {
+  display: none;
+  position: fixed;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0,0,0,0.5);
+}
+
+.modal-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  max-width: 80%;
+  max-height: 80%;
+  background-color: white;
+  padding: 20px;
+  border-radius: 5px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+
+.modal-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+</style>
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    const modal = document.querySelector('.modal');
+    const overlay = document.querySelector('.modal-overlay');
+    const closeModal = document.querySelector('.modal-close');
+
+    if (modal) {
+      modal.style.display = 'block'; // Remove this line if you want it hidden initially
+      overlay.addEventListener('click', () => modal.style.display = 'none');
+      closeModal.addEventListener('click', () => modal.style.display = 'none');
+    }
+  });
+</script>

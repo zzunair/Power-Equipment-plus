@@ -1,0 +1,959 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "current": {
+    "color_primary": "#f4791f",
+    "color_primary_hover": "#f4791f",
+    "primary_btn_bg": "#f4791f",
+    "secondary_btn_bg": "#f4791f",
+    "product_on_price": "#eb3030",
+    "product_on_sale": "#000000",
+    "product_custom_label_bg": "#405DE6",
+    "product_custom_label_bg_2": "#f4791f",
+    "root_primary_btn_bg": "#f4791f",
+    "base_font_size": 16,
+    "heading_h1_font_size": 50,
+    "heading_h2_font_size": 36,
+    "heading_h3_font_size": 32,
+    "heading_h4_font_size": 16,
+    "heading_h5_font_size": 18,
+    "heading_h6_font_size": 18,
+    "type_header_font": "assistant_n4",
+    "heading_scale": 100,
+    "type_body_font": "assistant_n4",
+    "body_scale": 100,
+    "text_font_family": "Heebo",
+    "font_body_google_link": "https://fonts.googleapis.com/css2?family=Heebo:wght@100;200;300;400;500;600;700;800;900&display=swap",
+    "enable_font_header_other": true,
+    "name_header_font_custom": "Foundry",
+    "font_header_custom": "https://cdn.shopify.com/s/files/1/0747/7434/8096/files/Fort-Foundry-Rift-Bold.woff?v=1684124320",
+    "font_header_custom_2": "https://cdn.shopify.com/s/files/1/0747/7434/8096/files/Fort-Foundry-Rift-Bold.woff2?v=1684124325",
+    "enable_font_special": true,
+    "name_font_custom_special": "Italic",
+    "link_font_custome_special": "https://cdn.shopify.com/s/files/1/0747/7434/8096/files/Fort-Foundry-Rift-Italic.woff?v=1684306587",
+    "link_font_custome_special_2": "https://cdn.shopify.com/s/files/1/0747/7434/8096/files/Fort-Foundry-Rift-Italic.woff2?v=1684306587",
+    "page_width": 1600,
+    "spacing_sections": 0,
+    "spacing_grid_horizontal": 8,
+    "spacing_grid_vertical": 8,
+    "buttons_border_thickness": 1,
+    "buttons_border_opacity": 100,
+    "buttons_radius": 0,
+    "buttons_shadow_opacity": 0,
+    "buttons_shadow_horizontal_offset": 0,
+    "buttons_shadow_vertical_offset": 4,
+    "buttons_shadow_blur": 5,
+    "variant_pills_border_thickness": 1,
+    "variant_pills_border_opacity": 55,
+    "variant_pills_radius": 40,
+    "variant_pills_shadow_opacity": 0,
+    "variant_pills_shadow_horizontal_offset": 0,
+    "variant_pills_shadow_vertical_offset": 4,
+    "variant_pills_shadow_blur": 5,
+    "inputs_border_thickness": 1,
+    "inputs_border_opacity": 55,
+    "inputs_radius": 0,
+    "inputs_shadow_opacity": 0,
+    "inputs_shadow_horizontal_offset": 0,
+    "inputs_shadow_vertical_offset": 4,
+    "inputs_shadow_blur": 5,
+    "variants_color": true,
+    "size_img": "1",
+    "card_image_padding": 0,
+    "card_text_alignment": "left",
+    "card_color_scheme": "background-2",
+    "collection_card_style": "standard",
+    "collection_card_image_padding": 0,
+    "collection_card_text_alignment": "left",
+    "collection_card_color_scheme": "background-2",
+    "collection_card_border_thickness": 0,
+    "collection_card_border_opacity": 10,
+    "collection_card_corner_radius": 0,
+    "collection_card_shadow_opacity": 0,
+    "collection_card_shadow_horizontal_offset": 0,
+    "collection_card_shadow_vertical_offset": 4,
+    "collection_card_shadow_blur": 5,
+    "filter_color_enable": true,
+    "filter_color_1": "Art",
+    "color_1": "rgba(0,0,0,0)",
+    "filter_color_2": "Black",
+    "color_2": "#000000",
+    "filter_color_3": "Blue",
+    "color_3": "#2a67de",
+    "filter_color_4": "White",
+    "color_4": "#FFFFFF",
+    "filter_color_5": "Red",
+    "color_5": "#DE2A2A",
+    "filter_color_6": "Blue Dark",
+    "color_6": "#002cfb",
+    "filter_color_7": "Green",
+    "color_7": "#2E9E7B",
+    "filter_color_8": "Pink",
+    "color_8": "#ea10f4",
+    "filter_color_9": "White",
+    "color_9": "#FFFFFF",
+    "filter_color_10": "Yellow",
+    "color_10": "#ecf210",
+    "filter_color_11": "Orange",
+    "color_11": "#ffa500",
+    "filter_color_12": "Silver",
+    "color_12": "#c0c0c0",
+    "filter_color_13": "Dark Blue",
+    "color_13": "#163470",
+    "filter_color_14": "Grayish green",
+    "color_14": "#7f8d6a",
+    "filter_color_15": "Silver",
+    "color_15": "#c0c0c0",
+    "blog_card_style": "standard",
+    "blog_card_image_padding": 0,
+    "blog_card_text_alignment": "left",
+    "blog_card_color_scheme": "background-2",
+    "blog_card_border_thickness": 0,
+    "blog_card_border_opacity": 10,
+    "blog_card_corner_radius": 0,
+    "blog_card_shadow_opacity": 0,
+    "blog_card_shadow_horizontal_offset": 0,
+    "blog_card_shadow_vertical_offset": 4,
+    "blog_card_shadow_blur": 5,
+    "container_max_width": "1460",
+    "container_gutter": 80,
+    "vertical_beather": 0,
+    "text_boxes_border_thickness": 0,
+    "text_boxes_border_opacity": 10,
+    "text_boxes_radius": 0,
+    "text_boxes_shadow_opacity": 0,
+    "text_boxes_shadow_horizontal_offset": 0,
+    "text_boxes_shadow_vertical_offset": 4,
+    "text_boxes_shadow_blur": 5,
+    "media_border_thickness": 1,
+    "media_border_opacity": 5,
+    "media_radius": 0,
+    "media_shadow_opacity": 0,
+    "media_shadow_horizontal_offset": 0,
+    "media_shadow_vertical_offset": 4,
+    "media_shadow_blur": 5,
+    "popup_border_thickness": 1,
+    "popup_border_opacity": 10,
+    "popup_corner_radius": 0,
+    "popup_shadow_opacity": 0,
+    "popup_shadow_horizontal_offset": 0,
+    "popup_shadow_vertical_offset": 4,
+    "popup_shadow_blur": 5,
+    "drawer_border_thickness": 1,
+    "drawer_border_opacity": 10,
+    "drawer_shadow_opacity": 0,
+    "drawer_shadow_horizontal_offset": 0,
+    "drawer_shadow_vertical_offset": 4,
+    "drawer_shadow_blur": 5,
+    "badge_position": "bottom left",
+    "badge_corner_radius": 40,
+    "sale_badge_color_scheme": "accent-2",
+    "sold_out_badge_color_scheme": "inverse",
+    "accent_icons": "text",
+    "social_twitter_link": "",
+    "social_facebook_link": "https://www.facebook.com/powerequipplus",
+    "social_pinterest_link": "#",
+    "social_instagram_link": "https://www.instagram.com/powerequipmentplus/?hl=en",
+    "social_tiktok_link": "",
+    "social_tumblr_link": "",
+    "social_snapchat_link": "",
+    "social_youtube_link": "",
+    "social_vimeo_link": "",
+    "currency_code_enabled": true,
+    "cart_type": "page",
+    "show_vendor": false,
+    "show_gift_card": false,
+    "cart_drawer_collection": "",
+    "free_shipping_free_label": "",
+    "free_shipping_label": "",
+    "logo_width": 90,
+    "colors_solid_button_labels": "#ffffff",
+    "colors_accent_1": "#121212",
+    "gradient_accent_1": "",
+    "colors_accent_2": "#334fb4",
+    "gradient_accent_2": "",
+    "colors_text": "#121212",
+    "colors_outline_button_labels": "#121212",
+    "colors_background_1": "#ffffff",
+    "gradient_background_1": "",
+    "colors_background_2": "#f3f3f3",
+    "gradient_background_2": "",
+    "card_style": "standard",
+    "card_border_thickness": 0,
+    "card_border_opacity": 10,
+    "card_corner_radius": 0,
+    "card_shadow_opacity": 0,
+    "card_shadow_horizontal_offset": 0,
+    "card_shadow_vertical_offset": 4,
+    "card_shadow_blur": 5,
+    "brand_headline": "",
+    "brand_description": "<p></p>",
+    "brand_image_width": 100,
+    "predictive_search_enabled": true,
+    "predictive_search_show_vendor": false,
+    "predictive_search_show_price": false,
+    "show_cart_note": false,
+    "sections": {
+      "main-password-header": {
+        "type": "main-password-header",
+        "settings": {
+          "color_scheme": "background-1"
+        }
+      },
+      "main-password-footer": {
+        "type": "main-password-footer",
+        "settings": {
+          "color_scheme": "background-1"
+        }
+      },
+      "announcement-bar": {
+        "type": "announcement-bar",
+        "blocks": {
+          "announcement_H3P4Kx": {
+            "type": "announcement",
+            "settings": {
+              "icon_1": "location",
+              "info_1": "East Hampton, NY",
+              "link_info1": "shopify://pages/contact-us",
+              "icon_2": "location",
+              "info_2": "Southampton, NY",
+              "link_info2": "shopify://pages/contact-us",
+              "icon_3": "location",
+              "info_3": "Mattituck, NY",
+              "link_info3": "shopify://pages/contact-us",
+              "icon_4": "location",
+              "info_4": "East Meadow, NY",
+              "link_info4": "shopify://pages/contact-us",
+              "icon_5": "location",
+              "info_5": "Bay Shore, NY",
+              "link_info5": "shopify://pages/contact-us",
+              "icon_6": "location",
+              "info_6": "Riverhead, NY",
+              "link_info6": "shopify://pages/contact-us"
+            }
+          }
+        },
+        "block_order": [
+          "announcement_H3P4Kx"
+        ],
+        "custom_css": [
+          ".announcement-row {display: flex; /* align-items: center; */ justify-content: center;}",
+          "@media (min-width: 1190px) and (max-width: 4000px) {.group-contact {display: grid; grid-template-columns: repeat(6, 1fr) !important; }}"
+        ],
+        "settings": {
+          "fullwidth": true,
+          "show_annoucenment": true,
+          "enable_sticky": false,
+          "show_btn": false,
+          "enable_localization": false,
+          "country_code": "",
+          "content_sign": "",
+          "heading_color": "#404040",
+          "text_color": "#ffffff",
+          "button_background": "#f4791f",
+          "button_text_color": "#ffffff",
+          "background": "#000000",
+          "z_index": "",
+          "top": "10"
+        }
+      },
+      "header": {
+        "type": "header",
+        "blocks": {
+          "1414ca8f-7186-42c0-8de2-dcf4e61a72e2": {
+            "type": "child_menu",
+            "settings": {
+              "parent_menu": "",
+              "parent_megamenu": "main-menu",
+              "heading": "",
+              "heading_size": "heading--small",
+              "menu": "",
+              "is_custom_width": true,
+              "custom_width": "260"
+            }
+          },
+          "7e923ef8-475e-4564-ad60-5dc75641eeee": {
+            "type": "child_menu",
+            "settings": {
+              "parent_menu": "Shop",
+              "parent_megamenu": "main-menu",
+              "heading": "",
+              "heading_size": "heading--small",
+              "menu": "",
+              "is_custom_width": true,
+              "custom_width": "285"
+            }
+          },
+          "2b0d80a9-2210-4df9-86f3-2c6b437500d5": {
+            "type": "child_collection",
+            "settings": {
+              "parent_menu": "Accessories",
+              "parent_megamenu": "main-menu",
+              "collection-title1": "Bike in stock",
+              "collection": "accessories",
+              "collection-title2": "Bike archive",
+              "collection2": "",
+              "collection-title3": "new arrivals",
+              "collection3": "",
+              "button_label": "Shop by model",
+              "link": "",
+              "button_background": "#ffffff",
+              "button_text_color": "#2e9e7b",
+              "is_custom_width": false,
+              "custom_width": ""
+            }
+          },
+          "6381b56d-5b9c-4545-aac1-e84984b2d4e3": {
+            "type": "child_menu",
+            "settings": {
+              "parent_menu": "Accessories",
+              "parent_megamenu": "main-menu",
+              "heading": "Baskets",
+              "heading_size": "heading--small",
+              "menu": "",
+              "is_custom_width": false,
+              "custom_width": ""
+            }
+          },
+          "21d55d69-3b06-4cc6-a8b8-ac47fa2b5d81": {
+            "type": "child_menu",
+            "settings": {
+              "parent_menu": "Accessories",
+              "parent_megamenu": "main-menu",
+              "heading": "Bike Bags",
+              "heading_size": "heading--small",
+              "menu": "",
+              "is_custom_width": false,
+              "custom_width": ""
+            }
+          },
+          "68bab0f7-cf37-4d6f-ab5f-de126d96d662": {
+            "type": "child_menu",
+            "settings": {
+              "parent_menu": "Accessories",
+              "parent_megamenu": "main-menu",
+              "heading": "Electronics",
+              "heading_size": "heading--small",
+              "menu": "",
+              "is_custom_width": false,
+              "custom_width": ""
+            }
+          },
+          "d967cc0c-5d3c-40fa-9118-6322172d57e4": {
+            "type": "image_block",
+            "settings": {
+              "parent_menu": "Accessories",
+              "parent_megamenu": "main-menu",
+              "caption": "THE TOP",
+              "color_caption": "#ffffff",
+              "heading_size": "heading--xxsmall",
+              "heading": "ACCESSORIES <i>FOR</i> SALE",
+              "color_heading": "#ffffff",
+              "heading_position": "center",
+              "heading_size_range": 3,
+              "description": "discover more",
+              "link": "",
+              "button_background": "#f3ff34",
+              "button_text_color": "#ffffff"
+            }
+          },
+          "e4d13bbb-158a-4880-9102-f7273e685a4a": {
+            "type": "child_menu",
+            "settings": {
+              "parent_menu": "Pages",
+              "parent_megamenu": "main-menu",
+              "heading": "PAGE SERVICES",
+              "heading_size": "heading--small",
+              "menu": "",
+              "is_custom_width": false,
+              "custom_width": ""
+            }
+          },
+          "1caeec91-36e8-4663-bb8c-802c6a2d0522": {
+            "type": "child_menu",
+            "settings": {
+              "parent_menu": "Pages",
+              "parent_megamenu": "main-menu",
+              "heading": "PAGE",
+              "heading_size": "heading--small",
+              "menu": "",
+              "is_custom_width": false,
+              "custom_width": ""
+            }
+          },
+          "8893418e-d273-4f08-b621-158d1f20736a": {
+            "type": "child_menu",
+            "settings": {
+              "parent_menu": "Pages",
+              "parent_megamenu": "main-menu",
+              "heading": "COLECTION LAYOUT",
+              "heading_size": "heading--small",
+              "menu": "",
+              "is_custom_width": false,
+              "custom_width": ""
+            }
+          },
+          "e4f9bd28-a89b-4ece-934a-01a8c42a8519": {
+            "type": "image_block",
+            "settings": {
+              "parent_menu": "Pages",
+              "parent_megamenu": "main-menu",
+              "caption": "",
+              "color_caption": "#000000",
+              "heading_size": "heading--xxsmall",
+              "heading": "",
+              "color_heading": "#000000",
+              "heading_position": "center",
+              "heading_size_range": 3,
+              "description": "",
+              "link": "",
+              "button_background": "#f3ff34",
+              "button_text_color": "#000000"
+            }
+          },
+          "84906f99-557b-49f6-8f09-a3467206c85a": {
+            "type": "image_block",
+            "settings": {
+              "parent_menu": "Pages",
+              "parent_megamenu": "main-menu",
+              "caption": "",
+              "color_caption": "#000000",
+              "heading_size": "heading--xxsmall",
+              "heading": "",
+              "color_heading": "#000000",
+              "heading_position": "center",
+              "heading_size_range": 3,
+              "description": "",
+              "link": "",
+              "button_background": "#f3ff34",
+              "button_text_color": "#000000"
+            }
+          }
+        },
+        "block_order": [
+          "1414ca8f-7186-42c0-8de2-dcf4e61a72e2",
+          "7e923ef8-475e-4564-ad60-5dc75641eeee",
+          "2b0d80a9-2210-4df9-86f3-2c6b437500d5",
+          "6381b56d-5b9c-4545-aac1-e84984b2d4e3",
+          "21d55d69-3b06-4cc6-a8b8-ac47fa2b5d81",
+          "68bab0f7-cf37-4d6f-ab5f-de126d96d662",
+          "d967cc0c-5d3c-40fa-9118-6322172d57e4",
+          "e4d13bbb-158a-4880-9102-f7273e685a4a",
+          "1caeec91-36e8-4663-bb8c-802c6a2d0522",
+          "8893418e-d273-4f08-b621-158d1f20736a",
+          "e4f9bd28-a89b-4ece-934a-01a8c42a8519",
+          "84906f99-557b-49f6-8f09-a3467206c85a"
+        ],
+        "custom_css": [
+          ".menu_bar {background: url(https://cdn.shopify.com/s/files/1/0612/8540/0662/files/download_3fb828c9-e51f-4911-9594-dc0b0738ec61.webp?v=1726749662);}",
+          ".search_bar {border: 1px solid #ebebeb; background-color: #ebebeb;}",
+          "@media screen and (min-width: 741px) {.header__logo-image {margin: 10px 0px; }}",
+          ".header__linklist-link span {font-style: normal; letter-spacing: normal; font-size: 24px;}",
+          "a.contact_withtext:nth-child(4) {margin-left: -25px;}",
+          ".announcement_bar {display: none !important;}"
+        ],
+        "settings": {
+          "header_type": "header-2",
+          "sticky_header": true,
+          "enable_vetical": false,
+          "transparent_header": false,
+          "loading_bar_background": "#ffffff",
+          "header_background": "#ffffff",
+          "bg_header_bottom": "#282828",
+          "header_text_color": "#000000",
+          "color_menu": "#000000",
+          "color_menu_hover": "#f4791f",
+          "header_border_color": "#282828",
+          "reduce_header_padding": "",
+          "logo": "shopify://shop_images/logo_6.png",
+          "logo_width": 250,
+          "menu": "main-menu",
+          "enable_search": true,
+          "enable_search_box": true,
+          "search_placeholder": "",
+          "enable_login": true,
+          "enable_login_icon": true,
+          "background_announcement": "#000000",
+          "color_announcement": "#ffffff",
+          "icon_1": "none",
+          "info_1": "",
+          "link_info1": "",
+          "icon_2": "none",
+          "info_2": "",
+          "link_info2": "shopify://pages/contact-power-equipment-plus",
+          "icon_3": "none",
+          "info_3": "",
+          "link_info3": "shopify://pages/contact-power-equipment-plus",
+          "icon_4": "none",
+          "info_4": "",
+          "link_info4": "shopify://pages/contact-power-equipment-plus"
+        }
+      },
+      "footer": {
+        "type": "footer",
+        "blocks": {
+          "footer-0": {
+            "type": "footer_item",
+            "settings": {
+              "bottom_logo_width": 125,
+              "heading": "quick links",
+              "heading_size": "heading--xsmall",
+              "menu": "footer",
+              "content": "",
+              "content_2": "",
+              "content_3": "",
+              "heading_icon": "",
+              "social_heading": "",
+              "social_facebook": "",
+              "social_instagram": "",
+              "social_pinterest": "",
+              "social_youtube": "",
+              "social_linkedin": ""
+            }
+          },
+          "footer_item_dd7Qb8": {
+            "type": "footer_item",
+            "settings": {
+              "bottom_logo_width": 125,
+              "heading": "East Hampton, NY",
+              "heading_size": "heading--xsmall",
+              "menu": "",
+              "content": "",
+              "content_2": "<p>201 Springs Fireplace Rd <br/>East Hampton, NY 11937<br/><br/>(631) 324-9394</p>",
+              "content_3": "<p><a href=\"https://www.google.com/maps/dir//power+equipment+plus+east+hampton/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89e8bacf77538af7:0x9d38c460aac0eb02?sa=X&ved=1t:3061&ictx=111\" target=\"_blank\" title=\"https://www.google.com/maps/dir//power+equipment+plus+east+hampton/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89e8bacf77538af7:0x9d38c460aac0eb02?sa=X&ved=1t:3061&ictx=111\">Driving Directions</a></p>",
+              "heading_icon": "Heading",
+              "social_heading": "",
+              "social_facebook": "",
+              "social_instagram": "",
+              "social_pinterest": "",
+              "social_youtube": "",
+              "social_linkedin": ""
+            }
+          },
+          "footer-3": {
+            "type": "footer_item",
+            "settings": {
+              "bottom_logo_width": 125,
+              "heading": "Southampton, NY",
+              "heading_size": "heading--xsmall",
+              "menu": "",
+              "content": "",
+              "content_2": "<p>200 David Whites Ln <br/>Southampton, NY 11968<br/><br/>(631) 283-4500</p>",
+              "content_3": "<p><a href=\"https://www.google.com/maps/dir//power+equipment+plus+southampton/@33.7234477,-88.1420193,5z/data=!3m1!4b1!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89e894e31c8d5abf:0x5f83c00d7b13589f?entry=ttu&g_ep=EgoyMDI0MTEyNC4xIKXMDSoASAFQAw%3D%3D\" target=\"_blank\" title=\"https://www.google.com/maps/dir//power+equipment+plus+southampton/@33.7234477,-88.1420193,5z/data=!3m1!4b1!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89e894e31c8d5abf:0x5f83c00d7b13589f?entry=ttu&g_ep=EgoyMDI0MTEyNC4xIKXMDSoASAFQAw%3D%3D\">Driving Directions</a></p>",
+              "heading_icon": "Heading",
+              "social_heading": "",
+              "social_facebook": "",
+              "social_instagram": "",
+              "social_pinterest": "",
+              "social_youtube": "",
+              "social_linkedin": ""
+            }
+          },
+          "footer-2": {
+            "type": "footer_item",
+            "settings": {
+              "bottom_logo_width": 125,
+              "heading": "Mattituck, NY",
+              "heading_size": "heading--xsmall",
+              "menu": "",
+              "content": "",
+              "content_2": "<p>825 Pacific St <br/>Mattituck, NY 11952<br/><br/>(631) 298-4066</p>",
+              "content_3": "<p><a href=\"https://www.google.com/maps/dir/27.4825216,-82.6671104/power+equipment+plus+mattituck/@33.7814332,-88.2733541,1791117m/data=!3m2!1e3!4b1!4m9!4m8!1m1!4e1!1m5!1m1!1s0x89e88f4a7b189de7:0x25ee2f37c07fb0e1!2m2!1d-72.5371523!2d40.9898237?entry=ttu&g_ep=EgoyMDI0MTEyNC4xIKXMDSoASAFQAw%3D%3D\" target=\"_blank\" title=\"https://www.google.com/maps/dir/27.4825216,-82.6671104/power+equipment+plus+mattituck/@33.7814332,-88.2733541,1791117m/data=!3m2!1e3!4b1!4m9!4m8!1m1!4e1!1m5!1m1!1s0x89e88f4a7b189de7:0x25ee2f37c07fb0e1!2m2!1d-72.5371523!2d40.9898237?entry=ttu&g_ep=EgoyMDI0MTEyNC4xIKXMDSoASAFQAw%3D%3D\">Driving Directions</a></p>",
+              "heading_icon": "Heading",
+              "social_heading": "",
+              "social_facebook": "",
+              "social_instagram": "",
+              "social_pinterest": "",
+              "social_youtube": "",
+              "social_linkedin": ""
+            }
+          },
+          "footer-1": {
+            "type": "footer_item",
+            "settings": {
+              "bottom_logo_width": 125,
+              "heading": "East Meadow, NY",
+              "heading_size": "heading--xsmall",
+              "menu": "",
+              "content": "",
+              "content_2": "<p>1606 Front St East <br/>Meadow, NY 11554<br/><br/>(516) 505-3000</p>",
+              "content_3": "<p><a href=\"https://www.google.com/maps/dir/27.4825216,-82.6671104/power+equipment+plus+east+meadow/@33.644778,-88.7862413,1793969m/data=!3m2!1e3!4b1!4m9!4m8!1m1!4e1!1m5!1m1!1s0x89c27dc2b1264331:0x58e043107ae1063!2m2!1d-73.571746!2d40.7147914?entry=ttu&g_ep=EgoyMDI0MTEyNC4xIKXMDSoASAFQAw%3D%3D\" target=\"_blank\" title=\"https://www.google.com/maps/dir/27.4825216,-82.6671104/power+equipment+plus+east+meadow/@33.644778,-88.7862413,1793969m/data=!3m2!1e3!4b1!4m9!4m8!1m1!4e1!1m5!1m1!1s0x89c27dc2b1264331:0x58e043107ae1063!2m2!1d-73.571746!2d40.7147914?entry=ttu&g_ep=EgoyMDI0MTEyNC4xIKXMDSoASAFQAw%3D%3D\">Driving Directions</a></p>",
+              "heading_icon": "Heading",
+              "social_heading": "",
+              "social_facebook": "",
+              "social_instagram": "",
+              "social_pinterest": "",
+              "social_youtube": "",
+              "social_linkedin": ""
+            }
+          },
+          "footer_item_7exN3K": {
+            "type": "footer_item",
+            "settings": {
+              "bottom_logo_width": 125,
+              "heading": "Bay Shore, NY",
+              "heading_size": "heading--xsmall",
+              "menu": "",
+              "content": "",
+              "content_2": "<p>1913 Union Blvd, <br/>Bay Shore, NY 11706<br/><br/>(631) 666-0643</p>",
+              "content_3": "<p><a href=\"https://www.google.com/maps/dir//bay+shore+mower/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89e8325863ed456f:0xcbb5fce2e2bbfbb9?sa=X&ved=1t:3061&ictx=111\" target=\"_blank\" title=\"https://www.google.com/maps/dir//bay+shore+mower/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89e8325863ed456f:0xcbb5fce2e2bbfbb9?sa=X&ved=1t:3061&ictx=111\">Driving Directions</a></p>",
+              "heading_icon": "Heading",
+              "social_heading": "",
+              "social_facebook": "",
+              "social_instagram": "",
+              "social_pinterest": "",
+              "social_youtube": "",
+              "social_linkedin": ""
+            }
+          },
+          "footer_item_XdmL6B": {
+            "type": "footer_item",
+            "settings": {
+              "bottom_logo_width": 125,
+              "heading": "Riverhead, NY",
+              "heading_size": "heading--xsmall",
+              "menu": "",
+              "content": "",
+              "content_2": "<p>680 Elton Street <br/>Riverhead, NY 11901<br/><br/>631-784-3745</p>",
+              "content_3": "<p><a href=\"https://www.google.com/search?q=680+Elton+Street+Riverhead%2C+NY+11901&rlz=1C1CHBF_enPK1125PK1125&oq=680+Elton+Street+Riverhead%2C+NY+11901&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIHCAEQABiABDIKCAIQABiABBiiBDIHCAMQABjvBTIHCAQQABjvBTIKCAUQABiABBiiBDIHCAYQABjvBdIBBzg0NWowajeoAgiwAgE&sourceid=chrome&ie=UTF-8\" target=\"_blank\" title=\"https://www.google.com/search?q=680+Elton+Street+Riverhead%2C+NY+11901&rlz=1C1CHBF_enPK1125PK1125&oq=680+Elton+Street+Riverhead%2C+NY+11901&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIHCAEQABiABDIKCAIQABiABBiiBDIHCAMQABjvBTIHCAQQABjvBTIKCAUQABiABBiiBDIHCAYQABjvBdIBBzg0NWowajeoAgiwAgE&sourceid=chrome&ie=UTF-8\">Driving Directions</a></p>",
+              "heading_icon": "Heading",
+              "social_heading": "",
+              "social_facebook": "",
+              "social_instagram": "",
+              "social_pinterest": "",
+              "social_youtube": "",
+              "social_linkedin": ""
+            }
+          }
+        },
+        "block_order": [
+          "footer-0",
+          "footer_item_dd7Qb8",
+          "footer-3",
+          "footer-2",
+          "footer-1",
+          "footer_item_7exN3K",
+          "footer_item_XdmL6B"
+        ],
+        "custom_css": [
+          ".footer__item-list {padding: 0px 90px; gap: 0; display: flex; flex-wrap: nowrap; height: 100%; flex-direction: row;}",
+          ".social-media__link {color: #f4791f; padding: 20px;}",
+          "@media only screen and (max-width: 767px) {/* Add your mobile-specific styles here */ .footer__item-list {flex-wrap: wrap; padding: 0px 30px; } .footer__item .footer__item-title {width: unset; }}",
+          ".footer__item-content.content-2 p {font-size: 22px;}",
+          ".footer__item.footer__item--image.footer-item__6 {width: 16%; padding: 60px 20px;}",
+          "ul.linklist.list--unstyled {margin-top: 25px;}"
+        ],
+        "settings": {
+          "fullwidth": true,
+          "background": "#202020",
+          "heading_color": "#ffffff",
+          "text_color": "#939393",
+          "text_link": "#9e9e9e",
+          "border_color": "#ebebeb"
+        }
+      },
+      "text-with-icon": {
+        "type": "text-with-icon",
+        "settings": {
+          "fullwidth": false,
+          "section_background": "#f5a44a",
+          "heading": "Testimonial",
+          "heading_color": "#282828",
+          "heading_size_range": 2,
+          "description": "",
+          "title_color": "#ffffff",
+          "text_color": "#282828",
+          "prev_next_button_background": "#ffffff",
+          "prev_next_button_color": "#282828"
+        }
+      },
+      "copyright": {
+        "type": "copyright",
+        "blocks": {
+          "7ed5a9ea-6ee5-4ca7-8447-628531319661": {
+            "type": "copyright-text",
+            "settings": {
+              "label": "<p>Copyright © 2025 <a href=\"https://power-equipment-plus-1.myshopify.com/\" title=\"https://power-equipment-plus-1.myshopify.com/\"><strong>Power Equipment Plus</strong></a>. All rights reserved</p>",
+              "content": ""
+            }
+          },
+          "menu_L8PKiA": {
+            "type": "menu",
+            "disabled": true,
+            "settings": {
+              "label": "Quick links",
+              "menu": "footer"
+            }
+          },
+          "social_HqpQxA": {
+            "type": "social",
+            "settings": {
+              "label": "",
+              "social_facebook": "https://www.facebook.com/powerequipplus",
+              "social_instagram": "https://www.instagram.com/powerequipmentplus/",
+              "social_pinterest": "",
+              "social_youtube": "",
+              "social_linkedin": ""
+            }
+          }
+        },
+        "block_order": [
+          "7ed5a9ea-6ee5-4ca7-8447-628531319661",
+          "menu_L8PKiA",
+          "social_HqpQxA"
+        ],
+        "custom_css": [
+          ".copyright {background: #f4791f;}",
+          ".copyright-item-content a {background: #202020; padding: 15px 10px; color: #f4791f; font-size: 16px;}",
+          ".social-media {justify-content: flex-end; gap: 10px;}",
+          "@media (min-width: 100px) and (max-width: 600px) {/* Your styles here */ .social-media {justify-content: center; } .footer__item:last-child {border-top: 1px solid #f4f4f4; align-items: center; }}"
+        ],
+        "settings": {
+          "fullwidth": true,
+          "background": "#f4791f",
+          "heading_color": "#282828",
+          "text_color": "#282828",
+          "border_color": "#484848",
+          "link_color": "#282828"
+        }
+      },
+      "cookie-bar": {
+        "type": "cookie-bar",
+        "settings": {
+          "heading": "Cookie policy",
+          "heading_size": "heading--xsmall",
+          "content": "I agree to the processing of my data in accordance with the conditions set out in the policy of Privacy."
+        }
+      },
+      "mini-cart": {
+        "type": "mini-cart",
+        "settings": {}
+      },
+      "loadmoreproduct": {
+        "type": "loadmoreproduct",
+        "settings": {}
+      },
+      "popup": {
+        "type": "popup",
+        "settings": {
+          "title": "Join our newletter",
+          "desciption": "This website uses cookies to ensure you get the best experience on our website.",
+          "input": "Your Email...",
+          "button_text": "Subscribe",
+          "time_delay": 5,
+          "bg_input": "#ffffff",
+          "color_title": "",
+          "color_description": ""
+        }
+      },
+      "recently-viewed-products-popup": {
+        "type": "recently-viewed-products-popup",
+        "settings": {
+          "heading": "Recently viewed products",
+          "heading_size": 1,
+          "products_to_show": 10,
+          "columns_desktop": 4,
+          "color_scheme": "background-1",
+          "image_ratio": "adapt",
+          "show_secondary_image": false,
+          "show_vendor": false,
+          "show_rating": false,
+          "columns_mobile": "1",
+          "padding_top": 36,
+          "padding_bottom": 36
+        }
+      },
+      "rich-text": {
+        "type": "rich-text",
+        "settings": {
+          "fullwidth": false,
+          "margin_desktop": "",
+          "margin_tablet": "",
+          "margin_mobile": "",
+          "desktop_content_position": "center",
+          "content_alignment": "center",
+          "color_scheme": "background-1",
+          "full_width": true,
+          "padding_desktop": ""
+        }
+      },
+      "modal-popup": {
+        "type": "modal-popup",
+        "settings": {
+          "title": "hello",
+          "content": "<p>hello world</p>"
+        }
+      }
+    },
+    "content_for_index": [],
+    "blocks": {
+      "13070091535480640111": {
+        "type": "shopify://apps/attrac/blocks/app-embed/b783956d-47a9-4434-91ad-4ec960bd74b0",
+        "disabled": false,
+        "settings": {}
+      }
+    }
+  },
+  "presets": {
+    "Default": {
+      "logo_width": 90,
+      "colors_solid_button_labels": "#ffffff",
+      "colors_accent_1": "#121212",
+      "gradient_accent_1": "",
+      "colors_accent_2": "#334fb4",
+      "gradient_accent_2": "",
+      "colors_text": "#121212",
+      "colors_outline_button_labels": "#121212",
+      "colors_background_1": "#ffffff",
+      "gradient_background_1": "",
+      "colors_background_2": "#f3f3f3",
+      "gradient_background_2": "",
+      "type_header_font": "assistant_n4",
+      "heading_scale": 100,
+      "type_body_font": "assistant_n4",
+      "body_scale": 100,
+      "page_width": 1200,
+      "spacing_sections": 0,
+      "spacing_grid_horizontal": 8,
+      "spacing_grid_vertical": 8,
+      "buttons_border_thickness": 1,
+      "buttons_border_opacity": 100,
+      "buttons_radius": 0,
+      "buttons_shadow_opacity": 0,
+      "buttons_shadow_horizontal_offset": 0,
+      "buttons_shadow_vertical_offset": 4,
+      "buttons_shadow_blur": 5,
+      "variant_pills_border_thickness": 1,
+      "variant_pills_border_opacity": 55,
+      "variant_pills_radius": 40,
+      "variant_pills_shadow_opacity": 0,
+      "variant_pills_shadow_horizontal_offset": 0,
+      "variant_pills_shadow_vertical_offset": 4,
+      "variant_pills_shadow_blur": 5,
+      "inputs_border_thickness": 1,
+      "inputs_border_opacity": 55,
+      "inputs_radius": 0,
+      "inputs_shadow_opacity": 0,
+      "inputs_shadow_horizontal_offset": 0,
+      "inputs_shadow_vertical_offset": 4,
+      "inputs_shadow_blur": 5,
+      "card_style": "standard",
+      "card_image_padding": 0,
+      "card_text_alignment": "left",
+      "card_color_scheme": "background-2",
+      "card_border_thickness": 0,
+      "card_border_opacity": 10,
+      "card_corner_radius": 0,
+      "card_shadow_opacity": 0,
+      "card_shadow_horizontal_offset": 0,
+      "card_shadow_vertical_offset": 4,
+      "card_shadow_blur": 5,
+      "collection_card_style": "standard",
+      "collection_card_image_padding": 0,
+      "collection_card_text_alignment": "left",
+      "collection_card_color_scheme": "background-2",
+      "collection_card_border_thickness": 0,
+      "collection_card_border_opacity": 10,
+      "collection_card_corner_radius": 0,
+      "collection_card_shadow_opacity": 0,
+      "collection_card_shadow_horizontal_offset": 0,
+      "collection_card_shadow_vertical_offset": 4,
+      "collection_card_shadow_blur": 5,
+      "blog_card_style": "standard",
+      "blog_card_image_padding": 0,
+      "blog_card_text_alignment": "left",
+      "blog_card_color_scheme": "background-2",
+      "blog_card_border_thickness": 0,
+      "blog_card_border_opacity": 10,
+      "blog_card_corner_radius": 0,
+      "blog_card_shadow_opacity": 0,
+      "blog_card_shadow_horizontal_offset": 0,
+      "blog_card_shadow_vertical_offset": 4,
+      "blog_card_shadow_blur": 5,
+      "text_boxes_border_thickness": 0,
+      "text_boxes_border_opacity": 10,
+      "text_boxes_radius": 0,
+      "text_boxes_shadow_opacity": 0,
+      "text_boxes_shadow_horizontal_offset": 0,
+      "text_boxes_shadow_vertical_offset": 4,
+      "text_boxes_shadow_blur": 5,
+      "media_border_thickness": 1,
+      "media_border_opacity": 5,
+      "media_radius": 0,
+      "media_shadow_opacity": 0,
+      "media_shadow_horizontal_offset": 0,
+      "media_shadow_vertical_offset": 4,
+      "media_shadow_blur": 5,
+      "popup_border_thickness": 1,
+      "popup_border_opacity": 10,
+      "popup_corner_radius": 0,
+      "popup_shadow_opacity": 0,
+      "popup_shadow_horizontal_offset": 0,
+      "popup_shadow_vertical_offset": 4,
+      "popup_shadow_blur": 5,
+      "drawer_border_thickness": 1,
+      "drawer_border_opacity": 10,
+      "drawer_shadow_opacity": 0,
+      "drawer_shadow_horizontal_offset": 0,
+      "drawer_shadow_vertical_offset": 4,
+      "drawer_shadow_blur": 5,
+      "badge_position": "bottom left",
+      "badge_corner_radius": 40,
+      "sale_badge_color_scheme": "accent-2",
+      "sold_out_badge_color_scheme": "inverse",
+      "accent_icons": "text",
+      "brand_headline": "",
+      "brand_description": "<p></p>",
+      "brand_image_width": 100,
+      "social_twitter_link": "",
+      "social_facebook_link": "",
+      "social_pinterest_link": "",
+      "social_instagram_link": "",
+      "social_tiktok_link": "",
+      "social_tumblr_link": "",
+      "social_snapchat_link": "",
+      "social_youtube_link": "",
+      "social_vimeo_link": "",
+      "predictive_search_enabled": true,
+      "predictive_search_show_vendor": false,
+      "predictive_search_show_price": false,
+      "currency_code_enabled": true,
+      "cart_type": "notification",
+      "show_vendor": false,
+      "show_cart_note": false,
+      "cart_drawer_collection": "",
+      "sections": {
+        "main-password-header": {
+          "type": "main-password-header",
+          "settings": {
+            "color_scheme": "background-1"
+          }
+        },
+        "main-password-footer": {
+          "type": "main-password-footer",
+          "settings": {
+            "color_scheme": "background-1"
+          }
+        }
+      }
+    }
+  },
+  "platform_customizations": {
+    "custom_css": [
+      "@media (max-width: 999px) {[dir=\"ltr\"] .timeline__nav-item {padding-right: 10px; }}",
+      ".footer__item-title.heading.heading--xsmall {margin-bottom: 10px; text-decoration: underline; text-decoration-color: #f4791f; text-decoration-thickness: 4px;}",
+      ".footer__item .linklist__item a {font-size: 22px; letter-spacing: 0.7px; font-weight: 400 !important; font-family: \"Foundry\"; color: white; line-height: 32px;}",
+      "span.heading.heading--small {height: 250px;}",
+      ".timeline__content {box-shadow: none;}",
+      "a.header__icon-wrapper.tap-area {display: none;}",
+      ".product-item__info {display: none;}"
+    ]
+  }
+}

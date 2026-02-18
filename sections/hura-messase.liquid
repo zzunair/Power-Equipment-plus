@@ -1,0 +1,169 @@
+{%- if section.blocks.size > 0 and section.settings.show_marquee_bar -%}
+  <div class="hura-marquee-bar hura-messages">
+   <div class="cus-marquee {%- if section.settings.marquee_stop -%}{{ 'marquee-stop' | prepend: ' ' }}{%- endif -%}">
+      {%- for block in section.blocks -%}
+        <div 
+          class="hura-message cus-content"
+          style="background:{{ block.settings.colorBackground }};color:{{ block.settings.colorText }};"
+        >
+          {{ block.settings.message }}
+        </div>
+      {%- endfor -%}
+          {%- for block in section.blocks -%}
+            <div
+              class="hura-message cus-content"
+              style="background:{{ block.settings.colorBackground }};color:{{ block.settings.colorText }};"
+            >
+              {{ block.settings.message }}
+            </div>
+          {%- endfor -%}
+    </div>
+  </div>
+  <style>
+    {%- for block in section.blocks -%}
+    .outlined {
+        -webkit-text-stroke: 0.5px {{ block.settings.colorText }};
+        color: {{ block.settings.colorBackground }};
+    }
+    .marquee-stop .cus-content {
+        animation: none;
+    }
+    .hura-marquee-bar.hura-messages{
+        background-color: {{ block.settings.colorBackground }};
+    }
+    {%- endfor -%}
+    .hura-marquee-bar.hura-messages{
+        position: relative;
+        overflow: hidden;
+        padding: 0 20px;
+    }
+    .hura-marquee-bar .hura-message{
+      text-align:center;
+      padding:2px 0 2px 0;
+      display: inline-block;
+    }
+    .cus-content span:last-child {
+        padding-right: 20px;
+    }
+    .cus-content {
+        font-size: 18px;
+        line-height: 14px;
+        font-family: var(--hd-font-family);
+        text-transform: uppercase;
+    }
+    .cus-marquee {
+      height: {{ section.settings.height }}px;
+      overflow-x: hidden;
+      display: flex;
+      overflow: hidden;
+      width: 100%;
+    }  
+    .cus-content {
+      white-space: nowrap;
+      height: 100%;
+      display: inline-flex !important;
+        gap: 20px;
+      align-items: center;
+      animation: marquee {{ section.settings.speed }}s linear infinite;
+      {% if section.settings.direction == 'right' %}
+        animation-direction: reverse;
+      {% endif %}
+    }
+    {% if section.settings.pause_on_hover %}
+      .hura-marquee-bar:hover .cus-content {
+        animation-play-state: paused;
+      }
+    {% endif %}
+
+     @keyframes marquee {
+        from {
+          transform: translateX(0%);
+        }
+        to {
+          transform: translateX(-100%);
+        }
+      }
+  </style>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Hura Marquee",
+  "max_blocks": 1,
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "show_marquee_bar",
+      "label": "Show"
+    },
+    {
+      "type": "select",
+      "id": "direction",
+      "options": [
+        {
+          "value": "left",
+          "label": "Right to Left"
+        },
+        {
+          "value": "right",
+          "label": "Left to Right"
+        }
+      ],
+      "default": "right",
+      "label": "Direction"
+    },
+    {
+      "type": "checkbox",
+      "id": "pause_on_hover",
+      "label": "Pause on hover"
+    },
+    {
+      "type": "number",
+      "id": "speed",
+      "label": "Speed",
+      "default": 25
+    },
+    {
+      "type": "number",
+      "id": "height",
+      "label": "Height",
+      "default": 40
+    },
+    {
+      "type": "checkbox",
+      "id": "marquee_stop",
+      "label": "Marquee Stop"
+    }
+],
+"blocks": [
+    {
+      "type": "header",
+      "name": "Message",
+      "settings": [
+          {
+            "id": "message",
+            "type": "liquid",
+            "label": "Message"
+          },
+          {
+            "type": "color",
+            "id": "colorBackground",
+            "label": "Background color",
+            "default": "#ffffff"
+          },
+          {
+            "type": "color",
+            "id": "colorText",
+            "label": "Text color",
+            "default": "#000"
+          }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Hura Marquee"
+    }
+  ]
+}
+{% endschema %}

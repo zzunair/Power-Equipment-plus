@@ -1,0 +1,328 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "custom_liquid_QkaNwf": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "",
+        "color_scheme": "background-1",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28,
+        "padding": "0",
+        "background_color": "#f4791f"
+      }
+    },
+    "rich_text_ktaRBD": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_tHie7h": {
+          "type": "heading",
+          "settings": {
+            "heading": "<h1>Services</h1>",
+            "heading_size": "heading--large"
+          }
+        },
+        "heading_ehaaEh": {
+          "type": "heading",
+          "settings": {
+            "heading": "<p><em><strong>\"We wanted to take the guess-work out of getting your equipment the service it needs to run reliably all season long. No surprises, no bait-and-switch, just the care and attention your machines need at one low price.\"<br/>- Josh Flynn, CEO of Power Equipment Plus</strong></em></p>",
+            "heading_size": "heading--small"
+          }
+        },
+        "text_kFMnGX": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Welcome to new approach to service, brought to you by Power Equipment Plus. Take the guesswork out of your equipment services with our all-inclusive Flat Rate Service offerings. One low price, no surprises charges, no gimmicks, simply great service and peace of mind for the equipment your business counts on.</p>"
+          }
+        },
+        "caption_mHVRxt": {
+          "type": "caption",
+          "settings": {
+            "caption": "First, select your store",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "medium"
+          }
+        }
+      },
+      "block_order": [
+        "heading_tHie7h",
+        "heading_ehaaEh",
+        "text_kFMnGX",
+        "caption_mHVRxt"
+      ],
+      "custom_css": [
+        "h3.heading.h2 {padding-top: 10px; font-size: 60px;}",
+        "@media (min-width: 200px) and (max-width: 500px) {h2.heading.heading--small {display: none; } h3.heading.h2 {padding-top: 10px; font-size: 36px; }}"
+      ],
+      "settings": {
+        "fullwidth": false,
+        "margin_desktop": "70px 50px 0px 50px",
+        "margin_tablet": "",
+        "margin_mobile": "",
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "background-1",
+        "full_width": true,
+        "padding_desktop": ""
+      }
+    },
+    "custom_liquid_7etX4p": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "<div class=\"container\">\n    <select id=\"locationSelect\">\n        <option value=\"\" >-- Select Location --</option>\n        <option  selected=\"selected\"  value=\"https://power-equipment-plus-1.myshopify.com/pages/east-hampton\">Power Equipment Plus - East Hampton</option>\n        <option value=\"https://power-equipment-plus-1.myshopify.com/pages/southampton\">Power Equipment Plus - Southampton</option>\n        <option   value=\"https://power-equipment-plus-1.myshopify.com/pages/mattituck\">Power Equipment Plus - Mattituck</option>\n        <option   value=\"https://power-equipment-plus-1.myshopify.com/pages/east-meadow\">Power Equipment Plus - East Meadow</option>\n        <option  value=\"https://power-equipment-plus-1.myshopify.com/pages/bay-shore\">Power Equipment Plus - Bay Shore</option>\n        \n    </select>\n</div>\n\n<style>\n    select {\n        text-align: center;\n        width: 100%;\n        padding: 20px;\n    }\n</style>\n\n<script>\n    document.getElementById('locationSelect').addEventListener('change', function() {\n        const selectedValue = this.value;\n        if (selectedValue) {\n            window.location.href = selectedValue;\n        }\n    });\n</script>",
+        "color_scheme": "background-1",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "a96ad0d7-b4cd-44b3-aa97-271239936edc": {
+      "type": "timeline",
+      "blocks": {
+        "template--18157989331225__a96ad0d7-b4cd-44b3-aa97-271239936edc-1678680429f4787583-0": {
+          "type": "timeline",
+          "settings": {
+            "image": "shopify://shop_images/342871520_746185390342259_1886105506424534082_n_686dde60-f450-4704-9b0a-08298ab8c139.jpg",
+            "heading": "Handheld/Two-Cycle Flat Rate ServiceService Description",
+            "content": "<ul style=\"list-style-type: disc;\">\n    <li>Replace air filter(s) and fuel filter</li>\n<li>Replace spark plugs</li>\n    <li>Grease head and gearboxes</li>\n    <li>Sharpen blades (if applicable)</li>\n    <li>Sharpen/replace chain (if applicable)</li>\n<li>Replace all belts (if applicable)</li>\n    <li>Refill line spool</li>\n    <li>Change recoil cord</li>\n    <li>Inspect and lube driveshafts</li>\n    <li>Cleaning of machine</li>\n    <li>Full visual inspection for other repairs - will call with an estimate</li>\n</ul>\n\n<p><strong>Note:</strong> price does not include wear parts like belts, blades, filters, spark plugs, etc.</p>\n<p><span class=\"price\">$124.99</span></p>",
+            "year": "Handheld/Two-Cycle Flat Rate Service",
+            "read_more": "Read more",
+            "link": ""
+          }
+        },
+        "template--18157989331225__a96ad0d7-b4cd-44b3-aa97-271239936edc-1678680429f4787583-1": {
+          "type": "timeline",
+          "settings": {
+            "image": "shopify://shop_images/334769897_165622802939476_1283988710578377020_n.jpg",
+            "heading": "Push Mower Basic Service Service Description",
+            "content": "<ul style=\"list-style-type: disc;\">\n    <li>Change engine oil and filter</li>\n    <li>Replace air filter and fuel filter</li>\n    <li>Replace spark plugs</li>\n    <li>Change recoil cord</li>\n    <li>Sharpen/replace blades</li>\n    <li>Full visual inspection for other repairs - will call with an estimate</li>\n</ul>\n\n<p><strong>Note:</strong> price does not include wear parts like belts, blades, filters, spark plugs, etc.</p>\n\n<p><span class=\"price\">$179.99</span></p>",
+            "year": "Push Mower Basic Service",
+            "read_more": "",
+            "link": ""
+          }
+        },
+        "timeline_GwrVXc": {
+          "type": "timeline",
+          "settings": {
+            "image": "shopify://shop_images/334769897_165622802939476_1283988710578377020_n.jpg",
+            "heading": "Push Mower Plus ServiceService Description",
+            "content": "<ul style=\"list-style-type: disc;\">\n    <li>Change engine oil and filter</li>\n    <li>Replace air filter and fuel filter</li>\n    <li>Replace spark plugs</li>\n    <li>Change recoil cord</li>\n    <li>Sharpen/replace blades</li>\n    <li>Replace all worn belts</li>\n    <li>Lube cables and wheels</li>\n    <li>Blow out cooling system</li>\n    <li>Inspect, adjust, and replace cables</li>\n    <li>Full visual inspection for other repairs - will call with an estimate</li>\n</ul>\n\n<p><strong>Note:</strong> price does not include wear parts like belts, blades, filters, spark plugs, etc.</p>\n\n<p><span class=\"price\">$229.99</span></p>",
+            "year": "Push Mower Plus Service",
+            "read_more": "Read more",
+            "link": ""
+          }
+        },
+        "timeline_nqHtgT": {
+          "type": "timeline",
+          "settings": {
+            "image": "shopify://shop_images/342629375_1367088887192565_5761455010798575382_n.jpg",
+            "heading": "Walker Mower Basic ServiceService Description",
+            "content": "<ul style=\"list-style-type: disc;\">\n    <li>Change engine oil and filter</li>\n    <li>Replace air filter and fuel filter</li>\n    <li>Replace spark plugs</li>\n    <li>Grease all fittings</li>\n    <li>Adjust tire pressure</li>\n    <li>Sharpen/replace blades</li>\n    <li>Full visual inspection for other repairs - will call with an estimate</li>\n</ul>\n\n<p><strong>Note:</strong> price does not include wear parts like belts, blades, filters, spark plugs, etc.</p>\n\n<p>\n<span class=\"price\">$349.99</span></p>",
+            "year": "Walker Mower Basic Service",
+            "read_more": "Read more",
+            "link": ""
+          }
+        },
+        "timeline_mtqjDb": {
+          "type": "timeline",
+          "settings": {
+            "image": "shopify://shop_images/342629375_1367088887192565_5761455010798575382_n.jpg",
+            "heading": "Walker Mower Plus ServiceService Description",
+            "content": "<ul style=\"list-style-type: disc;\">\n    <li>Change engine oil and filter</li>\n    <li>Replace air filter and fuel filter</li>\n    <li>Replace spark plugs</li>\n    <li>Grease all fittings</li>\n    <li>Adjust tire pressure</li>\n    <li>Sharpen/replace blades</li>\n    <li>Replace all worn belts</li>\n    <li>Top off all fluids</li>\n    <li>Change deck and PTO fluids</li>\n    <li>Full visual inspection for other repairs - will call with an estimate</li>\n</ul>\n\n<p><strong>Note:</strong> price does not include wear parts like belts, blades, filters, spark plugs, etc.</p>\n\n<p><span class=\"price\">$499.99</span></p>",
+            "year": "Walker Mower Plus Service",
+            "read_more": "Read more",
+            "link": ""
+          }
+        },
+        "timeline_8VJFE9": {
+          "type": "timeline",
+          "settings": {
+            "image": "shopify://shop_images/342629375_1367088887192565_5761455010798575382_n.jpg",
+            "heading": "Walker Mower Premium ServiceService Description",
+            "content": "<ul style=\"list-style-type: disc;\">\n    <li>Change engine oil and filter</li>\n    <li>Replace air filter and fuel filter</li>\n    <li>Replace spark plugs</li>\n    <li>Grease all fittings</li>\n    <li>Adjust tire pressure</li>\n    <li>Sharpen/replace blades</li>\n    <li>Inspect and replace worn belts</li>\n    <li>Replace all fluids (includes Topps system)</li>\n    <li>Change deck and PTO fluids</li>\n    <li>Perform steering/all other adjustments</li>\n    <li>Full visual inspection for other repairs - will call with estimate</li>\n</ul>\n\n<p><strong>Note:</strong> price does not include wear parts like belts, blades, filters, spark plugs, etc.</p>\n<p>\n<span class=\"price\">$649.00</span>\n</p>",
+            "year": "Walker Mower Premium Service",
+            "read_more": "Read more",
+            "link": ""
+          }
+        },
+        "timeline_EPfxdJ": {
+          "type": "timeline",
+          "settings": {
+            "image": "shopify://shop_images/448184905_930126242426515_4454611523075918743_n_3ed75003-02b2-4a12-8d45-074a8b7ca09f.jpg",
+            "heading": "Zero-Turn Basic Service<br>Service Description",
+            "content": "<ul style=\"list-style-type: disc;\">\n    <li>Change engine oil and filter</li>\n    <li>Replace air filter and fuel filter</li>\n    <li>Replace spark plugs</li>\n    <li>Grease all fittings</li>\n    <li>Adjust tire pressure</li>\n    <li>Sharpen/replace blades</li>\n    <li>Full visual inspection for other repairs - will call with an estimate</li>\n    <li>Bagger/Vacuum service charge - $99 additional charge</li>\n</ul>\n\n<p><strong>Note:</strong> price does not include wear parts like belts, blades, filters, spark plugs, etc.</p>\n<span class=\"price\">$299.99</span>",
+            "year": "Zero-Turn Basic Service",
+            "read_more": "Read more",
+            "link": ""
+          }
+        },
+        "timeline_eRBzJG": {
+          "type": "timeline",
+          "settings": {
+            "image": "shopify://shop_images/448184905_930126242426515_4454611523075918743_n_3ed75003-02b2-4a12-8d45-074a8b7ca09f.jpg",
+            "heading": "Zero-Turn Plus ServiceService Description",
+            "content": "<ul style=\"list-style-type: disc;\">\n    <li>Change engine oil and filter</li>\n    <li>Replace air filter and fuel filter</li>\n    <li>Replace spark plugs</li>\n    <li>Grease all fittings</li>\n    <li>Adjust tire pressure</li>\n    <li>Sharpen/replace blades</li>\n    <li>Replace all worn belts</li>\n    <li>Top off all fluids</li>\n    <li>Full visual inspection for other repairs - will call with estimate</li>\n    <li>Bagger/vacuum service - $99 additional charge</li>\n</ul>\n\n<p><strong>Note:</strong> price does not include wear parts like belts, blades, filters, spark plugs, etc.</p>\n<p><span class=\"price\">$349.99</span></p>",
+            "year": "Zero-Turn Plus Service",
+            "read_more": "Read more",
+            "link": ""
+          }
+        },
+        "timeline_m46PRA": {
+          "type": "timeline",
+          "settings": {
+            "image": "shopify://shop_images/448184905_930126242426515_4454611523075918743_n_3ed75003-02b2-4a12-8d45-074a8b7ca09f.jpg",
+            "heading": "Zero-Turn Premium ServiceService Description",
+            "content": "<ul style=\"list-style-type: disc;\">\n    <li>Change engine oil and filter</li>\n    <li>Replace air filter and fuel filter</li>\n    <li>Replace spark plugs</li>\n    <li>Grease all fittings</li>\n    <li>Adjust tire pressure</li>\n    <li>Sharpen/replace blades</li>\n    <li>Inspect and replace all worn belts</li>\n    <li>Replace all fluids</li>\n    <li>Perform steering/all other adjustments</li>\n    <li>Full visual inspection for other repairs - will call with an estimate</li>\n    <li>Bagger/vacuum service charge - $99 additional charge</li>\n</ul>\n\n<p><strong>Note:</strong> price does not include wear parts like belts, blades, filters, spark plugs, etc.</p>\n<p><span class=\"price\">$449.00</span></p>",
+            "year": "Zero-Turn Premium Service",
+            "read_more": "Read more",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--18157989331225__a96ad0d7-b4cd-44b3-aa97-271239936edc-1678680429f4787583-0",
+        "template--18157989331225__a96ad0d7-b4cd-44b3-aa97-271239936edc-1678680429f4787583-1",
+        "timeline_GwrVXc",
+        "timeline_nqHtgT",
+        "timeline_mtqjDb",
+        "timeline_8VJFE9",
+        "timeline_EPfxdJ",
+        "timeline_eRBzJG",
+        "timeline_m46PRA"
+      ],
+      "custom_css": [
+        "span.heading.heading--small {margin-bottom: 20px; background: #f2f2f2; padding: 20px;}",
+        ".price {color: #f4791f; font-weight: bold; padding: 8px 12px;}",
+        ".timeline__nav-item[ap-currentaria=\"true\"] > span.heading.heading--small {background: #f4791f;}",
+        "ul > li {list-style-type: square;}",
+        "@media only screen and (min-width: 1024px) {/* Add your desktop-specific styles here */ h3.heading.h2 {margin-top: -80px; margin-bottom: 40px !important; }}",
+        "li {padding: 0;}",
+        "h2.heading.h5 {font-size: 28px;}"
+      ],
+      "settings": {
+        "section_background": "#ffffff",
+        "heading": "East Hampton, NY Services",
+        "heading_color": "#f4791f",
+        "heading_size": 2,
+        "description": "",
+        "description_size": "",
+        "text_color": "#282828",
+        "prev_next_button_background": "#ffffff",
+        "prev_next_button_color": "#282828",
+        "timeline_heading_color": "#282828",
+        "timeline_heading_size": 5,
+        "timeline_text_color": "#282828",
+        "timeline_button_background": "#282828",
+        "timeline_button_color": "#f5f5f5",
+        "timeline_background": "#ffffff",
+        "padding_top": 64,
+        "padding_bottom": 72
+      }
+    },
+    "custom_liquid_94diLT": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "<style>\n[dir=ltr] .timeline__nav-item:last-child {\n    margin-right: 0px;\n}\n@media (min-width: 200px) and (max-width: 500px) {\n    .timeline__item {\n        display: flex !important;\n        align-items: left;\n        flex-direction: column !important;\n    }\n.timeline__list {\n    min-width: max-content !important;\n}\n    .timeline__image {\n        width: 80% !important;\n    }\n.timeline__content.text-container {\n    margin-left: -25px;\nmargin-right: 25px;\n}\n}\n@media only screen and (max-width: 600px) {\np {\n    text-align: justify;\n}\n#shopify-section-template--16371739000918__a96ad0d7-b4cd-44b3-aa97-271239936edc h3.heading.h2 {\n    margin: 0px 50px 50px 50px;\n}\n}\n.timeline__nav-item[ap-currentaria=\"true\"] > span.heading.heading--small {\n    background: #f4791f;\n    color: white;\n}\n</style>\n<script>\n// Select all button elements with the class 'timeline__nav-item'\nconst buttons = document.querySelectorAll('.timeline__nav-item');\n\n// Loop through each button\nbuttons.forEach((button, index) => {\n  // Create a new image element\n  const img = document.createElement('img');\n  img.style.marginBottom = '10px'; // Adding space between image and text\n  \n  // Set the image source based on the index of the button\n  if (index < 1) {\n    img.src = 'https://cdn.shopify.com/s/files/1/0612/8540/0662/files/2_40438491-eecb-44e8-9623-a26127ac5802.png?v=1730468796';\n } else if (index < 3) {\n    img.src = 'https://cdn.shopify.com/s/files/1/0612/8540/0662/files/4_10eb392b-3db0-4a10-97b5-ddee4042d90e.png?v=1730468796';\n } else if (index < 6) {\n    img.src = 'https://cdn.shopify.com/s/files/1/0612/8540/0662/files/3_fb127db2-e991-4315-80a8-e5260f58eaa0.png?v=1730468796';\n  } else {\n     img.src = 'https://cdn.shopify.com/s/files/1/0612/8540/0662/files/1_c1bffdb6-8031-46ba-a8b7-1304eee22b9b.png?v=1730468796';\n  }\n  \n  // Create two <br> elements\n  const br1 = document.createElement('br');\n  const br2 = document.createElement('br');\n  \n  // Select the span inside the button\n  const span = button.querySelector('span.heading--small');\n  \n  // Insert the image and <br> tags at the beginning of the span\n  span.insertBefore(br2, span.firstChild);\n  span.insertBefore(br1, span.firstChild);\n  span.insertBefore(img, span.firstChild);\n});\n\n</script>",
+        "color_scheme": "background-1",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "rich_text_X3WQgk": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_Majaf7": {
+          "type": "heading",
+          "settings": {
+            "heading": "<p>Request A Service</p>",
+            "heading_size": ""
+          }
+        },
+        "text_abqAMb": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Just fill out the form here and we'll get back to you as soon as possible.</p>"
+          }
+        },
+        "button_pCadbY": {
+          "type": "button",
+          "settings": {
+            "button_label": "Call our store at +1(631) 324-9394",
+            "button_link": "tel:+1(631) 324-9394",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_Majaf7",
+        "text_abqAMb",
+        "button_pCadbY"
+      ],
+      "custom_css": [
+        "h2.heading {margin: 0px; margin-bottom: -20px;}",
+        "a.button.button--primary {margin-top: 20px;}"
+      ],
+      "settings": {
+        "fullwidth": false,
+        "margin_desktop": "",
+        "margin_tablet": "",
+        "margin_mobile": "",
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "background-1",
+        "full_width": false,
+        "padding_desktop": ""
+      }
+    },
+    "contact_form_8acMYz": {
+      "type": "contact-form",
+      "custom_css": [
+        ".contact {justify-content: center; margin-bottom: 100px;}",
+        ".gmap-iframe {margin-top: -17px; box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);}"
+      ],
+      "settings": {
+        "heading": "",
+        "heading_2": "",
+        "heading_size": "h1",
+        "description": "",
+        "contact_title": "",
+        "contact_des": "",
+        "contact_addess": "",
+        "contact_phone": "",
+        "contact_mail": "",
+        "contact_web": "",
+        "gmap_iframe": "<iframe src=\"https://www.google.com/maps/d/u/0/embed?mid=1ro2GV97YWD1fwcB8HRualqmKq51JuWU&ehbc=2E312F&noprof=1\" width=\"640\" height=\"664\"></iframe>",
+        "color_scheme": "background-1",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "custom_liquid_QkaNwf",
+    "main",
+    "rich_text_ktaRBD",
+    "custom_liquid_7etX4p",
+    "a96ad0d7-b4cd-44b3-aa97-271239936edc",
+    "custom_liquid_94diLT",
+    "rich_text_X3WQgk",
+    "contact_form_8acMYz"
+  ]
+}

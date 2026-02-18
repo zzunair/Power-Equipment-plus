@@ -1,0 +1,44 @@
+<script>
+
+    var countDownDate = new Date("{{ product.metafields.my_fields.countdown_timer }}").getTime();
+    var x = setInterval(function () {
+        var now = new Date().getTime();
+        var distance = countDownDate - now;
+  
+
+        var days = Math.floor(distance / (1000 * 60 * 60 * 24));
+        var hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        var minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+        var seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+        document.getElementById("timer").innerHTML = "Flash Sale" + " " + " " + days + "d " + hours + "h " + minutes + "m " + seconds + "s ";
+        if (distance < 0) {
+            clearInterval(x);
+            document.getElementById("timer").innerHTML = "";
+            element = document.getElementsByClassName("different")[0];
+            element.classList.remove("different");
+        }
+    }, 1000);
+
+</script>
+
+<style>
+    .different {
+        color: #fff;
+        margin-top: 15px;
+        background-color: var(--primary);
+        border-radius: 2px;
+        text-align: center;
+        font-size: 17px;
+        font-weight: 700;
+        padding: 10px;
+        padding-right: 30px;
+    }
+
+    .timer--expired {
+        display: none;
+    }
+</style>
+<div class="different">
+    <div id="timer"></div>
+</div>

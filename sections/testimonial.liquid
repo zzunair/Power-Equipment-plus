@@ -1,0 +1,573 @@
+{{ 'testimonial.css' | asset_url | stylesheet_tag }}
+
+<style>
+    #shopify-section-{{ section.id }} {
+        --heading-color: {{ section.settings.heading_color | color_extract: 'red' }}, {{ section.settings.heading_color | color_extract: 'green' }}, {{ section.settings.heading_color | color_extract: 'blue' }};
+      --color-body: {{ section.settings.text_color | color_extract: 'red' }}, {{ section.settings.text_color | color_extract: 'green' }}, {{ section.settings.text_color | color_extract: 'blue' }};
+      --ap-nextap-buttonprev-background: {{ section.settings.prev_next_button_background | color_extract: 'red' }}, {{ section.settings.prev_next_button_background | color_extract: 'green' }}, {{ section.settings.prev_next_button_background | color_extract: 'blue' }};
+      --ap-nextap-buttonprev-color: {{ section.settings.prev_next_button_color | color_extract: 'red' }}, {{ section.settings.prev_next_button_color | color_extract: 'green' }}, {{ section.settings.prev_next_button_color | color_extract: 'blue' }};
+      
+      --section-background: {{ section.settings.section_background | color_extract: 'red' }}, {{ section.settings.section_background | color_extract: 'green' }}, {{ section.settings.section_background | color_extract: 'blue' }};
+      --section-collage-column: {{ section.settings.number_column }};
+      }
+      #shopify-section-{{ section.id }} .testimonial-collection{
+        --primary-button-background: {{ section.settings.button_background | color_extract: 'red' }}, {{ section.settings.button_background | color_extract: 'green' }}, {{ section.settings.button_background | color_extract: 'blue' }};
+        --primary-button-text-color: {{ section.settings.button_color | color_extract: 'red' }}, {{ section.settings.button_color | color_extract: 'green' }}, {{ section.settings.button_color | color_extract: 'blue' }};
+        --heading-content: {{ section.settings.header_color | color_extract: 'red' }}, {{ section.settings.header_color | color_extract: 'green' }}, {{ section.settings.header_color | color_extract: 'blue' }};
+      }
+
+    {% if section.settings.bg_testimonial != blank %}
+    .ap-listtestimonial {
+      background-image: url({{ section.settings.bg_testimonial | image_url: width: 2000 }});
+      padding-bottom: 4rem;
+    }
+    
+  {% endif %}
+
+  </style>
+  
+  <section class="section testimonials-section">
+    {% liquid 
+                  case section.settings.testimonial_type
+                  when "type-1"
+                    render 'featured-testimonial-type-1'
+                  when "type-2"
+                    render 'featured-testimonial-type-2'
+                  when "type-3"
+                    render 'featured-testimonial-type-3'
+                  else
+                    render 'featured-testimonial-type-1'
+                  endcase
+                %}
+  </section>
+  
+  
+
+{% schema %}
+{
+  "name": "Testimonial",
+  "tag": "section",
+  "class": "shopify-section--testimonials",
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "fullwidth",
+      "label": "t:sections.all.fullwidth.label",
+      "default": false
+    },
+    {
+        "type": "select",
+        "id": "testimonial_type",
+        "options": [
+          {
+            "value": "type-1",
+            "label": "t:sections.all.blog_type.options__1.label"
+          }, {
+            "value": "type-2",
+            "label": "t:sections.all.blog_type.options__2.label"
+          }, {
+            "value": "type-3",
+            "label": "Type 3"
+          }
+        ],
+        "default": "type-1",
+        "label": "Testimonial Type"
+      },
+      {
+        "type": "select",
+        "id": "testimonial_position",
+        "options": [
+          {
+            "value": "left",
+            "label": "Left"
+          }, {
+            "value": "right",
+            "label": "Right"
+          }
+        ],
+        "default": "left",
+        "label": "Testimonial Position"
+      },
+      
+    {
+      "type": "checkbox",
+      "id": "show_nav",
+      "label": "t:sections.all.show_nav.label",
+      "default": true
+    },
+    {
+      "type": "image_picker",
+      "id": "bg_testimonial",
+      "label": "Background Image"
+    },
+    {
+      "type": "color",
+      "id": "section_background",
+      "default": "#ffffff",
+      "label": "t:sections.all.section_background.label"
+    },
+    {
+      "type": "liquid",
+      "id": "heading",
+      "default": "Testimonial",
+      "label": "t:sections.all.heading.label"
+    },
+    {
+      "type": "color",
+      "id": "heading_color",
+      "default": "#282828",
+      "label": "t:sections.all.heading_color.label"
+    },
+    {
+          "type": "image_picker",
+          "id": "star_image",
+          "label": "Image"
+        },
+    {
+      "type": "text",
+      "id": "description",
+      "label": "t:sections.all.description.label"
+    },
+    
+    {
+      "type": "select",
+      "id": "description_size",
+      "options": [
+        {
+          "value": "heading--xxsmall",
+          "label": "t:sections.all.description_size.options__1.label"
+        },
+        {
+          "value": "heading--xsmall",
+          "label": "t:sections.all.description_size.options__2.label"
+        },
+        {
+          "value": "heading--small",
+          "label": "t:sections.all.description_size.options__3.label"
+        },
+        {
+          "value": "",
+          "label": "t:sections.all.description_size.options__4.label"
+        },
+        {
+          "value": "heading--large",
+          "label": "t:sections.all.description_size.options__5.label"
+        }
+      ],
+      "default": "",
+      "label": "t:sections.all.description_size.label"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "default": "#282828",
+      "label": "t:sections.all.text_color.label"
+    },
+    {
+      "type": "color",
+      "id": "prev_next_button_background",
+      "default": "#FFFFFF",
+      "label": "t:sections.all.prev_next_button_background.label"
+    },
+    {
+      "type": "color",
+      "id": "prev_next_button_color",
+      "default": "#282828",
+      "label": "t:sections.all.prev_next_button_color.label"
+    },
+    {
+      "type": "header",
+      "content": "Testimonial content"
+    },
+    {
+          "type": "text",
+          "id": "caption",
+          "default": "Our Mission",
+          "label": "Caption"
+        },
+        {
+          "type": "text",
+          "id": "heading_1",
+          "default": "Image with text",
+          "label": "Heading 1"
+        },
+        {
+          "type":"color",
+          "id":"header_color",
+          "label":"Header color"
+        },
+        {
+          "type": "range",
+          "id": "heading_size_range",
+          "min": 1,
+          "max": 6,
+          "step": 1,
+          "default": 1,
+          "label": "t:sections.all.heading_size_range.label"
+        },
+        {
+          "type": "richtext",
+          "id": "text",
+          "default": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+          "label": "t:sections.ap-imagewithtext.blocks.text.settings.text.label"
+        },
+        {
+          "type": "select",
+          "id": "svg_icon",
+          "options": [
+            {
+              "value": "",
+              "label": "None"
+            },
+            {
+              "value": "icon-worldwide",
+              "label": "Worldwide"
+            },
+            {
+              "value": "icon-customer-support",
+              "label": "Customer support"
+            },
+            {
+              "value": "icon-wrapper",
+              "label": "Wrapper"
+            },
+            {
+              "value": "icon-chat",
+              "label": "Chat"
+            },
+            {
+              "value": "icon-love",
+              "label": "Love"
+            },
+            {
+              "value": "icon-email",
+              "label": "Email"
+            },
+            {
+              "value": "icon-plane",
+              "label": "Plane"
+            },
+            {
+              "value": "icon-warranty",
+              "label": "Warranty"
+            },
+            {
+              "value": "icon-shipping",
+              "label": "Shipping"
+            },
+            {
+              "value": "icon-servicing",
+              "label": "Servicing"
+            },
+            {
+              "value": "icon-advice",
+              "label": "Advice"
+            },
+            {
+              "value": "icon-bicycle",
+              "label": "Bicycle"
+            }
+          ],
+          "default": "",
+          "label": "Select icon"
+        },
+        {
+          "type": "text",
+          "id": "box_content",
+          "default": "More than 350 brands available",
+          "label": "Box content"
+        },
+        {
+          "type": "text",
+          "id": "button",
+          "default": "Image with text",
+          "label": "Button"
+        },
+        {
+      "type": "color",
+      "id": "button_background",
+      "label": "Color button"
+    },
+    {
+          "type": "color",
+          "id": "button_color",
+          "default": "#000000",
+          "label": "Button text color"
+        },
+        {
+      "type": "range",
+      "id": "number_column",
+      "min": 1,
+      "max": 6,
+      "step": 1,
+      "default": 2,
+      "label": "t:sections.all.number_column.label"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "testimonial",
+      "name": "testimonial",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "t:sections.ap-imagewithtext.blocks.ap-imagetextblock.settings.image.label"
+        },
+        {
+          "type": "image_picker",
+          "id": "img_icon",
+          "label": "Testimonial Icon"
+        },
+        {
+          "type": "textarea",
+          "id": "heading",
+          "default": "Good experience",
+          "label": "content"
+        },
+        {
+          "type": "textarea",
+          "id": "content",
+          "default": "Testimonial content",
+          "label": "content"
+        },
+        {
+          "type": "liquid",
+          "id": "author",
+          "default": "Author",
+          "label": "Author"
+        },
+        {
+          "type": "text",
+          "id": "job",
+          "default": "Admin",
+          "label": "Job"
+        }
+      ]
+    },
+    {
+      "type": "collection",
+      "name": "Collection",
+      "settings": [
+        {
+          "type": "collection",
+          "id": "collection",
+          "label": "t:sections.all.collection.label"
+        },
+        {
+          "type":"checkbox",
+          "id":"enable_name-collection",
+          "label":"Enable name of collection",
+          "default": false
+        },
+        {
+          "type": "image_picker",
+          "id": "featured_image",
+          "label": "t:sections.all.featured_image.label"
+        },
+        {
+          "type": "checkbox",
+          "id": "highlight",
+          "default": false,
+          "label": "t:sections.all.highlight.label"
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "t:sections.all.image.label"
+        },
+        {
+          "type": "text",
+          "id": "sub_title",
+          "default": "Sub Title",
+          "label": "t:sections.all.sub_title.label"
+        },
+        {
+          "type": "color",
+          "id": "sub_color",
+          "default": "#282828",
+          "label": "t:sections.all.sub_title.label"
+        },
+        {
+          "type": "color",
+          "id": "heading_color",
+          "default": "#282828",
+          "label": "t:sections.all.heading_color.label"
+        },
+        {
+          "type": "liquid",
+          "id": "heading",
+          "label": "t:sections.all.heading.label"
+        },
+        {
+          "type": "range",
+          "id": "heading_size_range",
+          "min": 1,
+          "max": 6,
+          "step": 1,
+          "default": 4,
+          "label": "t:sections.all.heading_size_range.label"
+        },
+        {
+          "type": "text",
+          "id": "des_collection",
+          "label": "t:sections.all.des_collection.label"
+        },
+        {
+          "type": "color",
+          "id": "des_color",
+          "default": "#282828",
+          "label": "t:sections.all.des_color.label"
+        },
+        {
+          "type": "text",
+          "id": "heading_2",
+          "label": "Button text"
+        },
+        {
+          "type":"select",
+          "id":"button_style",
+          "options": [
+            {
+              "value": "normal",
+              "label": "Normal"
+            },
+            {
+              "value": "round",
+              "label": "Round"
+            },
+            {
+              "value": "numeric",
+              "label": "Numeric"
+            },
+            {
+              "value": "link",
+              "label": "Link"
+            }
+          ],
+          "default": "normal",
+          "label": "Button style"
+        },
+        {
+          "type": "color",
+          "id": "button_background",
+          "default": "#F3FF34",
+          "label": "Button background"
+        },
+        {
+          "type": "color",
+          "id": "button_text_color",
+          "default": "#000000",
+          "label": "Button text color"
+        },
+        {
+          "type": "color",
+          "id": "overlay",
+          "default": "#000000",
+          "label": "t:sections.all.overlay.label"
+        },
+        {
+          "type": "range",
+          "id": "overlay_opacity",
+          "min": 0,
+          "max": 10,
+          "step": 1,
+          "default": 1,
+          "label": "t:sections.all.overlay_opacity.label"
+        },
+        {
+          "type": "text",
+          "id": "link",
+          "label": "t:sections.all.link.label"
+        },
+        {
+          "type": "select",
+          "id": "text_align",
+          "label": "t:sections.all.text_align.label",
+          "default": "center",
+          "options": [
+            {
+              "value": "left",
+              "label": "t:sections.all.text_align.options__1.label"
+            },
+            {
+              "value": "center",
+              "label": "t:sections.all.text_align.options__2.label"
+            },
+            {
+              "value": "right",
+              "label": "t:sections.all.text_align.options__3.label"
+            }
+          ]
+        },
+        {
+          "type":"select",
+          "id":"text_position",
+          "options": [
+            {
+              "value": "top",
+              "label": "Top"
+            },
+            {
+              "value": "center",
+              "label": "Center"
+            },
+            {
+              "value": "bottom",
+              "label": "Bottom"
+            }
+          ],
+          "default": "bottom",
+          "label": "Position content"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Testimonial",
+      "blocks": [
+        {
+          "type": "testimonial"
+        },
+        {
+          "type": "testimonial"
+        },
+        {
+          "type": "testimonial"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const headerImage = document.querySelector("img.header_image");
+    
+    if (headerImage) {
+        // Create an anchor tag
+        const anchor = document.createElement("a");
+        anchor.href = "https://www.google.com/search?q=Power+Equipment+Plus+-+Southampton&rlz=1C1CHBF_enPK1125PK1125&oq=Power+Equipment+Plus+-+Southampton&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIGCAEQRRg7MgYIAhBFGEAyBggDEEUYPDIGCAQQRRg8MgYIBRBFGDzSAQcyOTdqMGo0qAIAsAIA&sourceid=chrome&ie=UTF-8#lrd=0x89e894e31c8d5abf:0x5f83c00d7b13589f,1,,,,"; // Set the URL
+        anchor.target = "_blank"; // Open in a new tab
+
+        // Wrap the image in the anchor tag
+        headerImage.parentNode.insertBefore(anchor, headerImage);
+        anchor.appendChild(headerImage);
+    }
+
+
+});
+  </script>
+  <style>
+@media (min-width: 200px) and (max-width: 500px) {
+section#shopify-section-template--16371738706006__5f9ee671-a135-414d-8350-e7bc9d63f3ec {
+    display: none;
+}
+}
+@media (min-width: 501px) and (max-width: 3500px) {
+section#shopify-section-template--16371738706006__testimonial_e7h9YV {
+    display: none;
+}
+}
+  </style>

@@ -1,0 +1,190 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "custom_liquid_XUfCgt": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "",
+        "color_scheme": "background-1",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28,
+        "padding": "30px 0 0px",
+        "background_color": "#f4791f"
+      }
+    },
+    "d984658c-0c63-49df-9949-2b880383b327": {
+      "type": "ap-imagewithtext",
+      "blocks": {
+        "template--18000004710681__d984658c-0c63-49df-9949-2b880383b327-167723086260cd9487-0": {
+          "type": "ap-imagetextblock",
+          "settings": {
+            "image": "shopify://shop_images/b7142c1f-7156-4cef-bd88-9ae29edd892f.png",
+            "heading_1": "",
+            "heading1_size": "heading--small",
+            "heading_2": "For more than 25 years, we’ve provided the best quality tools.",
+            "heading2_size": 3,
+            "text": "<p>For more than 25 years, we’ve provided landscape contractors and homeowners alike with the best quality equipment, knowledge, and service for the task at hand. Our mission is to provide you with the tools you need to grow your business and consistently deliver for your customers. </p><p>Power Equipment Plus, with locations in East Hampton, Southampton, Mattituck, East Meadow, Bay Shore, and Riverhead is Long Islands’ complete sales, service, and rental equipment centers. </p>",
+            "navigation_text": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--18000004710681__d984658c-0c63-49df-9949-2b880383b327-167723086260cd9487-0"
+      ],
+      "custom_css": [
+        ".ap-imagewithtext__image-wrapper {padding-top: 70px; padding-bottom: 70px;}",
+        ".ap-imagewithtext__content-list .heading.h3 {text-align: left; font-size: 50px;}",
+        "p {text-align: left;}",
+        "@media only screen and (max-width: 767px) {h3.heading.h3 {margin-top: -120px; }}"
+      ],
+      "settings": {
+        "heading_color": "#282828",
+        "text_color": "#282828",
+        "button_background": "#845640",
+        "button_text_color": "#ffffff",
+        "accent_background": "#f4791f",
+        "image_position": "left",
+        "enable_accent_background": true,
+        "overlap_image": true,
+        "accent_background_opacity": 100,
+        "autoplay_duration": 8,
+        "navigation_size": "heading--small",
+        "margin_top": 0
+      }
+    },
+    "854e535e-f7a4-4af6-8313-4fac88ca922b": {
+      "type": "ap-imagewithtext",
+      "blocks": {
+        "template--18547011125554__854e535e-f7a4-4af6-8313-4fac88ca922b-168180147056bb986b-0": {
+          "type": "ap-imagetextblock",
+          "settings": {
+            "image": "shopify://shop_images/PEP_Collage_2.png",
+            "heading_1": "",
+            "heading1_size": "heading--small",
+            "heading_2": "We specialize in proven major equipment brands",
+            "heading2_size": 3,
+            "text": "<p>We specialize in proven major equipment brands that we trust with our own properties including Walker, Stihl, Toro, Wright, Scag, Billy Goat, Echo, And Redmax. This commitment to industry-leading manufacturers allows our sales staff and mechanics to know these products inside and out, assuring your equipment needs are in the right hands. Be it new equipment, parts and service for your existing fleet, or all the accessories you need, we’re your one-stop-shop on Long Island.</p>",
+            "navigation_text": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--18547011125554__854e535e-f7a4-4af6-8313-4fac88ca922b-168180147056bb986b-0"
+      ],
+      "custom_css": [
+        ".ap-imagewithtext__image-wrapper {padding-top: 70px; padding-bottom: 70px;}",
+        ".ap-imagewithtext__content-list .heading.h3 {text-align: left; font-size: 50px;}",
+        "p {text-align: left;}",
+        "@media only screen and (max-width: 767px) {h3.heading.h3 {margin-top: -120px; }}"
+      ],
+      "settings": {
+        "heading_color": "#282828",
+        "text_color": "#282828",
+        "button_background": "#845640",
+        "button_text_color": "#ffffff",
+        "accent_background": "#000000",
+        "image_position": "right",
+        "enable_accent_background": true,
+        "overlap_image": true,
+        "accent_background_opacity": 100,
+        "autoplay_duration": 8,
+        "navigation_size": "heading--small",
+        "margin_top": 50
+      }
+    },
+    "5b45737a-b1c0-4d55-8a6c-91d4d2ad6ddf": {
+      "type": "rich-text",
+      "blocks": {
+        "template--18000004710681__5b45737a-b1c0-4d55-8a6c-91d4d2ad6ddf-1677229796ec23fa01-0": {
+          "type": "heading",
+          "settings": {
+            "heading": "<p>STILL HAVE A QUESTION?</p>",
+            "heading_size": "hxl"
+          }
+        },
+        "e2d9a2ba-7b0e-4420-ba13-c974a196f2f0": {
+          "type": "caption",
+          "settings": {
+            "caption": "CONTACT US TODAY",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "medium"
+          }
+        },
+        "template--18000004710681__5b45737a-b1c0-4d55-8a6c-91d4d2ad6ddf-1677229796ec23fa01-1": {
+          "type": "text",
+          "settings": {
+            "text": ""
+          }
+        },
+        "template--18000004710681__5b45737a-b1c0-4d55-8a6c-91d4d2ad6ddf-1677229796ec23fa01-2": {
+          "type": "button",
+          "settings": {
+            "button_label": "GO TO CONTACT US",
+            "button_link": "shopify://pages/contact-us",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "template--18000004710681__5b45737a-b1c0-4d55-8a6c-91d4d2ad6ddf-1677229796ec23fa01-0",
+        "e2d9a2ba-7b0e-4420-ba13-c974a196f2f0",
+        "template--18000004710681__5b45737a-b1c0-4d55-8a6c-91d4d2ad6ddf-1677229796ec23fa01-1",
+        "template--18000004710681__5b45737a-b1c0-4d55-8a6c-91d4d2ad6ddf-1677229796ec23fa01-2"
+      ],
+      "custom_css": [
+        ".rich-text__buttons {margin-top: 16px;}"
+      ],
+      "settings": {
+        "fullwidth": true,
+        "margin_desktop": "",
+        "margin_tablet": "",
+        "margin_mobile": "",
+        "desktop_content_position": "left",
+        "content_alignment": "center",
+        "color_scheme": "background-1",
+        "full_width": true,
+        "padding_desktop": "80px 0"
+      }
+    },
+    "152f529e-ee39-4524-81f3-2a48cad21078": {
+      "type": "video",
+      "disabled": true,
+      "settings": {
+        "heading": "Video",
+        "heading_size": "h1",
+        "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "description": "",
+        "full_width": false,
+        "color_scheme": "background-1",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "custom_liquid_XUfCgt",
+    "main",
+    "d984658c-0c63-49df-9949-2b880383b327",
+    "854e535e-f7a4-4af6-8313-4fac88ca922b",
+    "5b45737a-b1c0-4d55-8a6c-91d4d2ad6ddf",
+    "152f529e-ee39-4524-81f3-2a48cad21078"
+  ]
+}

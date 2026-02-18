@@ -1,0 +1,97 @@
+.announcement-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.announcement-sign .header__icon-wrapper {
+  display: flex;
+  align-items: center;   
+  justify-content: end;
+  text-transform: uppercase;
+  gap: 3px;
+}
+.content-sign{
+  font-size: var(--xxsmall-font-size);
+}
+.ap-announcementbar__list {
+  padding: 0;
+  display: flex;
+  align-items: center;
+}
+@media (min-width: 768px) {
+  .announcement-row .ap-announcementbar__list {
+    width: 50%;
+    max-width: 100%;
+    padding: 0;
+  }
+  .announcement-row .announcement-sign {
+    flex: 1;
+  }
+  .ap-announcementbar__message {
+    text-align: left;
+  }
+}
+@media (max-width: 1199px) {
+  .content-sign {
+    display: none;
+  }
+  /*.group-contact,
+  .contact_store {
+    display: none!important;
+  }*/
+ 
+  
+}
+
+.group-contact{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  /* align-items: baseline; */
+  gap: 1rem;
+  /* width: 50%; */
+}
+
+.contact_withtext{
+  display: flex;
+  width: max-content;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 14px;
+}
+
+.contact_withtext svg{
+  fill:transparent;
+}
+@media (min-width: 100px) and (max-width: 450px) {
+  .group-contact {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 10px !important;
+    padding: 10px;
+}
+  .ap-announcementbar .container-fluid {
+    padding-left: 50px;
+  }
+  #shopify-section-header .header__logo-image {
+    max-width: 50% !important;
+    margin-left: 70px;
+    margin-bottom: -70px;
+    margin-top: 10px;
+}
+}
+@media (min-width: 451px) and (max-width: 1150px) {
+  .group-contact {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 10px 30px !important;
+    
+}
+.ap-announcementbar {
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+      #shopify-section-header .header__logo-image {
+        max-width: 150px;
+        margin-bottom: -60px !important;
+    }
+}

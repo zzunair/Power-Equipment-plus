@@ -1,0 +1,208 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "84faaa95-4fe7-4cbb-8b26-ddb22b24bceb": {
+      "type": "rich-text",
+      "blocks": {
+        "55d75276-c029-4681-bd4f-ca1e28775504": {
+          "type": "caption",
+          "settings": {
+            "caption": "premium collection",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "medium"
+          }
+        },
+        "template--16994492645692__84faaa95-4fe7-4cbb-8b26-ddb22b24bceb-16714416708cd46675-0": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "heading": "<p>Shop our exclusive selection of classic and new clothing styles.</p>",
+            "heading_size": "h1"
+          }
+        },
+        "template--16994492645692__84faaa95-4fe7-4cbb-8b26-ddb22b24bceb-16714416708cd46675-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Shop our exclusive selection of classic and new clothing styles.</p>"
+          }
+        },
+        "template--16994492645692__84faaa95-4fe7-4cbb-8b26-ddb22b24bceb-16714416708cd46675-2": {
+          "type": "button",
+          "settings": {
+            "button_label": "discover more",
+            "button_link": "shopify://collections",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "55d75276-c029-4681-bd4f-ca1e28775504",
+        "template--16994492645692__84faaa95-4fe7-4cbb-8b26-ddb22b24bceb-16714416708cd46675-0",
+        "template--16994492645692__84faaa95-4fe7-4cbb-8b26-ddb22b24bceb-16714416708cd46675-1",
+        "template--16994492645692__84faaa95-4fe7-4cbb-8b26-ddb22b24bceb-16714416708cd46675-2"
+      ],
+      "settings": {
+        "fullwidth": false,
+        "margin_desktop": "60px 0",
+        "margin_tablet": "",
+        "margin_mobile": "",
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "background-1",
+        "full_width": true,
+        "padding_desktop": ""
+      }
+    },
+    "c306ada0-4b82-477d-8053-971663fb13b2": {
+      "type": "ap-collectionlist",
+      "blocks": {
+        "template--19198451417408__c306ada0-4b82-477d-8053-971663fb13b2-16891270471175c78f-0": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "mountain-bikes",
+            "featured_image": "shopify://shop_images/download_39d8dee8-27e8-40f2-a16c-69f617989d12.png",
+            "highlight": true,
+            "heading_color": "#282828",
+            "heading": "",
+            "heading_size_range": 3,
+            "heading_2": "",
+            "heading_2_size": "heading--xsmall",
+            "text_color": "#282828",
+            "overlay": "#000000",
+            "overlay_opacity": 1,
+            "link": ""
+          }
+        },
+        "template--19198451417408__c306ada0-4b82-477d-8053-971663fb13b2-16891270471175c78f-1": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "road-bikes",
+            "featured_image": "shopify://shop_images/download_296adce1-8cbf-4787-a870-3367c808ff4f.png",
+            "highlight": true,
+            "heading_color": "#282828",
+            "heading": "",
+            "heading_size_range": 3,
+            "heading_2": "",
+            "heading_2_size": "heading--xsmall",
+            "text_color": "#282828",
+            "overlay": "#000000",
+            "overlay_opacity": 1,
+            "link": ""
+          }
+        },
+        "template--19198451417408__c306ada0-4b82-477d-8053-971663fb13b2-16891270471175c78f-2": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "electric-bikes",
+            "featured_image": "shopify://shop_images/download_436896ec-a1d8-46ac-9559-54a8677dab5b.png",
+            "highlight": true,
+            "heading_color": "#282828",
+            "heading": "",
+            "heading_size_range": 3,
+            "heading_2": "",
+            "heading_2_size": "heading--xsmall",
+            "text_color": "#282828",
+            "overlay": "#000000",
+            "overlay_opacity": 1,
+            "link": ""
+          }
+        },
+        "10d3614f-582d-4e85-a29b-929be9db148f": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "commuter-urban-bikes",
+            "featured_image": "shopify://shop_images/download_ee901aa8-6f04-4af1-893c-1756d3eec0f4.png",
+            "highlight": true,
+            "heading_color": "#282828",
+            "heading": "Urban bike",
+            "heading_size_range": 3,
+            "heading_2": "",
+            "heading_2_size": "heading--xsmall",
+            "text_color": "#282828",
+            "overlay": "#000000",
+            "overlay_opacity": 1,
+            "link": ""
+          }
+        },
+        "5e4634a6-aea7-4c21-b718-761929841182": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "commuter-urban-bikes",
+            "featured_image": "shopify://shop_images/download_5742a757-8bc0-48fa-a887-7b917037208a.png",
+            "highlight": true,
+            "heading_color": "#282828",
+            "heading": "Commuter",
+            "heading_size_range": 3,
+            "heading_2": "",
+            "heading_2_size": "heading--xsmall",
+            "text_color": "#282828",
+            "overlay": "#000000",
+            "overlay_opacity": 1,
+            "link": ""
+          }
+        },
+        "4ead1534-15f9-42b4-98d3-08268795ce6a": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "kids-bikes",
+            "featured_image": "shopify://shop_images/download_823de7fc-966c-403d-a023-a15635b2c2ab.png",
+            "highlight": true,
+            "heading_color": "#282828",
+            "heading": "",
+            "heading_size_range": 3,
+            "heading_2": "",
+            "heading_2_size": "heading--xsmall",
+            "text_color": "#282828",
+            "overlay": "#000000",
+            "overlay_opacity": 1,
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--19198451417408__c306ada0-4b82-477d-8053-971663fb13b2-16891270471175c78f-0",
+        "template--19198451417408__c306ada0-4b82-477d-8053-971663fb13b2-16891270471175c78f-1",
+        "template--19198451417408__c306ada0-4b82-477d-8053-971663fb13b2-16891270471175c78f-2",
+        "10d3614f-582d-4e85-a29b-929be9db148f",
+        "5e4634a6-aea7-4c21-b718-761929841182",
+        "4ead1534-15f9-42b4-98d3-08268795ce6a"
+      ],
+      "settings": {
+        "section_background": "#ffffff",
+        "heading_color": "#282828",
+        "text_color": "#282828",
+        "heading": "",
+        "heading_size_range": 1,
+        "description": "",
+        "description_size": "heading--xsmall"
+      }
+    },
+    "main": {
+      "type": "main-list-collections",
+      "settings": {
+        "display_default_collection": true,
+        "title": "Collections All",
+        "sort": "alphabetical",
+        "image_ratio": "square",
+        "columns_desktop": 3,
+        "columns_mobile": "2"
+      }
+    }
+  },
+  "order": [
+    "84faaa95-4fe7-4cbb-8b26-ddb22b24bceb",
+    "c306ada0-4b82-477d-8053-971663fb13b2",
+    "main"
+  ]
+}

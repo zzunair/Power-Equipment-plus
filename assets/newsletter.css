@@ -1,0 +1,127 @@
+.newsletter .ap-imagetextblock__content.content-box--text-left {
+  width: 100%;
+  padding: 0;
+  background-color: transparent;
+  margin: auto;
+  max-width: 750px;
+  text-align: center;
+}
+.newsletter-section {
+  margin: 0;
+}
+.newsletter h2.heading.heading--small {
+  font-size: 24px;
+  text-transform: uppercase;
+  line-height: 36px;
+  font-weight: 400;
+}
+.newsletter h2.heading.heading--small span {
+  color: var(--primary);
+  font-family: var(--g-font-other);
+}
+.newsletter .newsletter-content > p {
+  margin: 30px 0px 25px 0px;
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.description-newsletter {
+  margin-top: 10px;
+}
+.input-row {
+  width: 100%;
+  margin-bottom: 0;
+  background: white;
+  padding: 0.5rem 0;
+
+}    
+.wp-newsletter-input {
+  display: flex;
+  /* align-items: center; */
+  padding: 8px 0;
+  align-content: space-between;
+  /* gap: 1rem; */
+  /* border: 1px solid #d7d7d7; */
+}
+
+.wp-newsletter-input button.button.button--primary:hover {
+  background: #404040!important;
+}
+@media (max-width: 767px) {
+  .wp-newsletter-input{
+    padding: 2rem;
+  }
+  .wp-newsletter-input{
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 999px) {
+  .newsletter{
+    margin-top: 20px;
+  }
+}
+button.button.button--primary.button_form{
+  padding: 1.3rem 1.5rem!important;
+}
+.wp-newsletter-input .input-row{
+  border: 1px solid rgba(var(--color-body),.15);
+}
+.wp-newsletter-input button.button.button--primary {
+  padding: 1.22em 1.7em;
+  line-height: 1;
+  letter-spacing: 0;
+  text-transform: none;
+  font-family: var(--g-font-other);
+  text-transform: uppercase;
+}
+.wp-newsletter-input .button.button--primary:hover{
+  background: black;
+  color: white;
+}
+[dir="ltr"] .wp-newsletter-input .input__label {
+  left: 21px;
+  background-color: transparent;
+}
+.wp-newsletter-input .input__field {
+  line-height: 20px;
+  border: none;
+  padding: 0.6em 1.5em;
+  height: 33px;
+}
+.newsletter .js .no-focus-outline *:focus {
+  border: none;
+  box-shadow: none;
+}
+.wp-newsletter-input .input__field~.input__label { 
+  background-color: whitesmoke;
+  padding: 0 10px;
+  color: #9E9E9E;
+}
+@media (max-width: 576px) {
+  .newsletter .ap-imagetextblock__content.content-box--text-left {
+    padding: 0 15px;
+  }
+}
+.image-newsletter img{
+  display: block;
+}
+.image-newsletter {
+  width: 100%;
+}
+.heading_newsletter{
+  font-size: 60px;
+    font-weight: 700;
+    text-transform: uppercase;
+    line-height: 60px;
+}
+.heading_newsletter::before{
+  content: "";
+  display: inline-block;
+  width: 15px;
+  height: 15px;
+  background-color: var(--primary);
+  margin-right: 8px;
+  margin-bottom: 27px;
+}

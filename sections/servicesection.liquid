@@ -1,0 +1,270 @@
+<div {% if page.handle != 'service' %}class="section mobile_form"{% endif %}>
+  <div class="container container--medium">
+    <div class="layout">
+     <div class="layout__section">
+        {%- form 'contact', class: 'form' -%}
+          {%- if section.settings.form_heading != blank -%}
+            <div class="form__header {% unless section.settings.show_store_info %}text-center{% endunless %}">
+              <h2 class="heading h3">{{ section.settings.form_heading | escape }}</h2>
+              {%- if section.settings.form_content != blank -%}
+                {{- section.settings.form_content -}}
+              {%- endif -%}
+            </div>
+          {%- endif -%}
+
+          {%- if form.posted_successfully? -%}
+            <p class="alert alert--success">{{ 'service.form.successfully_sent' | t }}</p>
+          {%- endif -%}
+
+          {%- if form.errors -%}
+            <div class="alert alert--error" id="service-form-error">
+              <ul class="alert__error-list" role="list">
+                {%- for field in form.errors -%}
+                  {%- if field == 'form' -%}
+                    <li class="alert__error-item">{{ form.errors.messages[field] }}</li>
+                  {%- else -%}
+                    <li class="alert__error-item">{{ form.errors.translated_fields[field] | capitalize }} {{ form.errors.messages[field] }}</li>
+                  {%- endif -%}
+                {%- endfor -%}
+              </ul>
+            </div>
+          {%- endif -%}
+
+          <div class="form__input-row">
+            <div class="form__input-wrapper form__input-wrapper--labelled">
+               <input id="contact-form-name" type="text" class="form__field form__field--text {% if customer.name != blank %}is-filled{% endif %}" name="contact[name]" aria-label="{{ 'service.form.name' | t }}" required {% if customer %}value="{{ customer.name }}"{% endif %}>
+              <label for="contact-form-name" class="form__floating-label">{{ 'service.form.name' | t }}</label>
+            </div>
+
+            <div class="form__input-wrapper form__input-wrapper--labelled">
+             <input id="contact-form-email" type="email" class="form__field form__field--text {% if customer.email != blank %}is-filled{% endif %}" name="contact[email]" aria-label="{{ 'service.form.email' | t }}" required {% if customer %}value="{{ customer.email }}"{% endif %} {% if form.errors contains 'email' %}aria-invalid="true" aria-describedby="contact-form-error"{% endif %}>
+              <label for="contact-form-email" class="form__floating-label">{{ 'service.form.email' | t }}</label>
+            </div>
+          </div>
+          
+           <div class="form__input-row">
+            <div class="form__input-wrapper form__input-wrapper--labelled">
+              
+              <input id="contact-form-phone" type="tel" class="form__field form__field--text {% if customer.phone != blank %}is-filled{% endif %}" name="contact[phone]" aria-label="{{ 'service.form.phone' | t }}" required {% if customer %}value="{{ customer.phone }}"{% endif %}>
+              <label for="contact-form-phone" class="form__floating-label">{{ 'service.form.phone' | t }}</label>
+            </div>
+           </div>
+
+           <div class="form__input-row">
+            <div class="form__input-wrapper form__input-wrapper--labelled">
+
+               <label for="Local-Pick-Up/Delivery">Local Pick-Up/Delivery ($35 each way)</label>
+              <br>
+             <input id="local_pickup_delivery_yes" type="radio" class=" {% if customer.local_pickup_delivery == 'yes' %}is-filled{% endif %}" name="contact[local_pickup_delivery]" aria-label="{{ 'service.form.local_pickup_delivery' | t }}" value="yes" required>
+              <label for="local_pickup_delivery_yes">Yes</label>
+              <br>
+              <input id="local_pickup_delivery_no" type="radio" class=" {% if customer.local_pickup_delivery == 'no' %}is-filled{% endif %}" name="contact[local_pickup_delivery]" aria-label="{{ 'service.form.local_pickup_delivery' | t }}" value="no" required>
+              <label for="local_pickup_delivery_no">No</label>
+
+            </div>
+          </div>
+
+          {%- for block in section.blocks -%}
+            {%- assign field_title = block.settings.title -%}
+
+            {%- if field_title == blank -%}
+              {%- capture field_title -%}Custom field {% increment custom_field %}{%- endcapture -%}
+            {%- endif -%}
+
+            {%- if block.type == 'text' -%}
+              <div class="form__input-wrapper form__input-wrapper--labelled">
+                {%- if block.settings.use_long_text -%}
+                  <textarea id="contact-form-{{ field_title | handle }}" name="contact[{{ field_title | handle }}]" rows="7" class="form__field form__field--textarea" aria-label="{{ block.settings.title | escape }}" {% if block.settings.is_required %}required{% endif %}></textarea>
+                  <label for="contact-form-{{ field_title | handle }}" class="form__floating-label">{{ block.settings.title | escape }}</label>
+                {%- else -%}
+                  <input id="contact-form-{{ field_title | handle }}" type="text" class="form__field form__field--text" name="contact[{{ field_title | handle }}]" aria-label="{{ block.settings.title | escape }}" {% if block.settings.is_required %}required{% endif %}>
+                  <label for="contact-form-{{ field_title | handle }}" class="form__floating-label">{{ block.settings.title | escape }}</label>
+                {%- endif -%}
+              </div>
+            {%- elsif block.type == 'dropdown' -%}
+              {%- assign values = block.settings.values | split: ',' -%}
+
+              {%- if values == empty -%}
+                {%- continue -%}
+              {%- endif -%}
+
+              <div class="form__input-wrapper form__input-wrapper--labelled">
+                <div id="contact-form-{{ field_title | handle }}" class="select-wrapper select-wrapper--primary">
+                  {%- render 'icon', icon: 'arrow-bottom' -%}
+
+                  <select name="contact[{{ field_title | handle }}]" title="{{ block.settings.title | escape }}" required>
+                    <option value="" disabled selected></option>
+
+                    {%- for value in values -%}
+                      {%- assign trim_value = value | strip -%}
+
+                      <option value="{{ trim_value | escape }}">{{ trim_value | escape }}</option>
+                    {%- endfor -%}
+                  </select>
+                </div>
+
+                <label for="contact-form-{{ field_title | handle }}" class="form__floating-label">{{ block.settings.title | escape }}</label>
+              </div>
+            {%- endif -%}
+          {%- endfor -%}
+
+          <div class="form__input-wrapper form__input-wrapper--labelled">
+            <textarea id="contact-form-message" name="contact[body]" rows="8" class="form__field form__field--textarea" aria-label="{{ 'contact.form.message' | t }}" required></textarea>
+            <label for="contact-form-message" class="form__floating-label">{{ 'contact.form.message' | t }}</label>
+          </div>
+          
+            <div class="form__input-row">
+              
+            <div class="form__input-wrapper form__input-wrapper--labelled">
+          <button type="submit" style="background-color: #e80107; border-radius : 5px;" class="form__submit {% unless section.settings.show_store_info %}form__submit--centered{% endunless %} button button--primary button--min-width">{{ 'contact.form.submit' | t }}</button>
+            </div>
+              
+           <div class="form__input-wrapper form__input-wrapper--labelled">
+          <a href="https://weisheit-engine-works.myshopify.com/pages/services" style="border-radius : 5px;" class="button button--primary"> Go Back to Services </a>
+            </div>
+              
+          </div>
+          
+          {%- endform -%}
+      </div>
+
+      {%- if section.settings.show_store_info -%}
+        <div class="layout__section layout__section--large-secondary">
+          <div class="contact__store-info">
+            {%- if section.settings.store_heading != blank -%}
+              <h2 class="contact__store-heading heading h3">{{ section.settings.store_heading | escape }}</h2>
+            {%- endif -%}
+
+            {%- if section.settings.store_image -%}
+              <div class="contact__store-image">
+                <div class="aspect-ratio" style="padding-bottom: {{ 100.0 | divided_by: section.settings.store_image.aspect_ratio }}%">
+                  <img width="{{ section.settings.store_image.width }}" height="{{ section.settings.store_image.height }}" src="{{ section.settings.store_image | img_url: '700x' }}" alt="{{ section.settings.store_image.alt | escape }}">
+                </div>
+              </div>
+            {%- endif -%}
+
+            {%- if section.settings.store_info != blank -%}
+              <div class="contact__store-text rte">
+                {{ section.settings.store_info }}
+              </div>
+            {%- endif -%}
+          </div>
+        </div>
+        
+      {%- endif -%}
+      
+    </div>
+    
+  </div>
+  
+</div>
+
+
+{% schema %}
+{
+  "name": "Service Section",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Form"
+    },
+    {
+      "type": "text",
+      "id": "form_heading",
+      "label": "Heading"
+    },
+    {
+      "type": "richtext",
+      "id": "form_content",
+      "label": "Content"
+    },
+    {
+      "type": "header",
+      "content": "Service Description"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_store_info",
+      "label": "Show Service Description",
+      "default": false
+    },
+    {
+      "type": "text",
+      "id": "store_heading",
+      "label": "Heading",
+      "default": "Find us"
+    },
+    {
+      "type": "image_picker",
+      "id": "store_image",
+      "label": "Store image",
+      "info": "700 x 500px .jpg recommended"
+    },
+    {
+      "type": "richtext",
+      "id": "store_info",
+      "label": "Text"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "name": "Text field",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Name",
+          "default": "Custom field"
+        },
+        {
+          "type": "checkbox",
+          "id": "use_long_text",
+          "label": "Use long text",
+          "default": false
+        },
+        {
+          "type": "checkbox",
+          "id": "is_required",
+          "label": "Field is required",
+          "default": false
+        }
+      ]
+    },
+    {
+      "type": "dropdown",
+      "name": "Dropdown",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Name",
+          "default": "Custom field"
+        },
+        {
+          "type": "text",
+          "id": "values",
+          "label": "Values",
+          "info": "Separate each value by a comma.",
+          "default": "value 1, value 2, value 3"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Service Section",
+      "settings": {}
+    }
+  ]
+}
+{% endschema %}
+<style>
+      .layout {
+        flex-direction: row-reverse;
+    }
+  .layout__section:last-child {
+    background-color: #f5f6f7;
+    padding: 30px 20px;
+}
+</style>

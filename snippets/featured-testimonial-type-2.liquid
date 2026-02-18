@@ -1,0 +1,50 @@
+<ap-listtestimonial reveal-on-scroll="" class="ap-listtestimonial ap-object-loaded container testimonial_container-2">
+    <div class="text-container testimonial_pre-content">
+      <p class="header_comment">{{ section.settings.heading }}</p>
+      <img
+        class="header_image"
+        loading="lazy"
+        sizes="50vw"
+        alt=""
+        loading="lazy"
+        src="{{ section.settings.star_image | image_url: width: 400 }}"
+        width="{{ section.settings.star_image.width }}"
+        height="{{ section.settings.star_image.height }}">
+      <p class="header_desc">{{ section.settings.description }}</p>
+    </div>
+    <div class="testimonial_content">
+      {% for block in section.blocks %}
+        <ap-testimonialitem
+          id="block-{{ block.id }}"
+          class="testimonial testimonial_evaluate">
+          {% if block.settings.image != blank %}
+          <img class="testimonial__img" loading="lazy" 
+            sizes="(max-width: 740px) 80vw, (max-width: 999px) 60vw, 425px"
+            alt="" 
+            src="{{ block.settings.image | image_url: width: block.settings.image.width }}" 
+            srcset="
+              {%- if block.settings.image.width >= 3000 -%}{{ block.settings.image | image_url: width: 3000, crop: 'center' }} 3000w,{%- endif -%}
+              {{ block.settings.image | image_url }} {{ block.settings.image.width }}w"
+            src="{{ block.settings.image | image_url: width: 1500 }}"
+            height="{{ block.settings.image.height }}"
+            ap-revealvisibility=""
+            width="{{ block.settings.image.width }}">
+          {% endif %}
+          <ap-blockquote class="testimonial__content ap-blockquote">
+            <ap-splitlines class="testimonial-title" ap-revealvisibility="">
+              {{ block.settings.heading }}
+            </ap-splitlines>
+            <ap-splitlines class="testimonial-content" ap-revealvisibility="">
+              {{ block.settings.content }}
+            </ap-splitlines>
+          </ap-blockquote>
+          <div class="testimonial-name-job">
+            <p ap-revealvisibility="" class="testimonial__author">{{ block.settings.author }}</p>
+            <div class="testimonial__job">{{ block.settings.job }}</div>
+          </div>
+        </ap-testimonialitem>
+      {% endfor %}
+    </div>
+
+
+</ap-listtestimonial>

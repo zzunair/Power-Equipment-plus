@@ -1,0 +1,66 @@
+<!-- CSS cho button và popup -->
+<style>
+  .popup-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 10;
+  }
+
+  .popup-content {
+    width: 100%;
+    max-width: 1200px;
+    padding: 20px;
+    border-radius: 5px;
+    text-align: center;
+  }
+  .popup-content iframe{
+ 
+    width: 1200px; 
+    height: 675px;
+  }
+  .video_button{
+    color: white;
+    font-weight: 500;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+  
+</style>
+
+<!-- Button và popup video -->
+<button type="button" id="video-button" class="video_button video-wrapper__play-button video-wrapper__play-button--small video-wrapper__play-button--ripple" title="Play video">
+            <svg focusable="false" width="72" height="72" class="icon icon--play   " viewBox="0 0 104 104">
+              <path opacity="0.9" d="M52 104C80.7188 104 104 80.7188 104 52C104 23.2812 80.7188 0 52 0C23.2812 0 0 23.2812 0 52C0 80.7188 23.2812 104 52 104Z" fill="#FFDB00"></path>
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M46 65V39L62 52L46 65Z" fill="rgb(var(--play-button-arrow))"></path>
+            </svg>
+            <span>
+                Watch Intro
+            </span>
+          </button>
+<div id="video-popup" class="popup-overlay">
+  <div class="popup-content">
+    <iframe width="560" height="315" src="{{ section.settings.video_url }}" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+  </div>
+</div>
+
+<!-- JavaScript để xử lý sự kiện click button và mở popup -->
+<script>
+  document.getElementById('video-button').addEventListener('click', function() {
+    document.getElementById('video-popup').style.display = 'flex';
+  });
+
+  document.getElementById('video-popup').addEventListener('click', function(event) {
+    if (event.target === this) {
+      this.style.display = 'none';
+    }
+  });
+</script>

@@ -1,0 +1,276 @@
+{{ 'copyright.css' | asset_url | stylesheet_tag }}
+
+<style>
+    #shopify-section-copyright .copyright{
+        --background: {{ section.settings.background | color_extract: 'red' }}, {{ section.settings.background | color_extract: 'green' }}, {{ section.settings.background | color_extract: 'blue' }};
+        --heading-color: {{ section.settings.heading_color | color_extract: 'red' }}, {{ section.settings.heading_color | color_extract: 'green' }}, {{ section.settings.heading_color | color_extract: 'blue' }};
+        --color-body: {{ section.settings.text_color | color_extract: 'red' }}, {{ section.settings.text_color | color_extract: 'green' }}, {{ section.settings.text_color | color_extract: 'blue' }};
+        --border-color: {{ section.settings.border_color | color_extract: 'red' }}, {{ section.settings.border_color | color_extract: 'green' }}, {{ section.settings.border_color | color_extract: 'blue' }};
+        --color-link : {{ section.settings.link_color | color_extract: 'red' }}, {{ section.settings.link_color | color_extract: 'green' }}, {{ section.settings.link_color | color_extract: 'blue' }};
+    }
+    {% if section.settings.background-image != blank %}
+    #shopify-section-{{ section.id }} .copyright{
+      background-color: #2A2A2A;
+      background-image: url({{ section.settings.background-image | image_url: width: 2000 }});
+    }
+    {% endif %}
+</style>
+  
+<div class="copyright">
+    <div class="{%- if section.settings.fullwidth -%}container-fluid{%- else -%}container{%- endif -%}">
+      <div class="copyright__inner">
+        <div class="copyright__aside">
+          {% comment %} {% if localization.available_countries.size > 1 %}
+            {% render 'localization' %}
+          {% endif %} {% endcomment %}
+
+            {%- for block in section.blocks -%}
+                {%- case block.type -%}
+                    {%- when "copyright-text" -%}
+                        <div class="text--xsmall copyright-item-{{ forloop.index }}">
+                            {%- if block.settings.label != blank -%}
+                                <span class="copyright-label text--xsmall text--subdued">{{ block.settings.label }}</span>
+                            {%- endif -%}
+                            {%- if block.settings.content != blank -%}
+                                <div class="copyright-item-content">
+                                    {{ block.settings.content }}
+                                </div>
+                            {%- endif -%}
+                        </div>
+                    
+                    {%- when "menu" -%}
+                        <div class="text--xsmall copyright-item-{{ forloop.index }}">
+                            {%- if block.settings.label != blank -%}
+                                <span class="copyright-label text--xsmall text--subdued">{{ block.settings.label }}</span>
+                            {%- endif -%}
+                            {%- if block.settings.menu != blank -%}
+                                <div class="copyright-item-content">
+                                    <ul class="linklist list--unstyled" role="list">
+                                    {%- for link in block.settings.menu.links -%}
+                                    <li class="linklist__item">
+                                        <a href="{{ link.url }}" class="link--faded">{{ link.title | escape }}</a>
+                                    </li>
+                                    {% endfor %}
+                                    </ul>
+                                </div>
+                            {% endif %}
+                        </div>
+                    
+                    {%- when "social" -%}
+                        {% liquid
+                            assign _show_social = false
+                            if block.settings.social_facebook != blank
+                              assign _show_social = true
+                            endif
+                            if block.settings.social_instagram != blank
+                              assign _show_social = true
+                            endif
+                            if block.settings.social_pinterest != blank
+                              assign _show_social = true
+                            endif
+                            if block.settings.social_youtube != blank
+                              assign _show_social = true
+                            endif
+                            if block.settings.social_linkedin != blank
+                              assign _show_social = true
+                            endif
+                        %}
+                        <div class="text--xsmall copyright-item-{{ forloop.index }}">
+                            {%- if block.settings.label != blank -%}
+                                <span class="copyright-label text--xsmall text--subdued">{{ block.settings.label }}</span>
+                            {%- endif -%}
+                            {%- if _show_social -%}
+                                <div class="copyright-item-content">
+                                    <ul class="social-media social-media--no-radius list--unstyled" role="list">
+                                        {%- if block.settings.social_facebook != blank -%}
+                                          <li class="social-media__item social-media__item--facebook">
+                                            <a href="{{ block.settings.social_facebook }}" target="_blank" rel="noopener" class="social-media__link" aria-label="Follow us on Facebook"><svg focusable="false" width="9" height="17" class="icon icon--facebook   " viewBox="0 0 9 17">
+                                              <path fill-rule="evenodd" clip-rule="evenodd" d="M2.486 16.2084L2.486 8.81845H0L0 5.93845L2.486 5.93845L2.486 3.81845C2.38483 2.79982 2.73793 1.78841 3.45107 1.05407C4.16421 0.319722 5.16485 -0.0628415 6.186 0.00844868C6.9284 0.00408689 7.67039 0.0441585 8.408 0.128449V2.69845L6.883 2.69845C6.4898 2.61523 6.08104 2.73438 5.79414 3.01585C5.50724 3.29732 5.3803 3.70373 5.456 4.09845L5.456 5.93845H8.308L7.936 8.81845H5.46L5.46 16.2084H2.486Z" fill="currentColor"></path>
+                                            </svg></a>
+                                          </li>
+                                        {%- endif -%}
+                                        {%- if block.settings.social_instagram != blank -%}
+                                          <li class="social-media__item social-media__item--instagram">
+                                            <a href="https://www.instagram.com/powerequipmentplus/" target="_blank" rel="noopener" class="social-media__link" aria-label="Follow us on Instagram"><svg focusable="false" width="16" height="16" class="icon icon--instagram   " viewBox="0 0 16 16">
+                                              <path fill-rule="evenodd" clip-rule="evenodd" d="M8 0C5.827 0 5.555.01 4.702.048 3.85.087 3.269.222 2.76.42a3.921 3.921 0 00-1.417.923c-.445.444-.719.89-.923 1.417-.198.509-.333 1.09-.372 1.942C.01 5.555 0 5.827 0 8s.01 2.445.048 3.298c.039.852.174 1.433.372 1.942.204.526.478.973.923 1.417.444.445.89.719 1.417.923.509.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.445-.01 3.298-.048c.852-.039 1.433-.174 1.942-.372a3.922 3.922 0 001.417-.923c.445-.444.719-.89.923-1.417.198-.509.333-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.298c-.039-.852-.174-1.433-.372-1.942a3.922 3.922 0 00-.923-1.417A3.921 3.921 0 0013.24.42c-.509-.198-1.09-.333-1.942-.372C10.445.01 10.173 0 8 0zm0 1.441c2.136 0 2.39.009 3.233.047.78.036 1.203.166 1.485.276.374.145.64.318.92.598.28.28.453.546.598.92.11.282.24.705.276 1.485.038.844.047 1.097.047 3.233s-.009 2.39-.047 3.233c-.036.78-.166 1.203-.276 1.485-.145.374-.318.64-.598.92-.28.28-.546.453-.92.598-.282.11-.705.24-1.485.276-.844.038-1.097.047-3.233.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.479 2.479 0 01-.92-.598 2.478 2.478 0 01-.598-.92c-.11-.282-.24-.705-.276-1.485-.038-.844-.047-1.097-.047-3.233s.009-2.39.047-3.233c.036-.78.166-1.203.276-1.485.145-.374.318-.64.598-.92.28-.28.546-.453.92-.598.282-.11.705-.24 1.485-.276.844-.038 1.097-.047 3.233-.047zm0 9.226a2.667 2.667 0 110-5.334 2.667 2.667 0 010 5.334zm0-6.775a4.108 4.108 0 100 8.216 4.108 4.108 0 000-8.216zm5.23-.162a.96.96 0 11-1.92 0 .96.96 0 011.92 0z" fill="currentColor"></path>
+                                            </svg></a>
+                                          </li>
+                                        {%- endif -%}
+                                        {%- if block.settings.social_pinterest != blank -%}
+                                          <li class="social-media__item social-media__item--pinterest">
+                                            <a href="#" target="_blank" rel="noopener" class="social-media__link" aria-label="Follow us on Pinterest">
+                                              <svg width="16px" height="16px" viewBox="-0.5 0 48 48" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" fill="#000000"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <title>Google-color</title> <desc>Created with Sketch.</desc> <defs> </defs> <g id="Icons" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd"> <g id="Color-" transform="translate(-401.000000, -860.000000)"> <g id="Google" transform="translate(401.000000, 860.000000)"> <path d="M9.82727273,24 C9.82727273,22.4757333 10.0804318,21.0144 10.5322727,19.6437333 L2.62345455,13.6042667 C1.08206818,16.7338667 0.213636364,20.2602667 0.213636364,24 C0.213636364,27.7365333 1.081,31.2608 2.62025,34.3882667 L10.5247955,28.3370667 C10.0772273,26.9728 9.82727273,25.5168 9.82727273,24" id="Fill-1" fill="#F4791F"> </path> <path d="M23.7136364,10.1333333 C27.025,10.1333333 30.0159091,11.3066667 32.3659091,13.2266667 L39.2022727,6.4 C35.0363636,2.77333333 29.6954545,0.533333333 23.7136364,0.533333333 C14.4268636,0.533333333 6.44540909,5.84426667 2.62345455,13.6042667 L10.5322727,19.6437333 C12.3545909,14.112 17.5491591,10.1333333 23.7136364,10.1333333" id="Fill-2" fill="#F4791F"> </path> <path d="M23.7136364,37.8666667 C17.5491591,37.8666667 12.3545909,33.888 10.5322727,28.3562667 L2.62345455,34.3946667 C6.44540909,42.1557333 14.4268636,47.4666667 23.7136364,47.4666667 C29.4455,47.4666667 34.9177955,45.4314667 39.0249545,41.6181333 L31.5177727,35.8144 C29.3995682,37.1488 26.7323182,37.8666667 23.7136364,37.8666667" id="Fill-3" fill="#F4791F"> </path> <path d="M46.1454545,24 C46.1454545,22.6133333 45.9318182,21.12 45.6113636,19.7333333 L23.7136364,19.7333333 L23.7136364,28.8 L36.3181818,28.8 C35.6879545,31.8912 33.9724545,34.2677333 31.5177727,35.8144 L39.0249545,41.6181333 C43.3393409,37.6138667 46.1454545,31.6490667 46.1454545,24" id="Fill-4" fill="#F4791F"> </path> </g> </g> </g> </g></svg>
+                        
+                        </a>
+                                          </li>
+                                        {%- endif -%}
+                                        {%- if block.settings.social_youtube != blank -%}
+                                          <li class="social-media__item social-media__item--youtube">
+                                            <a href="#" target="_blank" rel="noopener" class="social-media__link" aria-label="Follow us on YouTube"><svg fill="none" focusable="false" width="18" height="13" class="icon icon--youtube   " viewBox="0 0 18 13">
+                                              <path fill-rule="evenodd" clip-rule="evenodd" d="M16.0325 0.369454C16.807 0.572743 17.4168 1.17173 17.6238 1.9324C18 3.31101 18 6.1875 18 6.1875C18 6.1875 18 9.06389 17.6238 10.4427C17.4168 11.2033 16.807 11.8023 16.0325 12.0056C14.6288 12.375 9 12.375 9 12.375C9 12.375 3.37122 12.375 1.96752 12.0056C1.19311 11.8023 0.583159 11.2033 0.376159 10.4427C0 9.06389 0 6.1875 0 6.1875C0 6.1875 0 3.31101 0.376159 1.9324C0.583159 1.17173 1.19311 0.572743 1.96752 0.369454C3.37122 0 9 0 9 0C9 0 14.6288 0 16.0325 0.369454ZM11.8636 6.1876L7.1591 8.79913V3.57588L11.8636 6.1876Z" fill="currentColor"></path>
+                                            </svg></a>
+                                          </li>
+                                        {%- endif -%}
+                                        {%- if block.settings.social_linkedin != blank -%}
+                                          <li class="social-media__item social-media__item--linkedin">
+                                            <a href="#" target="_blank" rel="noopener" class="social-media__link" aria-label="Follow us on LinkedIn"><svg fill="none" focusable="false" width="13" height="13" class="icon icon--linkedin   " viewBox="0 0 13 13">
+                                              <path fill-rule="evenodd" clip-rule="evenodd" d="M3.12412 1.56485C3.12412 0.70105 2.42432 0 1.56256 0C0.697275 0 0 0.70105 0 1.56485C0 2.42916 0.697275 3.13021 1.56256 3.13021C2.42432 3.13021 3.12412 2.42916 3.12412 1.56485ZM2.91019 13H0.213925V4.31649H2.91019V13ZM7.18264 4.31648H4.6004V13H7.29112V8.70525C7.29112 7.57205 7.50505 6.47473 8.90666 6.47473C10.2891 6.47473 10.3068 7.77018 10.3068 8.77702V13H13V8.23771C13 5.89903 12.496 4.10117 9.76892 4.10117C8.45812 4.10117 7.57871 4.82092 7.21948 5.50377H7.18264V4.31648Z" fill="currentColor"></path>
+                                            </svg></a>
+                                          </li>
+                                        {%- endif -%}
+                                    </ul>
+                                </div>
+                            {%- endif -%}
+                        </div>
+                        {%- when "payment_methods" -%}
+                          <div class="copyright__payment-methods">
+                            <span class="copyright__payment-methods-label text--xsmall text--subdued">{{ block.settings.label }}</span>
+                            <img class="ap-announcementbar__content-image" loading="lazy" sizes="50vw" alt="" loading="lazy" 
+                              src="{{ block.settings.payment_methods_image | image_url: width: 400 }}" 
+                              width="{{ block.settings.payment_methods_image.width }}" height="{{ block.settings.payment_methods_image.height }}">
+                          </div>
+                    
+                {%- endcase -%}
+            {%- endfor -%}
+           
+          </div>
+      </div>
+    </div>
+</div>
+  
+  
+{% schema %}
+{
+  "name": "Copyright",
+  "class": "shopify-section--copyright",
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "fullwidth",
+      "label": "t:sections.all.fullwidth.label",
+      "default": false
+    },
+    {
+      "type": "image_picker",
+      "id": "background-image",
+      "label": "t:sections.all.background-image.label"
+    },
+    {
+      "type": "color",
+      "id": "background",
+      "default": "#282828",
+      "label": "t:sections.all.background.label"
+    },
+    {
+      "type": "color",
+      "id": "heading_color",
+      "default": "#ffffff",
+      "label": "t:sections.all.heading_color.label"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "default": "#ffffff",
+      "label": "t:sections.all.text_color.label"
+    },
+    {
+      "type": "color",
+      "id": "border_color",
+      "default": "#484848",
+      "label": "t:sections.all.border_color.label"
+    },
+    {
+      "type": "color",
+      "id": "link_color",
+      "default": "#484848",
+      "label": "Link Color"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "copyright-text",
+      "name": "Text",
+      "settings": [
+        {
+          "type": "richtext",
+          "id": "label",
+          "label": "t:sections.all.label.label"
+        },
+        {
+          "type": "richtext",
+          "id": "content",
+          "label": "t:sections.all.content.label"
+        }
+      ]
+    },
+    {
+      "type": "menu",
+      "name": "Menu",
+      "settings": [
+        {
+          "type": "text",
+          "id": "label",
+          "label": "t:sections.all.label.label"
+        },
+        {
+          "type": "link_list",
+          "id": "menu",
+          "label": "t:sections.all.menu.label"
+        }
+      ]
+    },
+    {
+      "type": "payment_methods",
+      "name": "Payment methods",
+      "settings": [
+        {
+          "type": "text",
+          "id": "label",
+          "label": "t:sections.all.label.label"
+        },
+        {
+          "type": "image_picker",
+          "id": "payment_methods_image",
+          "label": "t:sections.all.payment_methods_image.label"
+        }
+      ]
+    },
+    {
+      "type": "social",
+      "name": "Social",
+      "settings": [
+        {
+          "type": "text",
+          "id": "label",
+          "label": "t:sections.all.label.label"
+        },
+        {
+          "type": "text",
+          "id": "social_facebook",
+          "label": "t:sections.all.social_facebook.label"
+        },
+        {
+          "type": "text",
+          "id": "social_instagram",
+          "label": "t:sections.all.social_instagram.label"
+        },
+        {
+          "type": "text",
+          "id": "social_pinterest",
+          "label": "t:sections.all.social_pinterest.label"
+        },
+        {
+          "type": "text",
+          "id": "social_youtube",
+          "label": "t:sections.all.social_youtube.label"
+        },
+        {
+          "type": "text",
+          "id": "social_linkedin",
+          "label": "t:sections.all.social_linkedin.label"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}  

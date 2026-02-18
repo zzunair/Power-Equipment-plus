@@ -1,0 +1,230 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "custom_liquid_fcJP8E": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "",
+        "color_scheme": "background-1",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "settings": {
+        "padding_top": 56,
+        "padding_bottom": 56,
+        "padding": "30px 0 0",
+        "background_color": "#f4791f"
+      }
+    },
+    "custom_liquid_cDa3Vf": {
+      "type": "custom-liquid",
+      "custom_css": [
+        "iframe {margin-top: -30px; box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);}",
+        ".i4ewOd-pzNkMb-haAclf {display: none !important;}"
+      ],
+      "settings": {
+        "custom_liquid": "<iframe src=\"https://www.google.com/maps/d/u/0/embed?mid=1ro2GV97YWD1fwcB8HRualqmKq51JuWU&ehbc=2E312F&noprof=1\" width=\"640\" height=\"664\"></iframe>",
+        "color_scheme": "background-1",
+        "padding_top": 0,
+        "padding_bottom": 24
+      }
+    },
+    "text_with_icon_tCfL8C": {
+      "type": "text-with-icon",
+      "blocks": {
+        "text_with_icon_3UgtWV": {
+          "type": "text-with-icon",
+          "settings": {
+            "svg_icon": "",
+            "custom_icon": "",
+            "heading": "East Hampton",
+            "heading_size": "heading--small",
+            "content": "201 Springs Fireplace Rd East Hampton, NY 11937<br>\nPhone: (631) 324-9394<br>\n<a target=\"_blank\" href=\"https://www.google.com/search?q=201+Springs+Fireplace+Rd+East+Hampton%2C+NY+11937&sca_esv=49b6811cde61045f&rlz=1C1CHBF_enPK1125PK1125&ei=eV9HZ5KlO4H7i-gPhvblyAM&ved=0ahUKEwjSxeuEjf2JAxWB_QIHHQZ7GTkQ4dUDCA8&uact=5&oq=201+Springs+Fireplace+Rd+East+Hampton%2C+NY+11937&gs_lp=Egxnd3Mtd2l6LXNlcnAiLzIwMSBTcHJpbmdzIEZpcmVwbGFjZSBSZCBFYXN0IEhhbXB0b24sIE5ZIDExOTM3MgoQABiwAxjWBBhHMgoQABiwAxjWBBhHMgoQABiwAxjWBBhHMgoQABiwAxjWBBhHMgoQABiwAxjWBBhHMgoQABiwAxjWBBhHMgoQABiwAxjWBBhHMgoQABiwAxjWBBhHSJYLUABYAHABeAGQAQCYAQCgAQCqAQC4AQPIAQD4AQKYAgGgAg6YAwCIBgGQBgiSBwExoAcA&sclient=gws-wiz-serp\">Driving Directions\n</a>"
+          }
+        },
+        "text_with_icon_eA9tKB": {
+          "type": "text-with-icon",
+          "settings": {
+            "svg_icon": "",
+            "custom_icon": "",
+            "heading": "Southampton",
+            "heading_size": "heading--small",
+            "content": "200 David Whites Ln Southampton, NY 11968<br>\nPhone: (631) 283-4500\n<br>\n<a target=\"_blank\" href=\"https://www.google.com/search?q=200+David+Whites+Ln+Southampton%2C+NY+11968&sca_esv=49b6811cde61045f&rlz=1C1CHBF_enPK1125PK1125&ei=fl9HZ7TUL4GZi-gPy5uwyQo&ved=0ahUKEwi0i5GHjf2JAxWBzAIHHcsNLKkQ4dUDCA8&uact=5&oq=200+David+Whites+Ln+Southampton%2C+NY+11968&gs_lp=Egxnd3Mtd2l6LXNlcnAiKTIwMCBEYXZpZCBXaGl0ZXMgTG4gU291dGhhbXB0b24sIE5ZIDExOTY4SIYMUOMFWOMFcAF4AZABAJgBiQKgAYkCqgEDMi0xuAEDyAEA-AEC-AEBmAIBoAIJwgIKEAAYsAMY1gQYR5gDAIgGAZAGCJIHATGgBy0&sclient=gws-wiz-serp\">\nDriving Directions\n</a>"
+          }
+        },
+        "text_with_icon_zHRQHL": {
+          "type": "text-with-icon",
+          "settings": {
+            "svg_icon": "",
+            "custom_icon": "",
+            "heading": "Mattituck",
+            "heading_size": "heading--small",
+            "content": "825 Pacific St Mattituck, NY 11952<br>\nPhone: (631) 298-4066<br>\n<a target=\"_blank\" href=\"https://www.google.com/search?q=825+Pacific+St+Mattituck%2C+NY+11952&sca_esv=49b6811cde61045f&rlz=1C1CHBF_enPK1125PK1125&ei=kF9HZ-CAB8fyi-gPrZHlwAo&ved=0ahUKEwjgiLOPjf2JAxVH-QIHHa1IGagQ4dUDCA8&uact=5&oq=825+Pacific+St+Mattituck%2C+NY+11952&gs_lp=Egxnd3Mtd2l6LXNlcnAiIjgyNSBQYWNpZmljIFN0IE1hdHRpdHVjaywgTlkgMTE5NTIyCBAAGIAEGKIEMggQABiABBiiBDIIEAAYgAQYogQyCBAAGKIEGIkFMggQABiABBiiBEi9CFDgBVjgBXABeAGQAQCYAdACoAHQAqoBAzMtMbgBA8gBAPgBAvgBAZgCAqAC3ALCAgoQABiwAxjWBBhHmAMAiAYBkAYFkgcFMS4zLTGgB6cD&sclient=gws-wiz-serp\">\nDriving Directions</a>"
+          }
+        },
+        "text_with_icon_ArCWfJ": {
+          "type": "text-with-icon",
+          "settings": {
+            "svg_icon": "",
+            "custom_icon": "",
+            "heading": "East Meadow",
+            "heading_size": "heading--small",
+            "content": "1606 Front St East Meadow, NY 11554<br>\nPhone: (516) 505-3000<br>\n<a target=\"_blank\" href=\"https://www.google.com/search?q=1606+Front+St+East+Meadow%2C+NY+11554&sca_esv=49b6811cde61045f&rlz=1C1CHBF_enPK1125PK1125&ei=q19HZ5LLK5ari-gP-d_qmQI&ved=0ahUKEwjSzMecjf2JAxWW1QIHHfmvOiMQ4dUDCA8&uact=5&oq=1606+Front+St+East+Meadow%2C+NY+11554&gs_lp=Egxnd3Mtd2l6LXNlcnAiIzE2MDYgRnJvbnQgU3QgRWFzdCBNZWFkb3csIE5ZIDExNTU0MggQABiiBBiJBTIIEAAYogQYiQUyCBAAGIAEGKIESM0LUOMHWOMHcAF4AZABAJgBkAKgAZACqgEDMi0xuAEDyAEA-AEC-AEBmAICoAKZAsICChAAGLADGNYEGEeYAwCIBgGQBgKSBwUxLjAuMaAHjAM&sclient=gws-wiz-serp\">\nDriving Directions</a>"
+          }
+        },
+        "text_with_icon_qd9GPw": {
+          "type": "text-with-icon",
+          "settings": {
+            "svg_icon": "",
+            "custom_icon": "",
+            "heading": "Bay Shore",
+            "heading_size": "heading--small",
+            "content": "1913 Union Blvd, Bay Shore, NY 11706<br>\nPhone : (631) 666-0643 <br>\n<a target=\"_blank\" href=\"https://www.google.com/search?q=1913+Union+Blvd%2C+Bay+Shore%2C+NY+11706&sca_esv=49b6811cde61045f&rlz=1C1CHBF_enPK1125PK1125&ei=IGBHZ-7XItyri-gPiojCkQw&ved=0ahUKEwju56PUjf2JAxXc1QIHHQqEMMIQ4dUDCA8&uact=5&oq=1913+Union+Blvd%2C+Bay+Shore%2C+NY+11706&gs_lp=Egxnd3Mtd2l6LXNlcnAiJDE5MTMgVW5pb24gQmx2ZCwgQmF5IFNob3JlLCBOWSAxMTcwNjIFECEYnwVIuQlQhAZYhAZwAXgBkAEAmAGvAqABrwKqAQMzLTG4AQPIAQD4AQL4AQGYAgKgAroCwgIKEAAYsAMY1gQYR5gDAIgGAZAGCJIHBTEuMy0xoAeRAg&sclient=gws-wiz-serp\">\nDriving Directions</a>"
+          }
+        },
+        "text_with_icon_GTXRyY": {
+          "type": "text-with-icon",
+          "settings": {
+            "svg_icon": "",
+            "custom_icon": "",
+            "heading": "Riverhead, NY",
+            "heading_size": "heading--small",
+            "content": "680 Elton Street \nRiverhead, NY \n11901<br>\nPhone : 631-784-3745 <br>\n<a target=\"_blank\" href=\"https://www.google.com/search?q=680+Elton+Street+Riverhead%2C+NY+11901&rlz=1C1CHBF_enPK1125PK1125&oq=680+Elton+Street+Riverhead%2C+NY+11901&gs_lcrp=EgZjaHJvbWUqBggAEEUYOzIGCAAQRRg70gEHMTcxajBqNKgCALACAQ&sourceid=chrome&ie=UTF-8\">\nDriving Directions</a>"
+          }
+        }
+      },
+      "block_order": [
+        "text_with_icon_3UgtWV",
+        "text_with_icon_eA9tKB",
+        "text_with_icon_zHRQHL",
+        "text_with_icon_ArCWfJ",
+        "text_with_icon_qd9GPw",
+        "text_with_icon_GTXRyY"
+      ],
+      "custom_css": [
+        "p.heading.heading--small.title-icon {font-weight: bold; font-size: 18px; text-transform: uppercase;}",
+        "@media (min-width: 450px) {.text-with-icons__item {background: white; padding: 40px 20px; margin: 0px; width: 40%; margin-bottom: 50px; text-align: center; justify-content: center; } span {color: #f4791f; } .text-with-icon {padding-top: 60px; }}",
+        "p.heading.heading--small.title-icon {width: 100%;}",
+        "a {font-weight: 800; color: #f4791f;}"
+      ],
+      "settings": {
+        "fullwidth": false,
+        "section_background": "#efddc0",
+        "heading": "Testimonial",
+        "heading_color": "#282828",
+        "heading_size_range": 4,
+        "description": "",
+        "title_color": "#282828",
+        "text_color": "#282828",
+        "prev_next_button_background": "#ffffff",
+        "prev_next_button_color": "#282828"
+      }
+    },
+    "rich_text_cEwBhz": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_QHWtng": {
+          "type": "heading",
+          "settings": {
+            "heading": "<h2>Send a message</h2>",
+            "heading_size": "heading--small"
+          }
+        },
+        "text_pFEde7": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Just fill out the form here and we'll get back to you as soon as possible.</p><p>Please indicate which location would be most convenient for you when completing the form!</p>"
+          }
+        },
+        "button_HiPYfG": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_label": "Button label",
+            "button_link": "",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_QHWtng",
+        "text_pFEde7",
+        "button_HiPYfG"
+      ],
+      "custom_css": [
+        "h2 {margin-bottom: 0px; font-size: 32px; text-transform: uppercase;}",
+        "p {margin-top: 0px; font-size: 18px;}"
+      ],
+      "settings": {
+        "fullwidth": false,
+        "margin_desktop": "30px",
+        "margin_tablet": "",
+        "margin_mobile": "",
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "background-1",
+        "full_width": true,
+        "padding_desktop": ""
+      }
+    },
+    "form": {
+      "type": "contact-form",
+      "custom_css": [
+        "-wespan {color: #f4791f; font-weight: 500;}",
+        ".number {background: #f4791f; padding: 1px 10px; margin-right: 10px;}",
+        "iframe {box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3); margin-top: -20px;}",
+        ".contact .field__input {background: #efd7b6; border: none;}",
+        "label {text-transform: uppercase; font-weight: 600;}",
+        ".wp-heading {display: none;}"
+      ],
+      "settings": {
+        "heading": "",
+        "heading_2": "",
+        "heading_size": "h1",
+        "description": "",
+        "contact_title": "",
+        "contact_des": "",
+        "contact_addess": "",
+        "contact_phone": "",
+        "contact_mail": "",
+        "contact_web": "",
+        "gmap_iframe": "",
+        "color_scheme": "background-1",
+        "padding_top": 0,
+        "padding_bottom": 52
+      }
+    },
+    "custom_liquid_rFL7b4": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "<style>\nsection#shopify-section-template--16371738869846__text_with_icon_tCfL8C {\n    margin-top: -30px;\nbackground: rgb(244,121,31);\nbackground: radial-gradient(circle, rgba(244,121,31,1) 0%, rgba(239,221,192,1) 100%);\n}\n@media (min-width: 450px) and (max-width: 1249px) {\n    #shopify-section-template--16371738869846__text_with_icon_tCfL8C .text-with-icons__item {\n        width: 50% !important;\n height: 200px;\n}\n\n}\n@media (min-width: 50px) and (max-width: 449px) {\n.text-with-icons__item {\n    background: white;\n    padding: 40px 20px;\n    margin: 0px;\n    width: 100%;\n    margin-bottom: 50px;\n    text-align: center;\n    justify-content: center;\n  }\n.text-with-icons__list {\n    display: flex;\n    flex-direction: column;\n}\nsection#shopify-section-template--16371738869846__text_with_icon_tCfL8C {\npadding-top : 40px;\n}\np.heading.heading--small.title-icon {\n    width: 250px;\n}\n}\n@media (min-width: 550px) and (max-width: 1249px) {\n      #shopify-section-template--16371738869846__text_with_icon_tCfL8C .text-with-icons__item {\n        width: 100%; \n    width: 100% !important;\n    height: 200px;\n  }\n  .text-with-icons,\n  .text-with-icons__list {\n    display: flex;\n    flex-direction: column;\n  }\n}\n</style>",
+        "color_scheme": "background-1",
+        "padding_top": 0,
+        "padding_bottom": 52
+      }
+    }
+  },
+  "order": [
+    "custom_liquid_fcJP8E",
+    "main",
+    "custom_liquid_cDa3Vf",
+    "text_with_icon_tCfL8C",
+    "rich_text_cEwBhz",
+    "form",
+    "custom_liquid_rFL7b4"
+  ]
+}
